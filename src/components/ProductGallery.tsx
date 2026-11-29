@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import Image from 'next/image';
 import { ChevronLeft, ChevronRight, Maximize2, X } from 'lucide-react';
+import imageLoader from '@/lib/image-loader';
 
 interface ProductGalleryProps {
   images: string[];
@@ -33,7 +34,7 @@ export function ProductGallery({ images, productName }: ProductGalleryProps) {
     validImages.forEach((imgUrl) => {
       if (imgUrl && !imgUrl.includes('shoe-placeholder')) {
         const preload = new window.Image();
-        preload.src = imgUrl;
+        preload.src = imageLoader({ src: imgUrl, width: 1080, quality: 80 });
       }
     });
   }, [validImages]);

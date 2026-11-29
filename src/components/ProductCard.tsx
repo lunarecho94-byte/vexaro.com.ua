@@ -16,6 +16,7 @@ interface ProductCardProps {
 export function ProductCard({ product, priority = false }: ProductCardProps) {
   const [imageIndex, setImageIndex] = useState(0);
   const [hasError, setHasError] = useState(false);
+  const [retryCount, setRetryCount] = useState(0);
   const [hoveredVariation, setHoveredVariation] = useState<ProductVariation | null>(null);
 
   // Touch swipe support for mobile
@@ -43,6 +44,8 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
     e.preventDefault();
     e.stopPropagation();
     if (totalImages <= 1) return;
+    setRetryCount(0);
+    setHasError(false);
     setImageIndex((prev) => (prev > 0 ? prev - 1 : totalImages - 1));
   };
 
@@ -50,6 +53,8 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
     e.preventDefault();
     e.stopPropagation();
     if (totalImages <= 1) return;
+    setRetryCount(0);
+    setHasError(false);
     setImageIndex((prev) => (prev < totalImages - 1 ? prev + 1 : 0));
   };
 
@@ -125,6 +130,7 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
           onTouchEnd={handleTouchEnd}
         >
           <Image
+            key={`${currentImage}-${retryCount}`}
             src={currentImage}
             alt={`${product.name} — фото ${imageIndex + 1}`}
             fill
@@ -132,7 +138,10 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
             priority={priority}
             className="object-cover object-center group-hover:scale-105 transition-transform duration-300"
             onError={() => {
-              if (imageIndex + 1 < imagesList.length) {
+              if (retryCount < 1 && currentImage.startsWith('http')) {
+                setTimeout(() => setRetryCount((c) => c + 1), 350);
+              } else if (imageIndex + 1 < imagesList.length) {
+                setRetryCount(0);
                 setImageIndex(imageIndex + 1);
               } else {
                 setHasError(true);

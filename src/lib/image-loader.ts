@@ -1,12 +1,29 @@
 'use client';
 
+const ALLOWED_WIDTHS = [64, 256, 384, 640, 828, 1080, 1200];
+
+function snapWidth(width: number): number {
+  const w = Math.max(64, Math.min(1200, width || 640));
+  for (const b of ALLOWED_WIDTHS) {
+    if (b >= w) return b;
+  }
+  return ALLOWED_WIDTHS[ALLOWED_WIDTHS.length - 1];
+}
+
 export default function imageLoader({
   src,
+  width,
+  quality,
 }: {
   src: string;
   width: number;
   quality?: number;
 }): string {
-  // Load local assets and supplier Cloudflare CDN images directly (avoids wsrv.nl cold-cache stalls)
-  return src;
+  if (!src || !src.startsWith('http')) {
+    return src;
+  }
+
+  const w = snapWidth(width);
+  const q = quality || 80;
+  return `/api/img?url=${encodeURIComponent(src)}&w=${w}&q=${q}`;
 }
