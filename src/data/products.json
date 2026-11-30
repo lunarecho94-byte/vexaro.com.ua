@@ -94,6 +94,103 @@
     "addedAt": 0
   },
   {
+    "id": "257908",
+    "slug": "new-balance-9060-ice-brown-36-dnb6673",
+    "name": "New Balance 9060 ice brown 36",
+    "brand": "New Balance",
+    "brandSlug": "newbalance",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3300,
+    "oldPrice": 5500,
+    "costPrice": 2800,
+    "sku": "#DNB6673",
+    "material": "Натуральна замша,текстиль",
+    "country": "В'єтнам",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "23.0",
+        "available": true
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": true
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": true
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/320a697b-a598-4636-9a67-ded7e879ae79.jpeg",
+      "https://easydrop.one/media/uploads/images/base/d13430db-4189-4174-9d1c-5d126cee996c.jpeg",
+      "https://easydrop.one/media/uploads/images/base/99c57c74-8071-40a7-8017-de0003b1edef.jpeg",
+      "https://easydrop.one/media/uploads/images/base/cbd0b13d-a5d2-440d-a407-b2594da4b2ae.jpeg"
+    ],
+    "description": "Модель: New Balance 9060 ice brown 36. Артикул: #DNB6673. Матеріал: Натуральна замша,текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "New Balance 9060 ice brown 36 (арт. #DNB6673) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте New Balance 9060 ice brown 36 (арт. #DNB6673) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
     "id": "257946",
     "slug": "ugg-black-36-1113",
     "name": "UGG Black 36",
@@ -15375,103 +15472,6 @@
     "seo": {
       "title": "Кросівки The North Face Glenclyffe Hight Green ЗИМА 36 (арт. KS 2857) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Кросівки The North Face Glenclyffe Hight Green ЗИМА 36 (арт. KS 2857) за 3350 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "257908",
-    "slug": "new-balance-9060-ice-brown-36-dnb6673",
-    "name": "New Balance 9060 ice brown 36",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "women",
-    "genderName": "Жіночі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3300,
-    "oldPrice": 5500,
-    "costPrice": 2800,
-    "sku": "#DNB6673",
-    "material": "Натуральна замша,текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": true
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": true
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": true
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": true
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/320a697b-a598-4636-9a67-ded7e879ae79.jpeg",
-      "https://easydrop.one/media/uploads/images/base/d13430db-4189-4174-9d1c-5d126cee996c.jpeg",
-      "https://easydrop.one/media/uploads/images/base/99c57c74-8071-40a7-8017-de0003b1edef.jpeg",
-      "https://easydrop.one/media/uploads/images/base/cbd0b13d-a5d2-440d-a407-b2594da4b2ae.jpeg"
-    ],
-    "description": "Модель: New Balance 9060 ice brown 36. Артикул: #DNB6673. Матеріал: Натуральна замша,текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 9060 ice brown 36 (арт. #DNB6673) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 9060 ice brown 36 (арт. #DNB6673) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
