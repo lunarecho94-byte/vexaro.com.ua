@@ -473,7 +473,6 @@
         "costPrice": 2000,
         "sizes": [
           "40",
-          "41",
           "42",
           "43",
           "44",
@@ -508,7 +507,7 @@
           {
             "size": "41",
             "cm": "26.0",
-            "available": true
+            "available": false
           },
           {
             "size": "42",

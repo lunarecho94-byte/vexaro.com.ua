@@ -253,7 +253,9 @@ if os.path.exists(PINNED_FILE):
         print(f"Warning: could not load {PINNED_FILE}: {e}")
 
 # Specific size exclusions per product SKU requested by store owner
-EXCLUDED_SIZES_BY_SKU = {}
+EXCLUDED_SIZES_BY_SKU = {
+    'NN31': {'41'},
+}
 
 # Custom product title and brand overrides by SKU
 CUSTOM_PRODUCT_OVERRIDES = {}
