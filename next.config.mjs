@@ -12,6 +12,11 @@ const nextConfig = {
         destination: '/product/vans-sk8-hi-mte-gore-tex-vn04',
         permanent: true,
       },
+      {
+        source: '/product/nn31-nn36-khutro',
+        destination: '/product/nn32-nn36-khutro',
+        permanent: true,
+      },
     ];
   },
 };

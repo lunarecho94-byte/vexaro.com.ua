@@ -388,9 +388,9 @@
     "addedAt": 0
   },
   {
-    "id": "262278",
-    "slug": "nn31-nn36-khutro",
-    "name": "Зимові кросівки з хутром NN31–NN36",
+    "id": "262285",
+    "slug": "nn32-nn36-khutro",
+    "name": "Зимові кросівки з хутром NN32–NN36",
     "brand": "Інші бренди",
     "brandSlug": "other",
     "category": "Взуття",
@@ -404,7 +404,7 @@
     "minPrice": 2400,
     "maxPrice": 2500,
     "costPrice": 1900,
-    "sku": "NN31",
+    "sku": "NN32",
     "material": "Замша, шкіра, потовщене хутро, вологостійкий текстиль, піна, гума",
     "country": "В'єтнам",
     "sizes": [
@@ -450,97 +450,18 @@
     "inStock": true,
     "isHit": true,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/82c5b855-7e92-4f4d-b3ad-1d4c7292eabf.jpg",
       "https://easydrop.one/media/uploads/images/base/ccf1948c-f964-47d1-ab61-7a12f2dff694.jpg",
       "https://easydrop.one/media/uploads/images/base/9f8f5dc2-cd50-4505-a7e3-a956eddb7944.jpg",
       "https://easydrop.one/media/uploads/images/base/87406570-3421-4cf7-9c3e-631a6021a5f6.jpg",
       "https://easydrop.one/media/uploads/images/base/bb078526-9250-467f-bd26-57553735b4b5.jpg",
       "https://easydrop.one/media/uploads/images/base/b192bf88-5d34-425d-be17-500b13190b8a.jpg"
     ],
-    "description": "Чоловічі зимові кросівки з потовщеним хутром (моделі NN31–NN36) у 6 кольорах. Водонепроникні матеріали верху із замші та шкіри, тепле густе хутро всередині, нековзка зносостійка підошва. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "description": "Чоловічі зимові кросівки з потовщеним хутром (моделі NN32–NN36) у 5 кольорах. Водонепроникні матеріали верху із замші та шкіри, тепле густе хутро всередині, нековзка зносостійка підошва. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
-      "title": "Зимові кросівки з хутром NN31–NN36 — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте чоловічі зимові кросівки з хутром NN31–NN36 у 6 кольорах за ціною від 2400 ₴. Водонепроникні матеріали, нековзка підошва. Доставка Новою Поштою 1–2 дні, накладений платіж."
+      "title": "Зимові кросівки з хутром NN32–NN36 — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте чоловічі зимові кросівки з хутром NN32–NN36 у 5 кольорах за ціною від 2400 ₴. Водонепроникні матеріали, нековзка підошва. Доставка Новою Поштою 1–2 дні, накладений платіж."
     },
     "variations": [
-      {
-        "id": "262278",
-        "sku": "NN31",
-        "color": "NN31 Чорний",
-        "colorSlug": "nn31-black",
-        "price": 2500,
-        "oldPrice": 4167,
-        "costPrice": 2000,
-        "sizes": [
-          "40",
-          "42",
-          "43",
-          "44",
-          "45"
-        ],
-        "sizeChart": [
-          {
-            "size": "36",
-            "cm": "22.5",
-            "available": false
-          },
-          {
-            "size": "37",
-            "cm": "23.5",
-            "available": false
-          },
-          {
-            "size": "38",
-            "cm": "24.0",
-            "available": false
-          },
-          {
-            "size": "39",
-            "cm": "25.0",
-            "available": false
-          },
-          {
-            "size": "40",
-            "cm": "25.5",
-            "available": true
-          },
-          {
-            "size": "41",
-            "cm": "26.0",
-            "available": false
-          },
-          {
-            "size": "42",
-            "cm": "26.5",
-            "available": true
-          },
-          {
-            "size": "43",
-            "cm": "27.5",
-            "available": true
-          },
-          {
-            "size": "44",
-            "cm": "28.0",
-            "available": true
-          },
-          {
-            "size": "45",
-            "cm": "29.0",
-            "available": true
-          },
-          {
-            "size": "46",
-            "cm": "29.5",
-            "available": false
-          }
-        ],
-        "images": [
-          "https://easydrop.one/media/uploads/images/base/82c5b855-7e92-4f4d-b3ad-1d4c7292eabf.jpg"
-        ],
-        "inStock": true,
-        "slug": "nn31-khutro-36-nn31"
-      },
       {
         "id": "262285",
         "sku": "NN32",
@@ -937,7 +858,7 @@
         "slug": "nn35-khutro-36-nn36"
       }
     ],
-    "addedAt": 1796079305
+    "addedAt": 1796131626
   },
   {
     "id": "262342",

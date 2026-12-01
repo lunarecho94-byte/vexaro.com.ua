@@ -238,7 +238,7 @@ COLOR_WORDS = {
 }
 
 # Explicitly excluded items per store owner request
-EXCLUDED_SKUS = {'2688', '253863', 'NK163', '226824'}
+EXCLUDED_SKUS = {'2688', '253863', 'NK163', '226824', 'NN31'}
 
 # Pinned products permanently pinned at top by store owner request (supports 'id:...' or SKU)
 PINNED_FILE = os.path.join(SRC_DATA_DIR, 'pinned.json')
@@ -253,9 +253,7 @@ if os.path.exists(PINNED_FILE):
         print(f"Warning: could not load {PINNED_FILE}: {e}")
 
 # Specific size exclusions per product SKU requested by store owner
-EXCLUDED_SIZES_BY_SKU = {
-    'NN31': {'41'},
-}
+EXCLUDED_SIZES_BY_SKU = {}
 
 # Custom product title and brand overrides by SKU
 CUSTOM_PRODUCT_OVERRIDES = {}
@@ -3215,9 +3213,8 @@ def main():
         }
         products = [parent_lacquer_zip] + other_products_15
 
-    # Group NN31–NN36 winter fur variations into a single parent product
+    # Group NN32–NN36 winter fur variations into a single parent product
     NN3X_META = {
-        'NN31': ('NN31 Чорний', 'nn31-black', 0),
         'NN32': ('NN32 Темно-сірий', 'nn32-dark-grey', 1),
         'NN33': ('NN33 Сірий / Крем', 'nn33-grey-cream', 2),
         'NN34': ('NN34 Чорний / Білий', 'nn34-black-white', 3),
@@ -3264,8 +3261,8 @@ def main():
         cost_vals = [v['costPrice'] for v in ordered_nn3x if v.get('costPrice')]
         parent_nn3x = {
             'id': lead_nn['id'],
-            'slug': 'nn31-nn36-khutro',
-            'name': 'Зимові кросівки з хутром NN31–NN36',
+            'slug': 'nn32-nn36-khutro',
+            'name': 'Зимові кросівки з хутром NN32–NN36',
             'brand': 'Інші бренди',
             'brandSlug': 'other',
             'category': 'Взуття',
@@ -3291,15 +3288,15 @@ def main():
             'isHit': True,
             'images': [v['images'][0] for v in ordered_nn3x if v.get('images')],
             'description': (
-                'Чоловічі зимові кросівки з потовщеним хутром (моделі NN31–NN36) у 6 кольорах. '
+                'Чоловічі зимові кросівки з потовщеним хутром (моделі NN32–NN36) у 5 кольорах. '
                 'Водонепроникні матеріали верху із замші та шкіри, тепле густе хутро всередині, '
                 'нековзка зносостійка підошва. Доставка Новою Поштою по Україні протягом 1–2 днів. '
                 'Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. '
                 'Гарантія обміну або повернення — 14 днів.'
             ),
             'seo': {
-                'title': 'Зимові кросівки з хутром NN31–NN36 — купити в інтернет-магазині VEXARO',
-                'description': f'Замовляйте чоловічі зимові кросівки з хутром NN31–NN36 у 6 кольорах за ціною від {min_p} ₴. Водонепроникні матеріали, нековзка підошва. Доставка Новою Поштою 1–2 дні, накладений платіж.',
+                'title': 'Зимові кросівки з хутром NN32–NN36 — купити в інтернет-магазині VEXARO',
+                'description': f'Замовляйте чоловічі зимові кросівки з хутром NN32–NN36 у 5 кольорах за ціною від {min_p} ₴. Водонепроникні матеріали, нековзка підошва. Доставка Новою Поштою 1–2 дні, накладений платіж.',
             },
             'variations': ordered_nn3x,
         }
