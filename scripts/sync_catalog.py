@@ -3213,6 +3213,96 @@ def main():
         }
         products = [parent_lacquer_zip] + other_products_15
 
+    # Group NN31–NN36 winter fur variations into a single parent product
+    NN3X_META = {
+        'NN31': ('NN31 Чорний', 'nn31-black', 0),
+        'NN32': ('NN32 Темно-сірий', 'nn32-dark-grey', 1),
+        'NN33': ('NN33 Сірий / Крем', 'nn33-grey-cream', 2),
+        'NN34': ('NN34 Чорний / Білий', 'nn34-black-white', 3),
+        'NN35': ('NN35 Графіт', 'nn35-graphite', 4),
+        'NN36': ('NN36 Коричневий', 'nn36-brown', 5),
+    }
+    nn3x_variations = []
+    other_products_nn3x = []
+    for p in products:
+        sku_u = str(p.get('sku', '')).strip().upper()
+        if sku_u in NN3X_META:
+            color_lbl, color_slug, sort_ord = NN3X_META[sku_u]
+            nn3x_variations.append((
+                sort_ord,
+                {
+                    'id': str(p.get('id', '')),
+                    'sku': sku_u,
+                    'color': color_lbl,
+                    'colorSlug': color_slug,
+                    'price': p.get('price', 2400),
+                    'oldPrice': p.get('oldPrice'),
+                    'costPrice': p.get('costPrice'),
+                    'sizes': p.get('sizes', []),
+                    'sizeChart': p.get('sizeChart', []),
+                    'images': p.get('images', []),
+                    'inStock': p.get('inStock', True),
+                    'slug': p.get('slug', ''),
+                },
+            ))
+        else:
+            other_products_nn3x.append(p)
+
+    if nn3x_variations:
+        nn3x_variations.sort(key=lambda item: item[0])
+        ordered_nn3x = [item[1] for item in nn3x_variations]
+        all_nn_sizes = sorted(
+            list(set(s for v in ordered_nn3x for s in v['sizes'])),
+            key=lambda s: float(s.replace(',', '.')) if s.replace(',', '.').replace('.', '', 1).isdigit() else 999,
+        )
+        lead_nn = ordered_nn3x[0]
+        min_p = min(v['price'] for v in ordered_nn3x)
+        max_p = max(v['price'] for v in ordered_nn3x)
+        old_p = max(v.get('oldPrice') or int(round(v['price'] / 0.60)) for v in ordered_nn3x)
+        cost_vals = [v['costPrice'] for v in ordered_nn3x if v.get('costPrice')]
+        parent_nn3x = {
+            'id': lead_nn['id'],
+            'slug': 'nn31-nn36-khutro',
+            'name': 'Зимові кросівки з хутром NN31–NN36',
+            'brand': 'Інші бренди',
+            'brandSlug': 'other',
+            'category': 'Взуття',
+            'categorySlug': 'shoes',
+            'gender': 'men',
+            'genderName': 'Чоловічі',
+            'season': 'winter',
+            'seasonName': 'Зима',
+            'price': min_p,
+            'oldPrice': old_p,
+            'minPrice': min_p,
+            'maxPrice': max_p,
+            'costPrice': min(cost_vals) if cost_vals else 1900,
+            'sku': lead_nn['sku'],
+            'material': 'Замша, шкіра, потовщене хутро, вологостійкий текстиль, піна, гума',
+            'country': "В'єтнам",
+            'sizes': all_nn_sizes,
+            'sizeChart': [
+                {'size': s, 'cm': DEFAULT_MEN_GRID.get(s, '27.0'), 'available': True}
+                for s in all_nn_sizes
+            ],
+            'inStock': True,
+            'isHit': True,
+            'images': [v['images'][0] for v in ordered_nn3x if v.get('images')],
+            'description': (
+                'Чоловічі зимові кросівки з потовщеним хутром (моделі NN31–NN36) у 6 кольорах. '
+                'Водонепроникні матеріали верху із замші та шкіри, тепле густе хутро всередині, '
+                'нековзка зносостійка підошва. Доставка Новою Поштою по Україні протягом 1–2 днів. '
+                'Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. '
+                'Гарантія обміну або повернення — 14 днів.'
+            ),
+            'seo': {
+                'title': 'Зимові кросівки з хутром NN31–NN36 — купити в інтернет-магазині VEXARO',
+                'description': f'Замовляйте чоловічі зимові кросівки з хутром NN31–NN36 у 6 кольорах за ціною від {min_p} ₴. Водонепроникні матеріали, нековзка підошва. Доставка Новою Поштою 1–2 дні, накладений платіж.',
+            },
+            'variations': ordered_nn3x,
+        }
+        products = [parent_nn3x] + other_products_nn3x
+
     # Enforce uniform flat 500 UAH markup on every product and variation
     MARKUP_UAH = 500
     for p in products:
