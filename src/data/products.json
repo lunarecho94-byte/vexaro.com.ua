@@ -120094,8 +120094,8 @@
     "brandSlug": "newbalance",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
+    "gender": "women",
+    "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
     "price": 2800,
@@ -120107,8 +120107,7 @@
     "sizes": [
       "37",
       "38",
-      "41",
-      "43"
+      "41"
     ],
     "sizeChart": [
       {
@@ -120149,7 +120148,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -159551,8 +159550,8 @@
     "brandSlug": "nike",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
+    "gender": "women",
+    "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
     "price": 3000,
@@ -159564,8 +159563,7 @@
     "sizes": [
       "36",
       "37",
-      "38",
-      "42"
+      "38"
     ],
     "sizeChart": [
       {
@@ -159601,7 +159599,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
