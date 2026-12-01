@@ -417,26 +417,6 @@
     ],
     "sizeChart": [
       {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
         "size": "40",
         "cm": "25.5",
         "available": true
@@ -465,11 +445,6 @@
         "size": "45",
         "cm": "29.0",
         "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
       }
     ],
     "inStock": true,
