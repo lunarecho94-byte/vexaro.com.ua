@@ -238,7 +238,7 @@ COLOR_WORDS = {
 }
 
 # Explicitly excluded items per store owner request
-EXCLUDED_SKUS = {'2688', '253863', 'NK163', '226824', 'NN31'}
+EXCLUDED_SKUS = {'2688', '253863', 'NK163', '226824', 'NN31', 'NB132'}
 
 # Pinned products permanently pinned at top by store owner request (supports 'id:...' or SKU)
 PINNED_FILE = os.path.join(SRC_DATA_DIR, 'pinned.json')
