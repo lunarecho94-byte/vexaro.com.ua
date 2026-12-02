@@ -552,6 +552,7 @@
         "sizes": [
           "40",
           "41",
+          "42",
           "43",
           "44",
           "45"
@@ -590,7 +591,7 @@
           {
             "size": "42",
             "cm": "26.5",
-            "available": false
+            "available": true
           },
           {
             "size": "43",
@@ -710,6 +711,7 @@
           "40",
           "41",
           "42",
+          "43",
           "44",
           "45"
         ],
@@ -752,7 +754,7 @@
           {
             "size": "43",
             "cm": "27.5",
-            "available": false
+            "available": true
           },
           {
             "size": "44",
@@ -879,8 +881,7 @@
     "sizes": [
       "37",
       "40",
-      "42",
-      "45"
+      "42"
     ],
     "sizeChart": [
       {
@@ -931,7 +932,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -1816,7 +1817,6 @@
     "sizes": [
       "41",
       "42",
-      "43",
       "44"
     ],
     "sizeChart": [
@@ -1858,7 +1858,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -2420,7 +2420,6 @@
     "sizes": [
       "36",
       "38",
-      "39",
       "41"
     ],
     "sizeChart": [
@@ -2442,7 +2441,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
@@ -2958,98 +2957,6 @@
       "description": "Замовляйте Ugg Ultra Mini Black Leather РОЗПРОДАЖ 36 (арт. UG076) за 1450 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796128170
-  },
-  {
-    "id": "231431",
-    "slug": "nike-zoom-vomero-roam-summit-black-36-dnb169",
-    "name": "NIKE ZOOM VOMERO ROAM SUMMIT BLACK 36",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3000,
-    "oldPrice": 5000,
-    "costPrice": 2500,
-    "sku": "#DNB169",
-    "material": "Текстиль/піна",
-    "country": "В'єтнам",
-    "sizes": [
-      "38",
-      "41",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": true
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/ec61e382-f2f8-448a-ac4d-c8c51ca49715.jpg"
-    ],
-    "description": "Модель: NIKE ZOOM VOMERO ROAM SUMMIT BLACK 36. Артикул: #DNB169. Матеріал: Текстиль/піна. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "NIKE ZOOM VOMERO ROAM SUMMIT BLACK 36 (арт. #DNB169) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте NIKE ZOOM VOMERO ROAM SUMMIT BLACK 36 (арт. #DNB169) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796064702
   },
   {
     "id": "199953",
@@ -5121,98 +5028,6 @@
     "seo": {
       "title": "New Balance 574 Legacy Cordura Black 36 (арт. 1655TP) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте New Balance 574 Legacy Cordura Black 36 (арт. 1655TP) за 2820 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796043102
-  },
-  {
-    "id": "249920",
-    "slug": "nike-air-zoom-vomero-roam-36-3160",
-    "name": "Nike Air Zoom Vomero Roam 36",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "women",
-    "genderName": "Жіночі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3100,
-    "oldPrice": 5167,
-    "costPrice": 2600,
-    "sku": "3160",
-    "material": "Текстиль, шкіра, замша",
-    "country": "В'єтнам",
-    "sizes": [
-      "37",
-      "38",
-      "40"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": true
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": true
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/b3de20d6-f93c-4650-a2bd-d415c9f0b5e8.jpg"
-    ],
-    "description": "Модель: Nike Air Zoom Vomero Roam 36. Артикул: 3160. Матеріал: Текстиль, шкіра, замша. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike Air Zoom Vomero Roam 36 (арт. 3160) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Air Zoom Vomero Roam 36 (арт. 3160) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796043102
   },
@@ -11495,7 +11310,6 @@
     "sizes": [
       "41",
       "44",
-      "45",
       "46"
     ],
     "sizeChart": [
@@ -11547,7 +11361,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -13001,7 +12815,6 @@
     "sizes": [
       "36",
       "37",
-      "38",
       "40"
     ],
     "sizeChart": [
@@ -13018,7 +12831,7 @@
       {
         "size": "38",
         "cm": "24.0",
-        "available": true
+        "available": false
       },
       {
         "size": "39",
@@ -14737,7 +14550,6 @@
     "material": "текстиль+шкіра",
     "country": "Китай",
     "sizes": [
-      "41",
       "42",
       "43",
       "44",
@@ -14772,7 +14584,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -16454,7 +16266,6 @@
     "material": "Термо, Gore Tex",
     "country": "В'єтнам",
     "sizes": [
-      "37",
       "38",
       "39",
       "40",
@@ -16469,7 +16280,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": true
+        "available": false
       },
       {
         "size": "38",
@@ -17685,7 +17496,6 @@
     "material": "Водонепроникний текстиль",
     "country": "Китай",
     "sizes": [
-      "41",
       "42",
       "43",
       "44",
@@ -17720,7 +17530,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -17760,101 +17570,6 @@
     "seo": {
       "title": "Кросівки The North Face Glenclyffe Low GTX Olive (термо)36 (арт. KS 2863) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Кросівки The North Face Glenclyffe Low GTX Olive (термо)36 (арт. KS 2863) за 2950 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "257979",
-    "slug": "krosivky-the-north-face-glenclyffe-hight-black-gray-zyma-36-ks2860",
-    "name": "Кросівки The North Face Glenclyffe Hight Black Gray ЗИМА 36",
-    "brand": "The North Face",
-    "brandSlug": "tnf",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 3350,
-    "oldPrice": 5583,
-    "costPrice": 2850,
-    "sku": "KS 2860",
-    "material": "Водонепроникний текстиль",
-    "country": "Китай",
-    "sizes": [
-      "44",
-      "45",
-      "46"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": true
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/d4b28c95-19e1-4ff8-9ce9-e3398094cf83.jpg",
-      "https://easydrop.one/media/uploads/images/base/808ce3de-63fd-47c7-9957-bde4cec0679e.jpg",
-      "https://easydrop.one/media/uploads/images/base/08420e74-93c5-4eec-aa15-69c7203ea545.jpg",
-      "https://easydrop.one/media/uploads/images/base/f366c0f8-aac5-4e6e-9f2f-a62e000338ab.jpg"
-    ],
-    "description": "Модель: Кросівки The North Face Glenclyffe Hight Black Gray ЗИМА 36. Артикул: KS 2860. Матеріал: Водонепроникний текстиль. Сезон: Зима. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Кросівки The North Face Glenclyffe Hight Black Gray ЗИМА 36 (арт. KS 2860) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Кросівки The North Face Glenclyffe Hight Black Gray ЗИМА 36 (арт. KS 2860) за 3350 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -19367,98 +19082,6 @@
     "seo": {
       "title": "New Balance 9060 (термо)36 (арт. NB517) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте New Balance 9060 (термо)36 (арт. NB517) за 3200 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "257817",
-    "slug": "rivah-flis-36-ntr834",
-    "name": "RIVAH ФЛІС 36",
-    "brand": "Інші бренди",
-    "brandSlug": "other",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 3100,
-    "oldPrice": 5167,
-    "costPrice": 2600,
-    "sku": "NTR834",
-    "material": "Шкіра, гума, вологостійкий текстиль, фліс, текстиль, гума, прошиті",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "44",
-      "46"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": true
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/0785db47-7dd3-4b7b-94c2-12320e9e01f0.jpg"
-    ],
-    "description": "Модель: RIVAH ФЛІС 36. Артикул: NTR834. Матеріал: Шкіра, гума, вологостійкий текстиль, фліс, текстиль, гума, прошиті. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "RIVAH ФЛІС 36 (арт. NTR834) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте RIVAH ФЛІС 36 (арт. NTR834) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -21101,8 +20724,7 @@
       "38",
       "39",
       "40",
-      "41",
-      "42"
+      "41"
     ],
     "sizeChart": [
       {
@@ -21138,7 +20760,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -39043,7 +38665,6 @@
       "39",
       "40",
       "41",
-      "42",
       "43",
       "44",
       "45"
@@ -39077,11 +38698,6 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
         "available": true
       },
       {
@@ -39208,7 +38824,6 @@
           "39",
           "40",
           "41",
-          "42",
           "43",
           "44",
           "45"
@@ -39247,7 +38862,7 @@
           {
             "size": "42",
             "cm": "26.5",
-            "available": true
+            "available": false
           },
           {
             "size": "43",
@@ -49987,7 +49602,6 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
-      "42",
       "43",
       "44"
     ],
@@ -50025,7 +49639,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -52071,98 +51685,6 @@
     "addedAt": 0
   },
   {
-    "id": "249051",
-    "slug": "moncler-trailgrip-gore-tex-grey-36-3007",
-    "name": "Moncler Trailgrip Gore-Tex Grey 36",
-    "brand": "Інші бренди",
-    "brandSlug": "other",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 4000,
-    "oldPrice": 6667,
-    "costPrice": 3500,
-    "sku": "3007",
-    "material": "Кожа , Текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "43",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/49a66f04-d2c6-4494-887d-0515f14bf592.jpeg"
-    ],
-    "description": "Модель: Moncler Trailgrip Gore-Tex Grey 36. Артикул: 3007. Матеріал: Кожа , Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Moncler Trailgrip Gore-Tex Grey 36 (арт. 3007) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Moncler Trailgrip Gore-Tex Grey 36 (арт. 3007) за 4000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
     "id": "249050",
     "slug": "under-armour-echo-black-grey-36-2816",
     "name": "Under Armour Echo Black Grey 36",
@@ -52751,7 +52273,8 @@
       "41",
       "43",
       "44",
-      "45"
+      "45",
+      "46"
     ],
     "sizeChart": [
       {
@@ -52807,7 +52330,7 @@
       {
         "size": "46",
         "cm": "29.5",
-        "available": false
+        "available": true
       }
     ],
     "inStock": true,
@@ -54631,7 +54154,6 @@
     "country": "В'єтнам",
     "sizes": [
       "42",
-      "43",
       "44",
       "45"
     ],
@@ -54674,7 +54196,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -127899,98 +127421,6 @@
     "addedAt": 0
   },
   {
-    "id": "217367",
-    "slug": "reebok-premier-trinity-36-rc87",
-    "name": "Reebok Premier Trinity 36",
-    "brand": "Reebok",
-    "brandSlug": "reebok",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2250,
-    "oldPrice": 3750,
-    "costPrice": 1750,
-    "sku": "RC87",
-    "material": "Шкіра, сітка, гума, текстиль, піна",
-    "country": "В'єтнам",
-    "sizes": [
-      "43",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/7800196b-aeca-48f4-8ef8-799ead7571f0.jpeg"
-    ],
-    "description": "Модель: Reebok Premier Trinity 36. Артикул: RC87. Матеріал: Шкіра, сітка, гума, текстиль, піна. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Reebok Premier Trinity 36 (арт. RC87) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Reebok Premier Trinity 36 (арт. RC87) за 2250 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
     "id": "216459",
     "slug": "krosivky-premiata-mick-black-chorni-36-ks2679",
     "name": "Кросівки Premiata Mick Black (чорні) 36",
@@ -132435,98 +131865,6 @@
     "seo": {
       "title": "New Balance RC56 x Amie Leon Dore 36 (арт. 2897) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте New Balance RC56 x Amie Leon Dore 36 (арт. 2897) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "213374",
-    "slug": "new-balance-574-x-stone-island-36-2896",
-    "name": "New Balance 574 x Stone Island 36",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3300,
-    "oldPrice": 5500,
-    "costPrice": 2800,
-    "sku": "2896",
-    "material": "Замша, текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/6a022bc5-c4b4-42d9-96f4-bcf49a4c0b66.jpg"
-    ],
-    "description": "Модель: New Balance 574 x Stone Island 36. Артикул: 2896. Матеріал: Замша, текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 574 x Stone Island 36 (арт. 2896) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 574 x Stone Island 36 (арт. 2896) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -140657,7 +139995,6 @@
       "41",
       "42",
       "43",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -140704,7 +140041,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -166976,7 +166313,6 @@
         "sizes": [
           "36",
           "37",
-          "38",
           "40",
           "41"
         ],
@@ -166994,7 +166330,7 @@
           {
             "size": "38",
             "cm": "24.0",
-            "available": true
+            "available": false
           },
           {
             "size": "39",
@@ -174509,101 +173845,6 @@
     "seo": {
       "title": "Salomon XT-6 Gore Tex Black White 36 (арт. 0675) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Salomon XT-6 Gore Tex Black White 36 (арт. 0675) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "188070",
-    "slug": "asics-gel-nyc-black-gore-tex-36-das9109",
-    "name": "Asics Gel NYC black Gore-Tex 36",
-    "brand": "Asics",
-    "brandSlug": "asics",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2950,
-    "oldPrice": 4917,
-    "costPrice": 2450,
-    "sku": "#DAS9109",
-    "material": "Сітка,замша,піна,мембрана",
-    "country": "В'єтнам",
-    "sizes": [
-      "42",
-      "43",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/9cd854b7-981a-4c78-85ea-5b2bdbfa1d47.jpeg",
-      "https://easydrop.one/media/uploads/images/base/bdb1262b-6194-4ddf-b05d-c2b83cc603eb.jpeg",
-      "https://easydrop.one/media/uploads/images/base/2e7dec2f-f0e3-4561-a86c-923e00420e5f.jpeg",
-      "https://easydrop.one/media/uploads/images/base/6593a393-2549-437f-b36e-e88bdabc9cc7.jpeg"
-    ],
-    "description": "Модель: Asics Gel NYC black Gore-Tex 36. Артикул: #DAS9109. Матеріал: Сітка,замша,піна,мембрана. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Asics Gel NYC black Gore-Tex 36 (арт. #DAS9109) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Asics Gel NYC black Gore-Tex 36 (арт. #DAS9109) за 2950 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -225710,7 +224951,6 @@
       "40",
       "41",
       "42",
-      "43",
       "44",
       "45"
     ],
@@ -225753,7 +224993,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -232206,99 +231446,6 @@
     "seo": {
       "title": "New Balance 9060 36 (арт. 1881) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте New Balance 9060 36 (арт. 1881) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "141920",
-    "slug": "the-north-face-hoka-skyline-float-x-gore-tex-black-36-1953",
-    "name": "The North Face Hoka Skyline-Float X Gore-Tex Black 36",
-    "brand": "The North Face",
-    "brandSlug": "tnf",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3300,
-    "oldPrice": 5500,
-    "costPrice": 2800,
-    "sku": "1953",
-    "material": "Текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/c53f7c9a-e9fd-464c-86c2-219f8df7a0cb.jpeg"
-    ],
-    "description": "Модель: The North Face Hoka Skyline-Float X Gore-Tex Black 36. Артикул: 1953. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "The North Face Hoka Skyline-Float X Gore-Tex Black 36 (арт. 1953) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте The North Face Hoka Skyline-Float X Gore-Tex Black 36 (арт. 1953) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -241488,8 +240635,7 @@
       "40",
       "41",
       "42",
-      "43",
-      "45"
+      "43"
     ],
     "sizeChart": [
       {
@@ -241540,7 +240686,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -288016,7 +287162,6 @@
     "sizes": [
       "41",
       "42",
-      "43",
       "44"
     ],
     "sizeChart": [
@@ -288058,7 +287203,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
