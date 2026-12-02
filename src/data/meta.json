@@ -1,30 +1,30 @@
 {
-  "total": 3148,
+  "total": 3141,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1140
+      "count": 1136
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 756
+      "count": 755
     },
     {
       "name": "Adidas",
       "slug": "adidas",
-      "count": 300
+      "count": 299
     },
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 261
+      "count": 262
     },
     {
       "name": "Інші бренди",
       "slug": "other",
-      "count": 101
+      "count": 102
     },
     {
       "name": "Salomon",
@@ -37,23 +37,23 @@
       "count": 62
     },
     {
+      "name": "UGG",
+      "slug": "ugg",
+      "count": 56
+    },
+    {
       "name": "Premiata",
       "slug": "premiata",
       "count": 55
     },
     {
-      "name": "UGG",
-      "slug": "ugg",
-      "count": 54
+      "name": "Balenciaga",
+      "slug": "balenciaga",
+      "count": 46
     },
     {
       "name": "Air Jordan",
       "slug": "jordan",
-      "count": 47
-    },
-    {
-      "name": "Balenciaga",
-      "slug": "balenciaga",
       "count": 46
     },
     {
@@ -84,12 +84,12 @@
     {
       "name": "The North Face",
       "slug": "tnf",
-      "count": 18
+      "count": 15
     },
     {
       "name": "Lacoste",
       "slug": "lacoste",
-      "count": 14
+      "count": 13
     },
     {
       "name": "Loro Piana",
@@ -186,14 +186,14 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3148
+      "count": 3141
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1678
+      "count": 1669
     },
     {
       "name": "Жіночі",
@@ -203,19 +203,19 @@
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 575
+      "count": 577
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2879
+      "count": 2873
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 269
+      "count": 268
     }
   ],
   "sizes": [
