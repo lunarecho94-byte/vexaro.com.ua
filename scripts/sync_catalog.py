@@ -3213,13 +3213,15 @@ def main():
         }
         products = [parent_lacquer_zip] + other_products_15
 
-    # Group NN32–NN36 winter fur variations into a single parent product
+    # Group NN32–NN38 winter fur variations into a single parent product
     NN3X_META = {
         'NN32': ('NN32 Темно-сірий', 'nn32-dark-grey', 1),
         'NN33': ('NN33 Сірий / Крем', 'nn33-grey-cream', 2),
         'NN34': ('NN34 Чорний / Білий', 'nn34-black-white', 3),
         'NN35': ('NN35 Графіт', 'nn35-graphite', 4),
         'NN36': ('NN36 Коричневий', 'nn36-brown', 5),
+        'NN37': ('NN37 Світло-сірий / Крем', 'nn37-light-grey-cream', 6),
+        'NN38': ('NN38 Сірий', 'nn38-grey', 7),
     }
     nn3x_variations = []
     other_products_nn3x = []
@@ -3261,8 +3263,8 @@ def main():
         cost_vals = [v['costPrice'] for v in ordered_nn3x if v.get('costPrice')]
         parent_nn3x = {
             'id': lead_nn['id'],
-            'slug': 'nn32-nn36-khutro',
-            'name': 'Зимові кросівки з хутром NN32–NN36',
+            'slug': 'nn32-nn38-khutro',
+            'name': 'Зимові кросівки з хутром NN32–NN38',
             'brand': 'Інші бренди',
             'brandSlug': 'other',
             'category': 'Взуття',
@@ -3288,15 +3290,15 @@ def main():
             'isHit': True,
             'images': [v['images'][0] for v in ordered_nn3x if v.get('images')],
             'description': (
-                'Чоловічі зимові кросівки з потовщеним хутром (моделі NN32–NN36) у 5 кольорах. '
+                'Чоловічі зимові кросівки з потовщеним хутром (моделі NN32–NN38) у 7 кольорах. '
                 'Водонепроникні матеріали верху із замші та шкіри, тепле густе хутро всередині, '
                 'нековзка зносостійка підошва. Доставка Новою Поштою по Україні протягом 1–2 днів. '
                 'Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. '
                 'Гарантія обміну або повернення — 14 днів.'
             ),
             'seo': {
-                'title': 'Зимові кросівки з хутром NN32–NN36 — купити в інтернет-магазині VEXARO',
-                'description': f'Замовляйте чоловічі зимові кросівки з хутром NN32–NN36 у 5 кольорах за ціною від {min_p} ₴. Водонепроникні матеріали, нековзка підошва. Доставка Новою Поштою 1–2 дні, накладений платіж.',
+                'title': 'Зимові кросівки з хутром NN32–NN38 — купити в інтернет-магазині VEXARO',
+                'description': f'Замовляйте чоловічі зимові кросівки з хутром NN32–NN38 у 7 кольорах за ціною від {min_p} ₴. Водонепроникні матеріали, нековзка підошва. Доставка Новою Поштою 1–2 дні, накладений платіж.',
             },
             'variations': ordered_nn3x,
         }

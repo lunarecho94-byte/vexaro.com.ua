@@ -14,7 +14,22 @@ const nextConfig = {
       },
       {
         source: '/product/nn31-nn36-khutro',
-        destination: '/product/nn32-nn36-khutro',
+        destination: '/product/nn32-nn38-khutro',
+        permanent: true,
+      },
+      {
+        source: '/product/nn32-nn36-khutro',
+        destination: '/product/nn32-nn38-khutro',
+        permanent: true,
+      },
+      {
+        source: '/product/nn35-khutro-36-nn37',
+        destination: '/product/nn32-nn38-khutro',
+        permanent: true,
+      },
+      {
+        source: '/product/nn36-khutro-36-nn38',
+        destination: '/product/nn32-nn38-khutro',
         permanent: true,
       },
     ];

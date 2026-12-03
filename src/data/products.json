@@ -389,8 +389,8 @@
   },
   {
     "id": "262285",
-    "slug": "nn32-nn36-khutro",
-    "name": "Зимові кросівки з хутром NN32–NN36",
+    "slug": "nn32-nn38-khutro",
+    "name": "Зимові кросівки з хутром NN32–NN38",
     "brand": "Інші бренди",
     "brandSlug": "other",
     "category": "Взуття",
@@ -454,12 +454,14 @@
       "https://easydrop.one/media/uploads/images/base/9f8f5dc2-cd50-4505-a7e3-a956eddb7944.jpg",
       "https://easydrop.one/media/uploads/images/base/87406570-3421-4cf7-9c3e-631a6021a5f6.jpg",
       "https://easydrop.one/media/uploads/images/base/bb078526-9250-467f-bd26-57553735b4b5.jpg",
-      "https://easydrop.one/media/uploads/images/base/b192bf88-5d34-425d-be17-500b13190b8a.jpg"
+      "https://easydrop.one/media/uploads/images/base/b192bf88-5d34-425d-be17-500b13190b8a.jpg",
+      "https://easydrop.one/media/uploads/images/base/ab9cf10f-5771-468d-8401-476951319866.jpeg",
+      "https://easydrop.one/media/uploads/images/base/7f1c25b0-f6dc-4eb4-9a96-762747406e90.jpeg"
     ],
-    "description": "Чоловічі зимові кросівки з потовщеним хутром (моделі NN32–NN36) у 5 кольорах. Водонепроникні матеріали верху із замші та шкіри, тепле густе хутро всередині, нековзка зносостійка підошва. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "description": "Чоловічі зимові кросівки з потовщеним хутром (моделі NN32–NN38) у 7 кольорах. Водонепроникні матеріали верху із замші та шкіри, тепле густе хутро всередині, нековзка зносостійка підошва. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
-      "title": "Зимові кросівки з хутром NN32–NN36 — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте чоловічі зимові кросівки з хутром NN32–NN36 у 5 кольорах за ціною від 2400 ₴. Водонепроникні матеріали, нековзка підошва. Доставка Новою Поштою 1–2 дні, накладений платіж."
+      "title": "Зимові кросівки з хутром NN32–NN38 — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте чоловічі зимові кросівки з хутром NN32–NN38 у 7 кольорах за ціною від 2400 ₴. Водонепроникні матеріали, нековзка підошва. Доставка Новою Поштою 1–2 дні, накладений платіж."
     },
     "variations": [
       {
@@ -856,197 +858,165 @@
         ],
         "inStock": true,
         "slug": "nn35-khutro-36-nn36"
+      },
+      {
+        "id": "262500",
+        "sku": "NN37",
+        "color": "NN37 Світло-сірий / Крем",
+        "colorSlug": "nn37-light-grey-cream",
+        "price": 2400,
+        "oldPrice": 4000,
+        "costPrice": 1900,
+        "sizes": [
+          "40",
+          "42",
+          "43",
+          "44"
+        ],
+        "sizeChart": [
+          {
+            "size": "36",
+            "cm": "22.5",
+            "available": false
+          },
+          {
+            "size": "37",
+            "cm": "23.5",
+            "available": false
+          },
+          {
+            "size": "38",
+            "cm": "24.0",
+            "available": false
+          },
+          {
+            "size": "39",
+            "cm": "25.0",
+            "available": false
+          },
+          {
+            "size": "40",
+            "cm": "25.5",
+            "available": true
+          },
+          {
+            "size": "41",
+            "cm": "26.0",
+            "available": false
+          },
+          {
+            "size": "42",
+            "cm": "26.5",
+            "available": true
+          },
+          {
+            "size": "43",
+            "cm": "27.5",
+            "available": true
+          },
+          {
+            "size": "44",
+            "cm": "28.0",
+            "available": true
+          },
+          {
+            "size": "45",
+            "cm": "29.0",
+            "available": false
+          },
+          {
+            "size": "46",
+            "cm": "29.5",
+            "available": false
+          }
+        ],
+        "images": [
+          "https://easydrop.one/media/uploads/images/base/ab9cf10f-5771-468d-8401-476951319866.jpeg"
+        ],
+        "inStock": true,
+        "slug": "nn35-khutro-36-nn37"
+      },
+      {
+        "id": "262501",
+        "sku": "NN38",
+        "color": "NN38 Сірий",
+        "colorSlug": "nn38-grey",
+        "price": 2400,
+        "oldPrice": 4000,
+        "costPrice": 1900,
+        "sizes": [
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45"
+        ],
+        "sizeChart": [
+          {
+            "size": "36",
+            "cm": "22.5",
+            "available": false
+          },
+          {
+            "size": "37",
+            "cm": "23.5",
+            "available": false
+          },
+          {
+            "size": "38",
+            "cm": "24.0",
+            "available": false
+          },
+          {
+            "size": "39",
+            "cm": "25.0",
+            "available": false
+          },
+          {
+            "size": "40",
+            "cm": "25.5",
+            "available": true
+          },
+          {
+            "size": "41",
+            "cm": "26.0",
+            "available": true
+          },
+          {
+            "size": "42",
+            "cm": "26.5",
+            "available": true
+          },
+          {
+            "size": "43",
+            "cm": "27.5",
+            "available": true
+          },
+          {
+            "size": "44",
+            "cm": "28.0",
+            "available": true
+          },
+          {
+            "size": "45",
+            "cm": "29.0",
+            "available": true
+          },
+          {
+            "size": "46",
+            "cm": "29.5",
+            "available": false
+          }
+        ],
+        "images": [
+          "https://easydrop.one/media/uploads/images/base/7f1c25b0-f6dc-4eb4-9a96-762747406e90.jpeg"
+        ],
+        "inStock": true,
+        "slug": "nn36-khutro-36-nn38"
       }
     ],
     "addedAt": 1796131626
-  },
-  {
-    "id": "262501",
-    "slug": "nn36-khutro-36-nn38",
-    "name": "NN36 ХУТРО 36",
-    "brand": "Інші бренди",
-    "brandSlug": "other",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2400,
-    "oldPrice": 4000,
-    "costPrice": 1900,
-    "sku": "NN38",
-    "material": "Шкіра, хутро, вологостійкий текстиль, піна, гума",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "42",
-      "43",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/7f1c25b0-f6dc-4eb4-9a96-762747406e90.jpeg"
-    ],
-    "description": "Модель: NN36 ХУТРО 36. Артикул: NN38. Матеріал: Шкіра, хутро, вологостійкий текстиль, піна, гума. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "NN36 ХУТРО 36 (арт. NN38) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте NN36 ХУТРО 36 (арт. NN38) за 2400 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796242618
-  },
-  {
-    "id": "262500",
-    "slug": "nn35-khutro-36-nn37",
-    "name": "NN35 ХУТРО 36",
-    "brand": "Інші бренди",
-    "brandSlug": "other",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2400,
-    "oldPrice": 4000,
-    "costPrice": 1900,
-    "sku": "NN37",
-    "material": "Замша, шкіра, хутро, вологостійкий текстиль, піна, гума",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "42",
-      "43",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/ab9cf10f-5771-468d-8401-476951319866.jpeg"
-    ],
-    "description": "Модель: NN35 ХУТРО 36. Артикул: NN37. Матеріал: Замша, шкіра, хутро, вологостійкий текстиль, піна, гума. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "NN35 ХУТРО 36 (арт. NN37) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте NN35 ХУТРО 36 (арт. NN37) за 2400 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796242618
   },
   {
     "id": "262461",
