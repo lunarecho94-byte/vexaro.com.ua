@@ -6308,9 +6308,9 @@
     "genderName": "Чоловічі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 2700,
-    "oldPrice": 4500,
-    "costPrice": 2200,
+    "price": 2600,
+    "oldPrice": 4333,
+    "costPrice": 2100,
     "sku": "1143",
     "material": "Gore Tex, термо",
     "country": "В'єтнам",
@@ -6387,7 +6387,7 @@
     "description": "Модель: Nike Rivah Low Black Khaki Gore Tex 36. Артикул: 1143. Матеріал: Gore Tex, термо. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Nike Rivah Low Black Khaki Gore Tex 36 (арт. 1143) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Rivah Low Black Khaki Gore Tex 36 (арт. 1143) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Nike Rivah Low Black Khaki Gore Tex 36 (арт. 1143) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796043102
   },
@@ -6685,9 +6685,9 @@
     "genderName": "Чоловічі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 2700,
-    "oldPrice": 4500,
-    "costPrice": 2200,
+    "price": 2600,
+    "oldPrice": 4333,
+    "costPrice": 2100,
     "sku": "1142",
     "material": "Термо, Gore Tex",
     "country": "В'єтнам",
@@ -6764,7 +6764,7 @@
     "description": "Модель: Nike Rivah Low Black Gore Tex 36. Артикул: 1142. Матеріал: Термо, Gore Tex. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Nike Rivah Low Black Gore Tex 36 (арт. 1142) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Rivah Low Black Gore Tex 36 (арт. 1142) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Nike Rivah Low Black Gore Tex 36 (арт. 1142) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796043102
   },
@@ -22937,7 +22937,6 @@
       "41",
       "42",
       "43",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -22984,7 +22983,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -56152,7 +56151,6 @@
     "country": "В'єтнам",
     "sizes": [
       "36",
-      "37",
       "38",
       "39",
       "40"
@@ -56166,7 +56164,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": true
+        "available": false
       },
       {
         "size": "38",
@@ -62428,7 +62426,6 @@
     "material": "Текстиль, шкіра",
     "country": "В'єтнам",
     "sizes": [
-      "41",
       "42",
       "43",
       "44",
@@ -62463,7 +62460,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -84299,8 +84296,7 @@
     "sizes": [
       "36",
       "38",
-      "39",
-      "41"
+      "39"
     ],
     "sizeChart": [
       {
@@ -84331,7 +84327,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -148091,7 +148087,6 @@
       "36",
       "38",
       "41",
-      "43",
       "45"
     ],
     "sizeChart": [
@@ -148133,7 +148128,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -160742,8 +160737,7 @@
       "40",
       "41",
       "43",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -160794,7 +160788,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -185856,8 +185850,8 @@
     "brandSlug": "salomon",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
+    "gender": "women",
+    "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
     "price": 3100,
@@ -185869,8 +185863,7 @@
     "sizes": [
       "36",
       "38",
-      "40",
-      "44"
+      "40"
     ],
     "sizeChart": [
       {
@@ -185916,7 +185909,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -190677,7 +190670,6 @@
       "39",
       "40",
       "41",
-      "42",
       "43",
       "45"
     ],
@@ -190715,7 +190707,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
