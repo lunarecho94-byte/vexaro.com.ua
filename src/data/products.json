@@ -632,23 +632,115 @@
     "addedAt": 1796131626
   },
   {
-    "id": "249272",
-    "slug": "nike-acg-air-terra-antarktik-gore-tex-black-white-36-nk169",
-    "name": "Nike ACG Air Terra Antarktik GORE-TEX Black White 36",
-    "brand": "Nike",
-    "brandSlug": "nike",
+    "id": "259859",
+    "slug": "asics-gel-pickah-white-black-36-das2018",
+    "name": "ASICS Gel-Pickah white black 36",
+    "brand": "Asics",
+    "brandSlug": "asics",
     "category": "Взуття",
     "categorySlug": "shoes",
     "gender": "men",
     "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 3300,
-    "oldPrice": 5500,
-    "costPrice": 2800,
-    "sku": "NK169",
-    "material": "Текстиль",
-    "country": "Китай",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3100,
+    "oldPrice": 5167,
+    "costPrice": 2600,
+    "sku": "#DAS2018",
+    "material": "Сітка,текстиль,піна",
+    "country": "В'єтнам",
+    "sizes": [
+      "40",
+      "41",
+      "44"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/d2f1be0a-aea0-4e88-8ebb-08b34dacc560.jpeg"
+    ],
+    "description": "Модель: ASICS Gel-Pickah white black 36. Артикул: #DAS2018. Матеріал: Сітка,текстиль,піна. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "ASICS Gel-Pickah white black 36 (арт. #DAS2018) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте ASICS Gel-Pickah white black 36 (арт. #DAS2018) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796333532
+  },
+  {
+    "id": "259858",
+    "slug": "asics-gel-pickah-grey-black-36-das2017",
+    "name": "ASICS Gel-Pickah grey black 36",
+    "brand": "Asics",
+    "brandSlug": "asics",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3100,
+    "oldPrice": 5167,
+    "costPrice": 2600,
+    "sku": "#DAS2017",
+    "material": "Сітка,текстиль,піна",
+    "country": "В'єтнам",
     "sizes": [
       "40",
       "41",
@@ -705,283 +797,6 @@
         "size": "45",
         "cm": "29.0",
         "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/e492704e-b0d4-4dc7-bee3-f334f9effb85.jpeg"
-    ],
-    "description": "Модель: Nike ACG Air Terra Antarktik GORE-TEX Black White 36. Артикул: NK169. Матеріал: Текстиль. Сезон: Зима. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike ACG Air Terra Antarktik GORE-TEX Black White 36 (арт. NK169) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike ACG Air Terra Antarktik GORE-TEX Black White 36 (арт. NK169) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796373897
-  },
-  {
-    "id": "137548",
-    "slug": "ugg-ultra-mini-platform-beige-xl-36-ug116",
-    "name": "Ugg Ultra Mini Platform Beige XL 36",
-    "brand": "UGG",
-    "brandSlug": "ugg",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "women",
-    "genderName": "Жіночі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2500,
-    "oldPrice": 4167,
-    "costPrice": 2000,
-    "sku": "UG116",
-    "material": "Замша/Овчина",
-    "country": "-",
-    "sizes": [
-      "38",
-      "39",
-      "40"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": true
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": true
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/d37f5022-3d43-4c2d-b0f7-1de1ffa321f7.jpeg"
-    ],
-    "description": "Модель: Ugg Ultra Mini Platform Beige XL 36. Артикул: UG116. Матеріал: Замша/Овчина. Сезон: Зима. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Ugg Ultra Mini Platform Beige XL 36 (арт. UG116) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Ugg Ultra Mini Platform Beige XL 36 (арт. UG116) за 2500 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796373897
-  },
-  {
-    "id": "27873",
-    "slug": "ugg-classic-mini-ii-zip-boot-rozprodazh-36-ug081",
-    "name": "Ugg classic mini II Zip Boot РОЗПРОДАЖ 36",
-    "brand": "UGG",
-    "brandSlug": "ugg",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "women",
-    "genderName": "Жіночі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 1450,
-    "oldPrice": 2417,
-    "costPrice": 950,
-    "sku": "UG081",
-    "material": "Шкіра/Овчина",
-    "country": "-",
-    "sizes": [
-      "36",
-      "37",
-      "39"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": true
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": true
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": true
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/item_876/164fbb78-324a-43d2-9b99-05b66f10900e.webp"
-    ],
-    "description": "Модель: Ugg classic mini II Zip Boot РОЗПРОДАЖ 36. Артикул: UG081. Матеріал: Шкіра/Овчина. Сезон: Зима. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Ugg classic mini II Zip Boot РОЗПРОДАЖ 36 (арт. UG081) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Ugg classic mini II Zip Boot РОЗПРОДАЖ 36 (арт. UG081) за 1450 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796373897
-  },
-  {
-    "id": "259858",
-    "slug": "asics-gel-pickah-grey-black-36-das2017",
-    "name": "ASICS Gel-Pickah grey black 36",
-    "brand": "Asics",
-    "brandSlug": "asics",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3100,
-    "oldPrice": 5167,
-    "costPrice": 2600,
-    "sku": "#DAS2017",
-    "material": "Сітка,текстиль,піна",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "42",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
       },
       {
         "size": "46",
@@ -1566,6 +1381,190 @@
     "seo": {
       "title": "Кросівки The North Face Glenclyffe Hight Black ЗИМА 36 (арт. KS 2858) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Кросівки The North Face Glenclyffe Hight Black ЗИМА 36 (арт. KS 2858) за 3350 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796315264
+  },
+  {
+    "id": "257946",
+    "slug": "ugg-black-36-1113",
+    "name": "UGG Black 36",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 3100,
+    "oldPrice": 5167,
+    "costPrice": 2600,
+    "sku": "1113",
+    "material": "Замш хутро",
+    "country": "В'єтнам",
+    "sizes": [
+      "38",
+      "40",
+      "41"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/a0f35570-194c-4dc6-8bf0-b137a72f7aae.jpeg"
+    ],
+    "description": "Модель: UGG Black 36. Артикул: 1113. Матеріал: Замш хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "UGG Black 36 (арт. 1113) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте UGG Black 36 (арт. 1113) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796315264
+  },
+  {
+    "id": "257817",
+    "slug": "rivah-flis-36-ntr834",
+    "name": "RIVAH ФЛІС 36",
+    "brand": "Інші бренди",
+    "brandSlug": "other",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 3100,
+    "oldPrice": 5167,
+    "costPrice": 2600,
+    "sku": "NTR834",
+    "material": "Шкіра, гума, вологостійкий текстиль, фліс, текстиль, гума, прошиті",
+    "country": "В'єтнам",
+    "sizes": [
+      "41",
+      "44",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/0785db47-7dd3-4b7b-94c2-12320e9e01f0.jpg"
+    ],
+    "description": "Модель: RIVAH ФЛІС 36. Артикул: NTR834. Матеріал: Шкіра, гума, вологостійкий текстиль, фліс, текстиль, гума, прошиті. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "RIVAH ФЛІС 36 (арт. NTR834) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте RIVAH ФЛІС 36 (арт. NTR834) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796315264
   },
@@ -2211,6 +2210,98 @@
     "seo": {
       "title": "New Balance 9060 36 (арт. 2788) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте New Balance 9060 36 (арт. 2788) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796315264
+  },
+  {
+    "id": "196702",
+    "slug": "2586-ugg-funkarra-36-2586",
+    "name": "2586 UGG Funkarra 36",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 3000,
+    "oldPrice": 5000,
+    "costPrice": 2500,
+    "sku": "2586",
+    "material": "Замша, овчина",
+    "country": "В'єтнам",
+    "sizes": [
+      "38",
+      "39",
+      "40"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": true
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/dc17de5d-7ee2-4431-bdb3-edebdd91001b.jpg"
+    ],
+    "description": "Модель: 2586 UGG Funkarra 36. Артикул: 2586. Матеріал: Замша, овчина. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "2586 UGG Funkarra 36 (арт. 2586) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте 2586 UGG Funkarra 36 (арт. 2586) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796315264
   },
@@ -2961,6 +3052,98 @@
     "seo": {
       "title": "Nike V2K (термо)36 (арт. NTR791) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Nike V2K (термо)36 (арт. NTR791) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796296954
+  },
+  {
+    "id": "188021",
+    "slug": "salomon-xt-6-gore-tex-all-black-36-1910",
+    "name": "Salomon Xt-6 Gore-Tex All Black 36",
+    "brand": "Salomon",
+    "brandSlug": "salomon",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 3100,
+    "oldPrice": 5167,
+    "costPrice": 2600,
+    "sku": "1910",
+    "material": "Текстиь",
+    "country": "В'єтнам",
+    "sizes": [
+      "40",
+      "41",
+      "43"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/87b71926-4194-42ac-867f-d099a17121e4.jpeg"
+    ],
+    "description": "Модель: Salomon Xt-6 Gore-Tex All Black 36. Артикул: 1910. Матеріал: Текстиь. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Salomon Xt-6 Gore-Tex All Black 36 (арт. 1910) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Salomon Xt-6 Gore-Tex All Black 36 (арт. 1910) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796296954
   },
@@ -4309,6 +4492,7 @@
       "42",
       "43",
       "44",
+      "45",
       "46"
     ],
     "sizeChart": [
@@ -4360,7 +4544,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": false
+        "available": true
       },
       {
         "size": "46",
@@ -10935,6 +11119,7 @@
     "country": "-",
     "sizes": [
       "36",
+      "40",
       "41",
       "44"
     ],
@@ -10962,7 +11147,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": false
+        "available": true
       },
       {
         "size": "41",
@@ -12467,6 +12652,7 @@
     "country": "В'єтнам",
     "sizes": [
       "37",
+      "39",
       "41",
       "42",
       "43"
@@ -12490,7 +12676,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": false
+        "available": true
       },
       {
         "size": "40",
@@ -16968,7 +17154,8 @@
     "sizes": [
       "41",
       "42",
-      "44"
+      "44",
+      "45"
     ],
     "sizeChart": [
       {
@@ -17019,7 +17206,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": false
+        "available": true
       },
       {
         "size": "46",
@@ -17829,6 +18016,7 @@
     "country": "В'єтнам",
     "sizes": [
       "36",
+      "37",
       "40",
       "41"
     ],
@@ -17841,7 +18029,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": false
+        "available": true
       },
       {
         "size": "38",
@@ -24279,7 +24467,8 @@
       "42",
       "43",
       "44",
-      "45"
+      "45",
+      "46"
     ],
     "sizeChart": [
       {
@@ -24335,7 +24524,7 @@
       {
         "size": "46",
         "cm": "29.5",
-        "available": false
+        "available": true
       }
     ],
     "inStock": true,
@@ -26569,7 +26758,6 @@
       "36",
       "37",
       "38",
-      "39",
       "40",
       "41",
       "42",
@@ -26596,7 +26784,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
@@ -40122,6 +40310,7 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
+      "43",
       "44",
       "45",
       "46"
@@ -40165,7 +40354,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -80303,6 +80492,98 @@
     "seo": {
       "title": "New Balance 574 36 (арт. NB443) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте New Balance 574 36 (арт. NB443) за 2500 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
+    "id": "240909",
+    "slug": "new-balance-574-36-nb467",
+    "name": "New Balance 574 36",
+    "brand": "New Balance",
+    "brandSlug": "newbalance",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2500,
+    "oldPrice": 4167,
+    "costPrice": 2000,
+    "sku": "NB467",
+    "material": "Замша, шкіра, сітка, гума, текстиль, піна",
+    "country": "В'єтнам",
+    "sizes": [
+      "43",
+      "44",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "23.0",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/181bb5ad-c3f0-4f80-898a-39757d6e5289.jpg"
+    ],
+    "description": "Модель: New Balance 574 36. Артикул: NB467. Матеріал: Замша, шкіра, сітка, гума, текстиль, піна. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "New Balance 574 36 (арт. NB467) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте New Balance 574 36 (арт. NB467) за 2500 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -143580,6 +143861,7 @@
     "sizes": [
       "41",
       "42",
+      "43",
       "44"
     ],
     "sizeChart": [
@@ -143621,7 +143903,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -204344,7 +204626,6 @@
     "country": "В'єтнам",
     "sizes": [
       "38",
-      "39",
       "41",
       "43",
       "44",
@@ -204369,7 +204650,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
@@ -220718,8 +220999,7 @@
       "40",
       "42",
       "43",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -220770,7 +221050,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -233319,6 +233599,101 @@
     "addedAt": 0
   },
   {
+    "id": "139558",
+    "slug": "salomon-xt-6-expanse-grey-black-gore-tex-36-dsol02",
+    "name": "Salomon XT-6 Expanse Grey Black Gore-Tex 36",
+    "brand": "Salomon",
+    "brandSlug": "salomon",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3100,
+    "oldPrice": 5167,
+    "costPrice": 2600,
+    "sku": "#DSOL02",
+    "material": "Текстиль,Gore-Tex",
+    "country": "В'єтнам",
+    "sizes": [
+      "41",
+      "42",
+      "43"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/96c457c4-f3e0-4781-8149-60d2d6a5aa2d.jpg",
+      "https://easydrop.one/media/uploads/images/base/acf141b6-fd9f-4804-a52b-95e99b80b698.jpg",
+      "https://easydrop.one/media/uploads/images/base/0291e263-505c-4f55-ae64-416d51a7a114.jpg",
+      "https://easydrop.one/media/uploads/images/base/d402631c-e0cf-4909-b6db-6a52f85bc2f2.jpg"
+    ],
+    "description": "Модель: Salomon XT-6 Expanse Grey Black Gore-Tex 36. Артикул: #DSOL02. Матеріал: Текстиль,Gore-Tex. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Salomon XT-6 Expanse Grey Black Gore-Tex 36 (арт. #DSOL02) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Salomon XT-6 Expanse Grey Black Gore-Tex 36 (арт. #DSOL02) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
     "id": "139550",
     "slug": "asics-gel-kahana-8-black-grey-gor-tex-termo-36-das06",
     "name": "Asics Gel-Kahana 8 Black grey Gor-Tex + (термо)36",
@@ -239972,7 +240347,9 @@
     "sizes": [
       "36",
       "37",
-      "39"
+      "38",
+      "39",
+      "41"
     ],
     "sizeChart": [
       {
@@ -239988,7 +240365,7 @@
       {
         "size": "38",
         "cm": "24.0",
-        "available": false
+        "available": true
       },
       {
         "size": "39",
@@ -240003,7 +240380,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -240160,6 +240537,7 @@
       "37",
       "38",
       "39",
+      "40",
       "41",
       "42",
       "43"
@@ -240188,7 +240566,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": false
+        "available": true
       },
       {
         "size": "41",
@@ -242039,7 +242417,6 @@
       "40",
       "41",
       "42",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -242086,7 +242463,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -255095,7 +255472,6 @@
       "36",
       "37",
       "38",
-      "39",
       "40",
       "41",
       "42",
@@ -255122,7 +255498,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
