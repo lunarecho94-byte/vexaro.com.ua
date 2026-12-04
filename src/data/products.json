@@ -167,7 +167,6 @@
           "41",
           "42",
           "43",
-          "44",
           "45"
         ],
         "sizeChart": [
@@ -214,7 +213,7 @@
           {
             "size": "44",
             "cm": "28.0",
-            "available": true
+            "available": false
           },
           {
             "size": "45",
@@ -243,11 +242,9 @@
         "costPrice": 1900,
         "sizes": [
           "40",
-          "41",
           "42",
           "43",
-          "44",
-          "45"
+          "44"
         ],
         "sizeChart": [
           {
@@ -278,7 +275,7 @@
           {
             "size": "41",
             "cm": "26.0",
-            "available": true
+            "available": false
           },
           {
             "size": "42",
@@ -298,7 +295,7 @@
           {
             "size": "45",
             "cm": "29.0",
-            "available": true
+            "available": false
           },
           {
             "size": "46",
@@ -403,7 +400,6 @@
           "40",
           "41",
           "42",
-          "43",
           "44",
           "45"
         ],
@@ -446,7 +442,7 @@
           {
             "size": "43",
             "cm": "27.5",
-            "available": true
+            "available": false
           },
           {
             "size": "44",
@@ -632,9 +628,9 @@
     "addedAt": 1796131626
   },
   {
-    "id": "259607",
-    "slug": "ugg-lo-lowmel-sneaker-brown-36-1126",
-    "name": "UGG Lo Lowmel Sneaker Brown 36",
+    "id": "262773",
+    "slug": "ugg-36-1146",
+    "name": "UGG 36",
     "brand": "UGG",
     "brandSlug": "ugg",
     "category": "Взуття",
@@ -643,16 +639,18 @@
     "genderName": "Жіночі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 4300,
-    "oldPrice": 7167,
-    "costPrice": 3800,
-    "sku": "1126",
+    "price": 3000,
+    "oldPrice": 5000,
+    "costPrice": 2500,
+    "sku": "1146",
     "material": "Хутро",
     "country": "В'єтнам",
     "sizes": [
       "37",
+      "38",
       "39",
-      "40"
+      "40",
+      "41"
     ],
     "sizeChart": [
       {
@@ -668,7 +666,7 @@
       {
         "size": "38",
         "cm": "24.0",
-        "available": false
+        "available": true
       },
       {
         "size": "39",
@@ -679,6 +677,565 @@
         "size": "40",
         "cm": "25.5",
         "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/9ba3ed00-408f-46eb-9c7a-0e21019aa314.jpeg"
+    ],
+    "description": "Модель: UGG 36. Артикул: 1146. Матеріал: Хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "UGG 36 (арт. 1146) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте UGG 36 (арт. 1146) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796414563
+  },
+  {
+    "id": "254042",
+    "slug": "asics-gel-pickax-black-grey-36-1062",
+    "name": "Asics Gel-Pickax Black Grey 36",
+    "brand": "Asics",
+    "brandSlug": "asics",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3000,
+    "oldPrice": 5000,
+    "costPrice": 2500,
+    "sku": "1062",
+    "material": "Текстиль",
+    "country": "В'єтнам",
+    "sizes": [
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": true
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": true
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/464a3a0e-b25d-42d4-bd30-47869fcd6ea6.jpeg"
+    ],
+    "description": "Модель: Asics Gel-Pickax Black Grey 36. Артикул: 1062. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Asics Gel-Pickax Black Grey 36 (арт. 1062) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Asics Gel-Pickax Black Grey 36 (арт. 1062) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796414563
+  },
+  {
+    "id": "249656",
+    "slug": "krosivky-nike-air-jordan-5-retro-x-off-white-gray-36-ks2807",
+    "name": "Кросівки Nike Air Jordan 5 Retro X Off-White Gray 36",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3020,
+    "oldPrice": 5033,
+    "costPrice": 2520,
+    "sku": "KS 2807",
+    "material": "Текстиль",
+    "country": "Китай",
+    "sizes": [
+      "43",
+      "44",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/5faa605d-71f5-490c-b66a-3bd9ab8dd1ad.jpg",
+      "https://easydrop.one/media/uploads/images/base/52258b17-6de8-4ecd-869e-6a1e65a7efd1.jpg",
+      "https://easydrop.one/media/uploads/images/base/83380216-e9d4-4f1a-9f8c-db64484af74e.jpg",
+      "https://easydrop.one/media/uploads/images/base/adfb60e4-e5c9-4965-a963-c0806d9b34be.jpg"
+    ],
+    "description": "Модель: Кросівки Nike Air Jordan 5 Retro X Off-White Gray 36. Артикул: KS 2807. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Кросівки Nike Air Jordan 5 Retro X Off-White Gray 36 (арт. KS 2807) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Кросівки Nike Air Jordan 5 Retro X Off-White Gray 36 (арт. KS 2807) за 3020 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796414563
+  },
+  {
+    "id": "243482",
+    "slug": "salomon-speed-cross-pro-gore-tex-thinsulate-black-white-36-2996",
+    "name": "Salomon Speed Cross Pro Gore-Tex Thinsulate Black White 36",
+    "brand": "Salomon",
+    "brandSlug": "salomon",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 3000,
+    "oldPrice": 5000,
+    "costPrice": 2500,
+    "sku": "2996",
+    "material": "Кожа , Текстиль",
+    "country": "В'єтнам",
+    "sizes": [
+      "41",
+      "43",
+      "46"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": true
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/d4f8ae95-ae50-4989-a594-5dc951f68545.jpeg"
+    ],
+    "description": "Модель: Salomon Speed Cross Pro Gore-Tex Thinsulate Black White 36. Артикул: 2996. Матеріал: Кожа , Текстиль. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Salomon Speed Cross Pro Gore-Tex Thinsulate Black White 36 (арт. 2996) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Salomon Speed Cross Pro Gore-Tex Thinsulate Black White 36 (арт. 2996) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796414563
+  },
+  {
+    "id": "225030",
+    "slug": "salomon-xt-6-soft-ground-gore-tex-termo-36-3216",
+    "name": "Salomon XT-6 Soft Ground | Gore-Tex | (термо)36",
+    "brand": "Salomon",
+    "brandSlug": "salomon",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 3000,
+    "oldPrice": 5000,
+    "costPrice": 2500,
+    "sku": "3216",
+    "material": "Текстиль",
+    "country": "В'єтнам",
+    "sizes": [
+      "40",
+      "41",
+      "42"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/124e5c78-8bf7-4303-a180-9f317a44b0c8.jpg"
+    ],
+    "description": "Модель: Salomon XT-6 Soft Ground | Gore-Tex | (термо)36. Артикул: 3216. Матеріал: Текстиль. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Salomon XT-6 Soft Ground | Gore-Tex | (термо)36 (арт. 3216) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Salomon XT-6 Soft Ground | Gore-Tex | (термо)36 (арт. 3216) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796414563
+  },
+  {
+    "id": "210231",
+    "slug": "asics-gel-pickax-black-grey-36-0808",
+    "name": "Asics Gel-Pickax Black Grey 36",
+    "brand": "Asics",
+    "brandSlug": "asics",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3100,
+    "oldPrice": 5167,
+    "costPrice": 2600,
+    "sku": "0808",
+    "material": "Текстиль",
+    "country": "В'єтнам",
+    "sizes": [
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": true
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": true
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/b70bbdc1-c95c-43a0-85ca-64e41dc869b4.jpeg"
+    ],
+    "description": "Модель: Asics Gel-Pickax Black Grey 36. Артикул: 0808. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Asics Gel-Pickax Black Grey 36 (арт. 0808) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Asics Gel-Pickax Black Grey 36 (арт. 0808) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796414563
+  },
+  {
+    "id": "196702",
+    "slug": "2586-ugg-funkarra-36-2586",
+    "name": "2586 UGG Funkarra 36",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 3000,
+    "oldPrice": 5000,
+    "costPrice": 2500,
+    "sku": "2586",
+    "material": "Замша, овчина",
+    "country": "В'єтнам",
+    "sizes": [
+      "37",
+      "38",
+      "39"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": true
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": true
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
       },
       {
         "size": "41",
@@ -714,14 +1271,480 @@
     "inStock": true,
     "isHit": true,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/caadef5f-7f64-4ec0-a0cf-4613e2d17a28.jpeg"
+      "https://easydrop.one/media/uploads/images/base/dc17de5d-7ee2-4431-bdb3-edebdd91001b.jpg"
     ],
-    "description": "Модель: UGG Lo Lowmel Sneaker Brown 36. Артикул: 1126. Матеріал: Хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "description": "Модель: 2586 UGG Funkarra 36. Артикул: 2586. Матеріал: Замша, овчина. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
-      "title": "UGG Lo Lowmel Sneaker Brown 36 (арт. 1126) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте UGG Lo Lowmel Sneaker Brown 36 (арт. 1126) за 4300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "title": "2586 UGG Funkarra 36 (арт. 2586) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте 2586 UGG Funkarra 36 (арт. 2586) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
-    "addedAt": 1796393795
+    "addedAt": 1796414563
+  },
+  {
+    "id": "193566",
+    "slug": "salomon-xa-pro-street-thinsulate-gore-tex-khaki-36-1935",
+    "name": "Salomon XA Pro Street Thinsulate Gore-Tex Khaki 36",
+    "brand": "Salomon",
+    "brandSlug": "salomon",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2900,
+    "oldPrice": 4833,
+    "costPrice": 2400,
+    "sku": "1935",
+    "material": "Кожа , Замша , Текстиль",
+    "country": "В'єтнам",
+    "sizes": [
+      "43",
+      "44",
+      "46"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": true
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/59af243f-c4cc-4c53-91c4-6a0ad0122959.jpeg"
+    ],
+    "description": "Модель: Salomon XA Pro Street Thinsulate Gore-Tex Khaki 36. Артикул: 1935. Матеріал: Кожа , Замша , Текстиль. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Salomon XA Pro Street Thinsulate Gore-Tex Khaki 36 (арт. 1935) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Salomon XA Pro Street Thinsulate Gore-Tex Khaki 36 (арт. 1935) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796414563
+  },
+  {
+    "id": "162887",
+    "slug": "nike-air-max-dn-36-2229",
+    "name": "Nike Air Max DN 36",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2700,
+    "oldPrice": 4500,
+    "costPrice": 2200,
+    "sku": "2229",
+    "material": "Текстиль",
+    "country": "В'єтнам",
+    "sizes": [
+      "42",
+      "44",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/1e587a99-1807-419c-8938-3b711299f645.jpg"
+    ],
+    "description": "Модель: Nike Air Max DN 36. Артикул: 2229. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike Air Max DN 36 (арт. 2229) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike Air Max DN 36 (арт. 2229) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796414563
+  },
+  {
+    "id": "136766",
+    "slug": "asics-gel-kahana-8-black-gor-tex-termo-36-das03",
+    "name": "Asics Gel-Kahana 8 Black Gor-Tex + (термо)36",
+    "brand": "Asics",
+    "brandSlug": "asics",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2950,
+    "oldPrice": 4917,
+    "costPrice": 2450,
+    "sku": "#DAS03",
+    "material": "Шкіра, текстиль",
+    "country": "В'єтнам",
+    "sizes": [
+      "40",
+      "41",
+      "44"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/68f5d066-66e4-4451-a9b5-2b0823dba555.jpg",
+      "https://easydrop.one/media/uploads/images/base/215848a5-5508-4843-a7cd-62eb3c40528e.jpg",
+      "https://easydrop.one/media/uploads/images/base/81f49ffa-94c1-414c-a6ad-22d7aa7878b2.jpg",
+      "https://easydrop.one/media/uploads/images/base/7a3433b5-8c6e-49ab-91c6-d606adede68f.jpg"
+    ],
+    "description": "Модель: Asics Gel-Kahana 8 Black Gor-Tex + (термо)36. Артикул: #DAS03. Матеріал: Шкіра, текстиль. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Asics Gel-Kahana 8 Black Gor-Tex + (термо)36 (арт. #DAS03) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Asics Gel-Kahana 8 Black Gor-Tex + (термо)36 (арт. #DAS03) за 2950 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796414563
+  },
+  {
+    "id": "75889",
+    "slug": "krosivky-reebok-zig-kinetica-ii-edge-black-grey-zyma-chorno-siri-36-ks2229",
+    "name": "Кросівки Reebok Zig Kinetica II Edge Black Grey ЗИМА (чорно/сірі) 36",
+    "brand": "Reebok",
+    "brandSlug": "reebok",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2850,
+    "oldPrice": 4750,
+    "costPrice": 2350,
+    "sku": "KS 2229",
+    "material": "Шкіра, текстиль",
+    "country": "Китай",
+    "sizes": [
+      "41",
+      "44",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/94cc9c9d-b90c-4bcf-a876-727f02045ed6.jpg",
+      "https://easydrop.one/media/uploads/images/base/20f9e998-f84b-4069-968d-9f989fb4a2e0.jpg",
+      "https://easydrop.one/media/uploads/images/base/03113958-f69b-41da-b65c-11d3d5d8d535.jpg",
+      "https://easydrop.one/media/uploads/images/base/aab604f2-c1b0-40df-a7b1-177a0924dab0.jpg"
+    ],
+    "description": "Модель: Кросівки Reebok Zig Kinetica II Edge Black Grey ЗИМА (чорно/сірі) 36. Артикул: KS 2229. Матеріал: Шкіра, текстиль. Сезон: Зима. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Кросівки Reebok Zig Kinetica II Edge Black Grey ЗИМА (чорно/сірі) 36 (арт. KS 2229) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Кросівки Reebok Zig Kinetica II Edge Black Grey ЗИМА (чорно/сірі) 36 (арт. KS 2229) за 2850 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796414563
+  },
+  {
+    "id": "47211",
+    "slug": "new-balance-2002r-36-0965",
+    "name": "New Balance 2002R 36",
+    "brand": "New Balance",
+    "brandSlug": "newbalance",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 1800,
+    "oldPrice": 3000,
+    "costPrice": 1300,
+    "sku": "0965",
+    "material": "Текстиль / комбінований",
+    "country": "-",
+    "sizes": [
+      "41",
+      "42",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "23.0",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/itemimage/b2d5badd-0470-47f4-a2bd-12119bd2a211.jpg"
+    ],
+    "description": "Модель: New Balance 2002R 36. Артикул: 0965. Матеріал: Текстиль / комбінований. Сезон: Демісезон. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "New Balance 2002R 36 (арт. 0965) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте New Balance 2002R 36 (арт. 0965) за 1800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796414563
   },
   {
     "id": "257543",
@@ -909,98 +1932,6 @@
     "addedAt": 1796393795
   },
   {
-    "id": "250662",
-    "slug": "nike-p-6000-black-gore-tex-36-nk173",
-    "name": "Nike P-6000 Black GORE-TEX 36",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2900,
-    "oldPrice": 4833,
-    "costPrice": 2400,
-    "sku": "NK173",
-    "material": "Сітка/шкіра",
-    "country": "В'єтнам",
-    "sizes": [
-      "38",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": true
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/c7e678c1-2a6d-4d00-a984-75fd845c8c63.jpeg"
-    ],
-    "description": "Модель: Nike P-6000 Black GORE-TEX 36. Артикул: NK173. Матеріал: Сітка/шкіра. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike P-6000 Black GORE-TEX 36 (арт. NK173) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike P-6000 Black GORE-TEX 36 (арт. NK173) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796393795
-  },
-  {
     "id": "249269",
     "slug": "new-balance-574-grey-white-fur-36-nb134",
     "name": "New Balance 574 Grey White Fur 36",
@@ -1008,8 +1939,8 @@
     "brandSlug": "newbalance",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
+    "gender": "men",
+    "genderName": "Чоловічі",
     "season": "winter",
     "seasonName": "Зима",
     "price": 3100,
@@ -1019,7 +1950,6 @@
     "material": "Замша/Хутро",
     "country": "-",
     "sizes": [
-      "39",
       "42",
       "43",
       "45"
@@ -1043,7 +1973,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
@@ -1370,101 +2300,6 @@
     "addedAt": 1796393795
   },
   {
-    "id": "202453",
-    "slug": "nike-p-6000-black-gore-tex-termo-36-dnb1915",
-    "name": "Nike P-6000 black Gore-Tex + (термо)36",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 3000,
-    "oldPrice": 5000,
-    "costPrice": 2500,
-    "sku": "#DNB1915",
-    "material": "Шкіра,текстиль,піна",
-    "country": "В'єтнам",
-    "sizes": [
-      "38",
-      "39",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": true
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": true
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/684d89fd-2d31-4099-a956-5842f1ddae11.jpeg",
-      "https://easydrop.one/media/uploads/images/base/3f105512-61d4-4a2d-8423-24f3af35b62c.jpeg",
-      "https://easydrop.one/media/uploads/images/base/8d810110-9668-4213-b095-ce297198b45e.jpeg",
-      "https://easydrop.one/media/uploads/images/base/dc0aff26-31f9-49da-b719-2d9afc4d19ef.jpeg"
-    ],
-    "description": "Модель: Nike P-6000 black Gore-Tex + (термо)36. Артикул: #DNB1915. Матеріал: Шкіра,текстиль,піна. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike P-6000 black Gore-Tex + (термо)36 (арт. #DNB1915) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike P-6000 black Gore-Tex + (термо)36 (арт. #DNB1915) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796393795
-  },
-  {
     "id": "183361",
     "slug": "nike-tn-plus-grey-black-36-dnb921",
     "name": "Nike TN Plus grey black 36",
@@ -1560,98 +2395,6 @@
     "addedAt": 1796393795
   },
   {
-    "id": "131911",
-    "slug": "asics-gel-kahana-8-gore-tex-beige-white-black-36-ac006",
-    "name": "Asics Gel-Kahana 8 GORE-TEX Beige White Black 36",
-    "brand": "Asics",
-    "brandSlug": "asics",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3000,
-    "oldPrice": 5000,
-    "costPrice": 2500,
-    "sku": "AC006",
-    "material": "Шкіра",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/2561b85c-6e76-4a77-9716-fde4624bbbee.jpg"
-    ],
-    "description": "Модель: Asics Gel-Kahana 8 GORE-TEX Beige White Black 36. Артикул: AC006. Матеріал: Шкіра. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Asics Gel-Kahana 8 GORE-TEX Beige White Black 36 (арт. AC006) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Asics Gel-Kahana 8 GORE-TEX Beige White Black 36 (арт. AC006) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796393795
-  },
-  {
     "id": "117307",
     "slug": "nike-air-force-winter-black-yellow-36-1547",
     "name": "Nike Air Force Winter Black Yellow 36",
@@ -1740,98 +2483,6 @@
     "seo": {
       "title": "Nike Air Force Winter Black Yellow 36 (арт. 1547) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Nike Air Force Winter Black Yellow 36 (арт. 1547) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796393795
-  },
-  {
-    "id": "73044",
-    "slug": "ugg-ultra-mini-platform-black-36-ug090",
-    "name": "Ugg Ultra Mini Platform Black 36",
-    "brand": "UGG",
-    "brandSlug": "ugg",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "women",
-    "genderName": "Жіночі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2800,
-    "oldPrice": 4667,
-    "costPrice": 2300,
-    "sku": "UG090",
-    "material": "Замша/овчина",
-    "country": "В'єтнам",
-    "sizes": [
-      "39",
-      "40",
-      "41"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": true
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/2e261a18-ecab-485f-8779-4bb47cca2f1d.jpg"
-    ],
-    "description": "Модель: Ugg Ultra Mini Platform Black 36. Артикул: UG090. Матеріал: Замша/овчина. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Ugg Ultra Mini Platform Black 36 (арт. UG090) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Ugg Ultra Mini Platform Black 36 (арт. UG090) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796393795
   },
@@ -2410,8 +3061,7 @@
     "sizes": [
       "40",
       "41",
-      "42",
-      "45"
+      "42"
     ],
     "sizeChart": [
       {
@@ -2453,98 +3103,6 @@
         "size": "43",
         "cm": "27.5",
         "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/dc5d1330-46d0-45a3-abe8-474cf5fc3d37.jpeg"
-    ],
-    "description": "Модель: ASICS Gel-Pickah grey black 36. Артикул: #DAS2017. Матеріал: Сітка,текстиль,піна. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "ASICS Gel-Pickah grey black 36 (арт. #DAS2017) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте ASICS Gel-Pickah grey black 36 (арт. #DAS2017) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796333532
-  },
-  {
-    "id": "258554",
-    "slug": "asics-gel-kahana-8-grey-black-gor-tex-36-das070781",
-    "name": "Asics Gel-Kahana 8 Grey Black Gor-Tex 36",
-    "brand": "Asics",
-    "brandSlug": "asics",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2850,
-    "oldPrice": 4750,
-    "costPrice": 2350,
-    "sku": "#DAS070781",
-    "material": "Шкіра, текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "42",
-      "43"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
       },
       {
         "size": "44",
@@ -2565,12 +3123,12 @@
     "inStock": true,
     "isHit": false,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/f466997f-0d50-4160-bb5b-6f159808c6c6.jpg"
+      "https://easydrop.one/media/uploads/images/base/dc5d1330-46d0-45a3-abe8-474cf5fc3d37.jpeg"
     ],
-    "description": "Модель: Asics Gel-Kahana 8 Grey Black Gor-Tex 36. Артикул: #DAS070781. Матеріал: Шкіра, текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "description": "Модель: ASICS Gel-Pickah grey black 36. Артикул: #DAS2017. Матеріал: Сітка,текстиль,піна. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
-      "title": "Asics Gel-Kahana 8 Grey Black Gor-Tex 36 (арт. #DAS070781) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Asics Gel-Kahana 8 Grey Black Gor-Tex 36 (арт. #DAS070781) за 2850 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "title": "ASICS Gel-Pickah grey black 36 (арт. #DAS2017) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте ASICS Gel-Pickah grey black 36 (арт. #DAS2017) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796333532
   },
@@ -2690,7 +3248,9 @@
     "sizes": [
       "41",
       "43",
-      "44"
+      "44",
+      "45",
+      "46"
     ],
     "sizeChart": [
       {
@@ -2741,12 +3301,12 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": false
+        "available": true
       },
       {
         "size": "46",
         "cm": "29.5",
-        "available": false
+        "available": true
       }
     ],
     "inStock": true,
@@ -3692,98 +4252,6 @@
     "addedAt": 1796315264
   },
   {
-    "id": "116901",
-    "slug": "nike-acg-terra-antarktik-gore-tex-black-white-36-0175",
-    "name": "Nike ACG Terra Antarktik Gore-Tex Black White 36",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 3300,
-    "oldPrice": 5500,
-    "costPrice": 2800,
-    "sku": "0175",
-    "material": "Теутсиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "43"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/9f8ff570-ea19-497b-ab33-d2e4d4711166.jpg"
-    ],
-    "description": "Модель: Nike ACG Terra Antarktik Gore-Tex Black White 36. Артикул: 0175. Матеріал: Теутсиль. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike ACG Terra Antarktik Gore-Tex Black White 36 (арт. 0175) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike ACG Terra Antarktik Gore-Tex Black White 36 (арт. 0175) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796315264
-  },
-  {
     "id": "78882",
     "slug": "krosivky-adidas-oztra-black-chorni-36-ks2246",
     "name": "Кросівки Adidas Oztra Black (чорні) 36",
@@ -3896,6 +4364,7 @@
     "material": "Шкіра, текстиль",
     "country": "В'єтнам",
     "sizes": [
+      "41",
       "42",
       "43",
       "45"
@@ -3929,7 +4398,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -4439,7 +4908,7 @@
     "inStock": true,
     "isHit": false,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/80f013fd-2e2d-4ca7-a0d1-fda534605866.jpeg"
+      "https://easydrop.one/media/uploads/images/base/ec2a44c4-a2d8-490c-8e0c-ffaec76b5f5b.jpeg"
     ],
     "description": "Модель: Asics Gel-Pickax Grey Black 36. Артикул: 1145. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
@@ -4561,6 +5030,7 @@
     "country": "Китай",
     "sizes": [
       "41",
+      "42",
       "43",
       "44",
       "45"
@@ -4599,7 +5069,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": false
+        "available": true
       },
       {
         "size": "43",
@@ -7233,7 +7703,6 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
-      "42",
       "43",
       "44",
       "45",
@@ -7273,7 +7742,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -7610,7 +8079,6 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
-      "42",
       "43",
       "44",
       "45",
@@ -7650,7 +8118,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -7707,7 +8175,8 @@
       "41",
       "42",
       "43",
-      "44"
+      "44",
+      "45"
     ],
     "sizeChart": [
       {
@@ -7758,7 +8227,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": false
+        "available": true
       },
       {
         "size": "46",
@@ -10250,8 +10719,8 @@
     "brandSlug": "newbalance",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
+    "gender": "women",
+    "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
     "price": 2850,
@@ -10264,8 +10733,7 @@
       "36",
       "37",
       "38",
-      "41",
-      "43"
+      "41"
     ],
     "sizeChart": [
       {
@@ -10306,7 +10774,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -11734,7 +12202,7 @@
     "inStock": true,
     "isHit": true,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/8326a383-663f-4a5d-9897-b9a2965669e9.webp"
+      "https://easydrop.one/media/uploads/images/base/a8a917dd-d996-4262-b6d6-8c997cf07a34.jpg"
     ],
     "description": "Модель: Ugg Ultra mini Grey РОЗПРОДАЖ 36. Артикул: UG086. Матеріал: Замша/штучне хутро. Сезон: Зима. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
@@ -14998,7 +15466,6 @@
     "material": "Вологостійкий текстиль, термоутеплювач, піна, гума",
     "country": "В'єтнам",
     "sizes": [
-      "41",
       "43",
       "45",
       "46"
@@ -15032,7 +15499,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -18931,7 +19398,6 @@
     "country": "В'єтнам",
     "sizes": [
       "36",
-      "38",
       "40",
       "41"
     ],
@@ -18949,7 +19415,7 @@
       {
         "size": "38",
         "cm": "24.0",
-        "available": true
+        "available": false
       },
       {
         "size": "39",
@@ -20630,6 +21096,7 @@
     "material": "Водонепроникний текстиль",
     "country": "Китай",
     "sizes": [
+      "41",
       "43",
       "44",
       "45",
@@ -20664,7 +21131,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -20727,6 +21194,7 @@
     "country": "Китай",
     "sizes": [
       "41",
+      "42",
       "43",
       "44",
       "45",
@@ -20766,7 +21234,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": false
+        "available": true
       },
       {
         "size": "43",
@@ -26913,7 +27381,6 @@
     "sizes": [
       "42",
       "43",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -26960,7 +27427,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -39336,7 +39803,8 @@
     "sizes": [
       "40",
       "41",
-      "44"
+      "42",
+      "45"
     ],
     "sizeChart": [
       {
@@ -39372,7 +39840,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": false
+        "available": true
       },
       {
         "size": "43",
@@ -39382,12 +39850,12 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
         "cm": "29.0",
-        "available": false
+        "available": true
       },
       {
         "size": "46",
@@ -41319,6 +41787,7 @@
       "39",
       "40",
       "41",
+      "42",
       "43",
       "44",
       "45"
@@ -41352,6 +41821,11 @@
       {
         "size": "41",
         "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
         "available": true
       },
       {
@@ -41398,6 +41872,7 @@
           "39",
           "40",
           "41",
+          "42",
           "43",
           "44",
           "45"
@@ -41436,7 +41911,7 @@
           {
             "size": "42",
             "cm": "26.5",
-            "available": false
+            "available": true
           },
           {
             "size": "43",
@@ -55637,7 +56112,6 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
-      "42",
       "43",
       "44",
       "45"
@@ -55676,7 +56150,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -55731,7 +56205,6 @@
     "country": "В'єтнам",
     "sizes": [
       "42",
-      "43",
       "44",
       "45"
     ],
@@ -55774,7 +56247,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -69110,6 +69583,7 @@
       "36",
       "37",
       "38",
+      "39",
       "40"
     ],
     "sizeChart": [
@@ -69131,7 +69605,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": false
+        "available": true
       },
       {
         "size": "40",
@@ -84838,7 +85312,6 @@
     "sizes": [
       "37",
       "38",
-      "39",
       "40",
       "41"
     ],
@@ -84861,7 +85334,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
@@ -134030,8 +134503,7 @@
       "41",
       "42",
       "43",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -134082,7 +134554,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -143941,7 +144413,6 @@
     "country": "В'єтнам",
     "sizes": [
       "38",
-      "40",
       "41",
       "45"
     ],
@@ -143969,7 +144440,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
@@ -150711,7 +151182,6 @@
     "material": "Текстиль",
     "country": "В'єтнам",
     "sizes": [
-      "41",
       "42",
       "43",
       "44",
@@ -150746,7 +151216,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -155172,7 +155642,6 @@
     "material": "Кожа , замша",
     "country": "В'єтнам",
     "sizes": [
-      "41",
       "42",
       "43",
       "44",
@@ -155207,7 +155676,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -162695,7 +163164,8 @@
       "41",
       "42",
       "43",
-      "44"
+      "44",
+      "45"
     ],
     "sizeChart": [
       {
@@ -162746,7 +163216,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": false
+        "available": true
       },
       {
         "size": "46",
@@ -168261,7 +168731,6 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
-      "42",
       "43",
       "44"
     ],
@@ -168299,7 +168768,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -170361,7 +170830,6 @@
     "country": "В'єтнам",
     "sizes": [
       "42",
-      "43",
       "44",
       "45"
     ],
@@ -170404,7 +170872,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -176134,6 +176602,7 @@
       "36",
       "37",
       "38",
+      "39",
       "40",
       "41"
     ],
@@ -176156,7 +176625,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": false
+        "available": true
       },
       {
         "size": "40",
@@ -183413,7 +183882,8 @@
     "sizes": [
       "36",
       "38",
-      "40"
+      "41",
+      "45"
     ],
     "sizeChart": [
       {
@@ -183439,12 +183909,12 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -183464,7 +183934,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": false
+        "available": true
       },
       {
         "size": "46",
@@ -186036,7 +186506,6 @@
       "41",
       "42",
       "43",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -186083,7 +186552,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -211226,7 +211695,6 @@
       "41",
       "42",
       "43",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -211273,7 +211741,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -227118,6 +227586,7 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
+      "42",
       "43",
       "44",
       "45"
@@ -227156,7 +227625,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": false
+        "available": true
       },
       {
         "size": "43",
@@ -231160,7 +231629,8 @@
     "sizes": [
       "36",
       "37",
-      "38"
+      "38",
+      "39"
     ],
     "sizeChart": [
       {
@@ -231181,7 +231651,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": false
+        "available": true
       },
       {
         "size": "40",
@@ -233879,98 +234349,6 @@
     "addedAt": 0
   },
   {
-    "id": "137911",
-    "slug": "new-balance-740-gore-tex-black-grey-36-1969",
-    "name": "New Balance 740 Gore-tex Black Grey 36",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2800,
-    "oldPrice": 4667,
-    "costPrice": 2300,
-    "sku": "1969",
-    "material": "Замша , Текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "42",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/1467a934-09fb-4342-8cda-8eb0676efa11.jpeg"
-    ],
-    "description": "Модель: New Balance 740 Gore-tex Black Grey 36. Артикул: 1969. Матеріал: Замша , Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 740 Gore-tex Black Grey 36 (арт. 1969) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 740 Gore-tex Black Grey 36 (арт. 1969) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
     "id": "137876",
     "slug": "air-jordan-retro-1-black-red-36-980",
     "name": "Air Jordan Retro 1 Black Red 36",
@@ -235315,7 +235693,6 @@
       "40",
       "41",
       "42",
-      "43",
       "44",
       "45"
     ],
@@ -235358,7 +235735,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -238363,7 +238740,6 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
-      "43",
       "44",
       "45"
     ],
@@ -238406,7 +238782,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -240427,8 +240803,7 @@
       "38",
       "39",
       "41",
-      "42",
-      "43"
+      "42"
     ],
     "sizeChart": [
       {
@@ -240469,7 +240844,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -254026,98 +254401,6 @@
     "addedAt": 0
   },
   {
-    "id": "109599",
-    "slug": "adidas-y-3-rivalry-36-1468",
-    "name": "Adidas Y-3 Rivalry 36",
-    "brand": "Adidas",
-    "brandSlug": "adidas",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 1700,
-    "oldPrice": 2833,
-    "costPrice": 1200,
-    "sku": "1468",
-    "material": "Текстиль / комбінований",
-    "country": "-",
-    "sizes": [
-      "41",
-      "43",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/0ce6099a-8de5-4f8a-b393-e3167af7c882.jpg"
-    ],
-    "description": "Модель: Adidas Y-3 Rivalry 36. Артикул: 1468. Матеріал: Текстиль / комбінований. Сезон: Демісезон. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Adidas Y-3 Rivalry 36 (арт. 1468) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Adidas Y-3 Rivalry 36 (арт. 1468) за 1700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
     "id": "109598",
     "slug": "adidas-y-3-rivalry-36-1467",
     "name": "Adidas Y-3 Rivalry 36",
@@ -255360,7 +255643,6 @@
       "36",
       "37",
       "38",
-      "39",
       "40",
       "41",
       "42",
@@ -255387,7 +255669,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
@@ -274973,8 +275255,8 @@
     "brandSlug": "ugg",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
+    "gender": "women",
+    "genderName": "Жіночі",
     "season": "winter",
     "seasonName": "Зима",
     "price": 1600,
@@ -274988,8 +275270,7 @@
       "38",
       "39",
       "40",
-      "41",
-      "43"
+      "41"
     ],
     "sizeChart": [
       {
@@ -275030,7 +275311,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -282984,6 +283265,7 @@
       "37",
       "38",
       "39",
+      "40",
       "42",
       "43",
       "44"
@@ -283012,7 +283294,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": false
+        "available": true
       },
       {
         "size": "41",
@@ -290728,8 +291010,7 @@
     "sizes": [
       "36",
       "37",
-      "38",
-      "39"
+      "38"
     ],
     "sizeChart": [
       {
@@ -290750,7 +291031,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
