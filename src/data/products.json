@@ -1,633 +1,5 @@
 [
   {
-    "id": "262285",
-    "slug": "nn32-nn38-khutro",
-    "name": "Зимові кросівки з хутром NN32–NN38",
-    "brand": "Інші бренди",
-    "brandSlug": "other",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2400,
-    "oldPrice": 4167,
-    "minPrice": 2400,
-    "maxPrice": 2500,
-    "costPrice": 1900,
-    "sku": "NN32",
-    "material": "Замша, шкіра, потовщене хутро, вологостійкий текстиль, піна, гума",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "42",
-      "43",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/ccf1948c-f964-47d1-ab61-7a12f2dff694.jpg",
-      "https://easydrop.one/media/uploads/images/base/9f8f5dc2-cd50-4505-a7e3-a956eddb7944.jpg",
-      "https://easydrop.one/media/uploads/images/base/87406570-3421-4cf7-9c3e-631a6021a5f6.jpg",
-      "https://easydrop.one/media/uploads/images/base/bb078526-9250-467f-bd26-57553735b4b5.jpg",
-      "https://easydrop.one/media/uploads/images/base/b192bf88-5d34-425d-be17-500b13190b8a.jpg",
-      "https://easydrop.one/media/uploads/images/base/ab9cf10f-5771-468d-8401-476951319866.jpeg",
-      "https://easydrop.one/media/uploads/images/base/7f1c25b0-f6dc-4eb4-9a96-762747406e90.jpeg"
-    ],
-    "description": "Чоловічі зимові кросівки з потовщеним хутром (моделі NN32–NN38) у 7 кольорах. Водонепроникні матеріали верху із замші та шкіри, тепле густе хутро всередині, нековзка зносостійка підошва. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Зимові кросівки з хутром NN32–NN38 — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте чоловічі зимові кросівки з хутром NN32–NN38 у 7 кольорах за ціною від 2400 ₴. Водонепроникні матеріали, нековзка підошва. Доставка Новою Поштою 1–2 дні, накладений платіж."
-    },
-    "variations": [
-      {
-        "id": "262285",
-        "sku": "NN32",
-        "color": "NN32 Темно-сірий",
-        "colorSlug": "nn32-dark-grey",
-        "price": 2500,
-        "oldPrice": 4167,
-        "costPrice": 2000,
-        "sizes": [
-          "40",
-          "42",
-          "43",
-          "44",
-          "45"
-        ],
-        "sizeChart": [
-          {
-            "size": "36",
-            "cm": "22.5",
-            "available": false
-          },
-          {
-            "size": "37",
-            "cm": "23.5",
-            "available": false
-          },
-          {
-            "size": "38",
-            "cm": "24.0",
-            "available": false
-          },
-          {
-            "size": "39",
-            "cm": "25.0",
-            "available": false
-          },
-          {
-            "size": "40",
-            "cm": "25.5",
-            "available": true
-          },
-          {
-            "size": "41",
-            "cm": "26.0",
-            "available": false
-          },
-          {
-            "size": "42",
-            "cm": "26.5",
-            "available": true
-          },
-          {
-            "size": "43",
-            "cm": "27.5",
-            "available": true
-          },
-          {
-            "size": "44",
-            "cm": "28.0",
-            "available": true
-          },
-          {
-            "size": "45",
-            "cm": "29.0",
-            "available": true
-          },
-          {
-            "size": "46",
-            "cm": "29.5",
-            "available": false
-          }
-        ],
-        "images": [
-          "https://easydrop.one/media/uploads/images/base/ccf1948c-f964-47d1-ab61-7a12f2dff694.jpg"
-        ],
-        "inStock": true,
-        "slug": "nn32-khutro-36-nn32"
-      },
-      {
-        "id": "262287",
-        "sku": "NN33",
-        "color": "NN33 Сірий / Крем",
-        "colorSlug": "nn33-grey-cream",
-        "price": 2500,
-        "oldPrice": 4167,
-        "costPrice": 2000,
-        "sizes": [
-          "40",
-          "41",
-          "42",
-          "43",
-          "45"
-        ],
-        "sizeChart": [
-          {
-            "size": "36",
-            "cm": "22.5",
-            "available": false
-          },
-          {
-            "size": "37",
-            "cm": "23.5",
-            "available": false
-          },
-          {
-            "size": "38",
-            "cm": "24.0",
-            "available": false
-          },
-          {
-            "size": "39",
-            "cm": "25.0",
-            "available": false
-          },
-          {
-            "size": "40",
-            "cm": "25.5",
-            "available": true
-          },
-          {
-            "size": "41",
-            "cm": "26.0",
-            "available": true
-          },
-          {
-            "size": "42",
-            "cm": "26.5",
-            "available": true
-          },
-          {
-            "size": "43",
-            "cm": "27.5",
-            "available": true
-          },
-          {
-            "size": "44",
-            "cm": "28.0",
-            "available": false
-          },
-          {
-            "size": "45",
-            "cm": "29.0",
-            "available": true
-          },
-          {
-            "size": "46",
-            "cm": "29.5",
-            "available": false
-          }
-        ],
-        "images": [
-          "https://easydrop.one/media/uploads/images/base/9f8f5dc2-cd50-4505-a7e3-a956eddb7944.jpg"
-        ],
-        "inStock": true,
-        "slug": "nn33-khutro-36-nn33"
-      },
-      {
-        "id": "262288",
-        "sku": "NN34",
-        "color": "NN34 Чорний / Білий",
-        "colorSlug": "nn34-black-white",
-        "price": 2400,
-        "oldPrice": 4000,
-        "costPrice": 1900,
-        "sizes": [
-          "40",
-          "42",
-          "43",
-          "44"
-        ],
-        "sizeChart": [
-          {
-            "size": "36",
-            "cm": "22.5",
-            "available": false
-          },
-          {
-            "size": "37",
-            "cm": "23.5",
-            "available": false
-          },
-          {
-            "size": "38",
-            "cm": "24.0",
-            "available": false
-          },
-          {
-            "size": "39",
-            "cm": "25.0",
-            "available": false
-          },
-          {
-            "size": "40",
-            "cm": "25.5",
-            "available": true
-          },
-          {
-            "size": "41",
-            "cm": "26.0",
-            "available": false
-          },
-          {
-            "size": "42",
-            "cm": "26.5",
-            "available": true
-          },
-          {
-            "size": "43",
-            "cm": "27.5",
-            "available": true
-          },
-          {
-            "size": "44",
-            "cm": "28.0",
-            "available": true
-          },
-          {
-            "size": "45",
-            "cm": "29.0",
-            "available": false
-          },
-          {
-            "size": "46",
-            "cm": "29.5",
-            "available": false
-          }
-        ],
-        "images": [
-          "https://easydrop.one/media/uploads/images/base/87406570-3421-4cf7-9c3e-631a6021a5f6.jpg"
-        ],
-        "inStock": true,
-        "slug": "nn34-khutro-36-nn34"
-      },
-      {
-        "id": "262292",
-        "sku": "NN35",
-        "color": "NN35 Графіт",
-        "colorSlug": "nn35-graphite",
-        "price": 2400,
-        "oldPrice": 4000,
-        "costPrice": 1900,
-        "sizes": [
-          "40",
-          "41",
-          "42",
-          "43",
-          "44",
-          "45"
-        ],
-        "sizeChart": [
-          {
-            "size": "36",
-            "cm": "22.5",
-            "available": false
-          },
-          {
-            "size": "37",
-            "cm": "23.5",
-            "available": false
-          },
-          {
-            "size": "38",
-            "cm": "24.0",
-            "available": false
-          },
-          {
-            "size": "39",
-            "cm": "25.0",
-            "available": false
-          },
-          {
-            "size": "40",
-            "cm": "25.5",
-            "available": true
-          },
-          {
-            "size": "41",
-            "cm": "26.0",
-            "available": true
-          },
-          {
-            "size": "42",
-            "cm": "26.5",
-            "available": true
-          },
-          {
-            "size": "43",
-            "cm": "27.5",
-            "available": true
-          },
-          {
-            "size": "44",
-            "cm": "28.0",
-            "available": true
-          },
-          {
-            "size": "45",
-            "cm": "29.0",
-            "available": true
-          },
-          {
-            "size": "46",
-            "cm": "29.5",
-            "available": false
-          }
-        ],
-        "images": [
-          "https://easydrop.one/media/uploads/images/base/bb078526-9250-467f-bd26-57553735b4b5.jpg"
-        ],
-        "inStock": true,
-        "slug": "nn35-khutro-36-nn35"
-      },
-      {
-        "id": "262293",
-        "sku": "NN36",
-        "color": "NN36 Коричневий",
-        "colorSlug": "nn36-brown",
-        "price": 2400,
-        "oldPrice": 4000,
-        "costPrice": 1900,
-        "sizes": [
-          "40",
-          "41",
-          "42",
-          "44",
-          "45"
-        ],
-        "sizeChart": [
-          {
-            "size": "36",
-            "cm": "22.5",
-            "available": false
-          },
-          {
-            "size": "37",
-            "cm": "23.5",
-            "available": false
-          },
-          {
-            "size": "38",
-            "cm": "24.0",
-            "available": false
-          },
-          {
-            "size": "39",
-            "cm": "25.0",
-            "available": false
-          },
-          {
-            "size": "40",
-            "cm": "25.5",
-            "available": true
-          },
-          {
-            "size": "41",
-            "cm": "26.0",
-            "available": true
-          },
-          {
-            "size": "42",
-            "cm": "26.5",
-            "available": true
-          },
-          {
-            "size": "43",
-            "cm": "27.5",
-            "available": false
-          },
-          {
-            "size": "44",
-            "cm": "28.0",
-            "available": true
-          },
-          {
-            "size": "45",
-            "cm": "29.0",
-            "available": true
-          },
-          {
-            "size": "46",
-            "cm": "29.5",
-            "available": false
-          }
-        ],
-        "images": [
-          "https://easydrop.one/media/uploads/images/base/b192bf88-5d34-425d-be17-500b13190b8a.jpg"
-        ],
-        "inStock": true,
-        "slug": "nn35-khutro-36-nn36"
-      },
-      {
-        "id": "262500",
-        "sku": "NN37",
-        "color": "NN37 Світло-сірий / Крем",
-        "colorSlug": "nn37-light-grey-cream",
-        "price": 2400,
-        "oldPrice": 4000,
-        "costPrice": 1900,
-        "sizes": [
-          "40",
-          "41",
-          "42",
-          "43",
-          "44",
-          "45"
-        ],
-        "sizeChart": [
-          {
-            "size": "36",
-            "cm": "22.5",
-            "available": false
-          },
-          {
-            "size": "37",
-            "cm": "23.5",
-            "available": false
-          },
-          {
-            "size": "38",
-            "cm": "24.0",
-            "available": false
-          },
-          {
-            "size": "39",
-            "cm": "25.0",
-            "available": false
-          },
-          {
-            "size": "40",
-            "cm": "25.5",
-            "available": true
-          },
-          {
-            "size": "41",
-            "cm": "26.0",
-            "available": true
-          },
-          {
-            "size": "42",
-            "cm": "26.5",
-            "available": true
-          },
-          {
-            "size": "43",
-            "cm": "27.5",
-            "available": true
-          },
-          {
-            "size": "44",
-            "cm": "28.0",
-            "available": true
-          },
-          {
-            "size": "45",
-            "cm": "29.0",
-            "available": true
-          },
-          {
-            "size": "46",
-            "cm": "29.5",
-            "available": false
-          }
-        ],
-        "images": [
-          "https://easydrop.one/media/uploads/images/base/ab9cf10f-5771-468d-8401-476951319866.jpeg"
-        ],
-        "inStock": true,
-        "slug": "nn35-khutro-36-nn37"
-      },
-      {
-        "id": "262501",
-        "sku": "NN38",
-        "color": "NN38 Сірий",
-        "colorSlug": "nn38-grey",
-        "price": 2400,
-        "oldPrice": 4000,
-        "costPrice": 1900,
-        "sizes": [
-          "40",
-          "41",
-          "42",
-          "43",
-          "44",
-          "45"
-        ],
-        "sizeChart": [
-          {
-            "size": "36",
-            "cm": "22.5",
-            "available": false
-          },
-          {
-            "size": "37",
-            "cm": "23.5",
-            "available": false
-          },
-          {
-            "size": "38",
-            "cm": "24.0",
-            "available": false
-          },
-          {
-            "size": "39",
-            "cm": "25.0",
-            "available": false
-          },
-          {
-            "size": "40",
-            "cm": "25.5",
-            "available": true
-          },
-          {
-            "size": "41",
-            "cm": "26.0",
-            "available": true
-          },
-          {
-            "size": "42",
-            "cm": "26.5",
-            "available": true
-          },
-          {
-            "size": "43",
-            "cm": "27.5",
-            "available": true
-          },
-          {
-            "size": "44",
-            "cm": "28.0",
-            "available": true
-          },
-          {
-            "size": "45",
-            "cm": "29.0",
-            "available": true
-          },
-          {
-            "size": "46",
-            "cm": "29.5",
-            "available": false
-          }
-        ],
-        "images": [
-          "https://easydrop.one/media/uploads/images/base/7f1c25b0-f6dc-4eb4-9a96-762747406e90.jpeg"
-        ],
-        "inStock": true,
-        "slug": "nn36-khutro-36-nn38"
-      }
-    ],
-    "addedAt": 1796131626
-  },
-  {
     "id": "250031",
     "slug": "nike-air-max-90-leather-black-black-36-1643tp",
     "name": "Nike Air Max 90 Leather Black/Black 36",
@@ -6561,6 +5933,634 @@
       }
     ],
     "addedAt": 1796147212
+  },
+  {
+    "id": "262285",
+    "slug": "nn32-nn38-khutro",
+    "name": "Зимові кросівки з хутром NN32–NN38",
+    "brand": "Інші бренди",
+    "brandSlug": "other",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2400,
+    "oldPrice": 4167,
+    "minPrice": 2400,
+    "maxPrice": 2500,
+    "costPrice": 1900,
+    "sku": "NN32",
+    "material": "Замша, шкіра, потовщене хутро, вологостійкий текстиль, піна, гума",
+    "country": "В'єтнам",
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/ccf1948c-f964-47d1-ab61-7a12f2dff694.jpg",
+      "https://easydrop.one/media/uploads/images/base/9f8f5dc2-cd50-4505-a7e3-a956eddb7944.jpg",
+      "https://easydrop.one/media/uploads/images/base/87406570-3421-4cf7-9c3e-631a6021a5f6.jpg",
+      "https://easydrop.one/media/uploads/images/base/bb078526-9250-467f-bd26-57553735b4b5.jpg",
+      "https://easydrop.one/media/uploads/images/base/b192bf88-5d34-425d-be17-500b13190b8a.jpg",
+      "https://easydrop.one/media/uploads/images/base/ab9cf10f-5771-468d-8401-476951319866.jpeg",
+      "https://easydrop.one/media/uploads/images/base/7f1c25b0-f6dc-4eb4-9a96-762747406e90.jpeg"
+    ],
+    "description": "Чоловічі зимові кросівки з потовщеним хутром (моделі NN32–NN38) у 7 кольорах. Водонепроникні матеріали верху із замші та шкіри, тепле густе хутро всередині, нековзка зносостійка підошва. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Зимові кросівки з хутром NN32–NN38 — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте чоловічі зимові кросівки з хутром NN32–NN38 у 7 кольорах за ціною від 2400 ₴. Водонепроникні матеріали, нековзка підошва. Доставка Новою Поштою 1–2 дні, накладений платіж."
+    },
+    "variations": [
+      {
+        "id": "262285",
+        "sku": "NN32",
+        "color": "NN32 Темно-сірий",
+        "colorSlug": "nn32-dark-grey",
+        "price": 2500,
+        "oldPrice": 4167,
+        "costPrice": 2000,
+        "sizes": [
+          "40",
+          "42",
+          "43",
+          "44",
+          "45"
+        ],
+        "sizeChart": [
+          {
+            "size": "36",
+            "cm": "22.5",
+            "available": false
+          },
+          {
+            "size": "37",
+            "cm": "23.5",
+            "available": false
+          },
+          {
+            "size": "38",
+            "cm": "24.0",
+            "available": false
+          },
+          {
+            "size": "39",
+            "cm": "25.0",
+            "available": false
+          },
+          {
+            "size": "40",
+            "cm": "25.5",
+            "available": true
+          },
+          {
+            "size": "41",
+            "cm": "26.0",
+            "available": false
+          },
+          {
+            "size": "42",
+            "cm": "26.5",
+            "available": true
+          },
+          {
+            "size": "43",
+            "cm": "27.5",
+            "available": true
+          },
+          {
+            "size": "44",
+            "cm": "28.0",
+            "available": true
+          },
+          {
+            "size": "45",
+            "cm": "29.0",
+            "available": true
+          },
+          {
+            "size": "46",
+            "cm": "29.5",
+            "available": false
+          }
+        ],
+        "images": [
+          "https://easydrop.one/media/uploads/images/base/ccf1948c-f964-47d1-ab61-7a12f2dff694.jpg"
+        ],
+        "inStock": true,
+        "slug": "nn32-khutro-36-nn32"
+      },
+      {
+        "id": "262287",
+        "sku": "NN33",
+        "color": "NN33 Сірий / Крем",
+        "colorSlug": "nn33-grey-cream",
+        "price": 2500,
+        "oldPrice": 4167,
+        "costPrice": 2000,
+        "sizes": [
+          "40",
+          "41",
+          "42",
+          "43",
+          "45"
+        ],
+        "sizeChart": [
+          {
+            "size": "36",
+            "cm": "22.5",
+            "available": false
+          },
+          {
+            "size": "37",
+            "cm": "23.5",
+            "available": false
+          },
+          {
+            "size": "38",
+            "cm": "24.0",
+            "available": false
+          },
+          {
+            "size": "39",
+            "cm": "25.0",
+            "available": false
+          },
+          {
+            "size": "40",
+            "cm": "25.5",
+            "available": true
+          },
+          {
+            "size": "41",
+            "cm": "26.0",
+            "available": true
+          },
+          {
+            "size": "42",
+            "cm": "26.5",
+            "available": true
+          },
+          {
+            "size": "43",
+            "cm": "27.5",
+            "available": true
+          },
+          {
+            "size": "44",
+            "cm": "28.0",
+            "available": false
+          },
+          {
+            "size": "45",
+            "cm": "29.0",
+            "available": true
+          },
+          {
+            "size": "46",
+            "cm": "29.5",
+            "available": false
+          }
+        ],
+        "images": [
+          "https://easydrop.one/media/uploads/images/base/9f8f5dc2-cd50-4505-a7e3-a956eddb7944.jpg"
+        ],
+        "inStock": true,
+        "slug": "nn33-khutro-36-nn33"
+      },
+      {
+        "id": "262288",
+        "sku": "NN34",
+        "color": "NN34 Чорний / Білий",
+        "colorSlug": "nn34-black-white",
+        "price": 2400,
+        "oldPrice": 4000,
+        "costPrice": 1900,
+        "sizes": [
+          "40",
+          "42",
+          "43",
+          "44"
+        ],
+        "sizeChart": [
+          {
+            "size": "36",
+            "cm": "22.5",
+            "available": false
+          },
+          {
+            "size": "37",
+            "cm": "23.5",
+            "available": false
+          },
+          {
+            "size": "38",
+            "cm": "24.0",
+            "available": false
+          },
+          {
+            "size": "39",
+            "cm": "25.0",
+            "available": false
+          },
+          {
+            "size": "40",
+            "cm": "25.5",
+            "available": true
+          },
+          {
+            "size": "41",
+            "cm": "26.0",
+            "available": false
+          },
+          {
+            "size": "42",
+            "cm": "26.5",
+            "available": true
+          },
+          {
+            "size": "43",
+            "cm": "27.5",
+            "available": true
+          },
+          {
+            "size": "44",
+            "cm": "28.0",
+            "available": true
+          },
+          {
+            "size": "45",
+            "cm": "29.0",
+            "available": false
+          },
+          {
+            "size": "46",
+            "cm": "29.5",
+            "available": false
+          }
+        ],
+        "images": [
+          "https://easydrop.one/media/uploads/images/base/87406570-3421-4cf7-9c3e-631a6021a5f6.jpg"
+        ],
+        "inStock": true,
+        "slug": "nn34-khutro-36-nn34"
+      },
+      {
+        "id": "262292",
+        "sku": "NN35",
+        "color": "NN35 Графіт",
+        "colorSlug": "nn35-graphite",
+        "price": 2400,
+        "oldPrice": 4000,
+        "costPrice": 1900,
+        "sizes": [
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45"
+        ],
+        "sizeChart": [
+          {
+            "size": "36",
+            "cm": "22.5",
+            "available": false
+          },
+          {
+            "size": "37",
+            "cm": "23.5",
+            "available": false
+          },
+          {
+            "size": "38",
+            "cm": "24.0",
+            "available": false
+          },
+          {
+            "size": "39",
+            "cm": "25.0",
+            "available": false
+          },
+          {
+            "size": "40",
+            "cm": "25.5",
+            "available": true
+          },
+          {
+            "size": "41",
+            "cm": "26.0",
+            "available": true
+          },
+          {
+            "size": "42",
+            "cm": "26.5",
+            "available": true
+          },
+          {
+            "size": "43",
+            "cm": "27.5",
+            "available": true
+          },
+          {
+            "size": "44",
+            "cm": "28.0",
+            "available": true
+          },
+          {
+            "size": "45",
+            "cm": "29.0",
+            "available": true
+          },
+          {
+            "size": "46",
+            "cm": "29.5",
+            "available": false
+          }
+        ],
+        "images": [
+          "https://easydrop.one/media/uploads/images/base/bb078526-9250-467f-bd26-57553735b4b5.jpg"
+        ],
+        "inStock": true,
+        "slug": "nn35-khutro-36-nn35"
+      },
+      {
+        "id": "262293",
+        "sku": "NN36",
+        "color": "NN36 Коричневий",
+        "colorSlug": "nn36-brown",
+        "price": 2400,
+        "oldPrice": 4000,
+        "costPrice": 1900,
+        "sizes": [
+          "40",
+          "41",
+          "42",
+          "44",
+          "45"
+        ],
+        "sizeChart": [
+          {
+            "size": "36",
+            "cm": "22.5",
+            "available": false
+          },
+          {
+            "size": "37",
+            "cm": "23.5",
+            "available": false
+          },
+          {
+            "size": "38",
+            "cm": "24.0",
+            "available": false
+          },
+          {
+            "size": "39",
+            "cm": "25.0",
+            "available": false
+          },
+          {
+            "size": "40",
+            "cm": "25.5",
+            "available": true
+          },
+          {
+            "size": "41",
+            "cm": "26.0",
+            "available": true
+          },
+          {
+            "size": "42",
+            "cm": "26.5",
+            "available": true
+          },
+          {
+            "size": "43",
+            "cm": "27.5",
+            "available": false
+          },
+          {
+            "size": "44",
+            "cm": "28.0",
+            "available": true
+          },
+          {
+            "size": "45",
+            "cm": "29.0",
+            "available": true
+          },
+          {
+            "size": "46",
+            "cm": "29.5",
+            "available": false
+          }
+        ],
+        "images": [
+          "https://easydrop.one/media/uploads/images/base/b192bf88-5d34-425d-be17-500b13190b8a.jpg"
+        ],
+        "inStock": true,
+        "slug": "nn35-khutro-36-nn36"
+      },
+      {
+        "id": "262500",
+        "sku": "NN37",
+        "color": "NN37 Світло-сірий / Крем",
+        "colorSlug": "nn37-light-grey-cream",
+        "price": 2400,
+        "oldPrice": 4000,
+        "costPrice": 1900,
+        "sizes": [
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45"
+        ],
+        "sizeChart": [
+          {
+            "size": "36",
+            "cm": "22.5",
+            "available": false
+          },
+          {
+            "size": "37",
+            "cm": "23.5",
+            "available": false
+          },
+          {
+            "size": "38",
+            "cm": "24.0",
+            "available": false
+          },
+          {
+            "size": "39",
+            "cm": "25.0",
+            "available": false
+          },
+          {
+            "size": "40",
+            "cm": "25.5",
+            "available": true
+          },
+          {
+            "size": "41",
+            "cm": "26.0",
+            "available": true
+          },
+          {
+            "size": "42",
+            "cm": "26.5",
+            "available": true
+          },
+          {
+            "size": "43",
+            "cm": "27.5",
+            "available": true
+          },
+          {
+            "size": "44",
+            "cm": "28.0",
+            "available": true
+          },
+          {
+            "size": "45",
+            "cm": "29.0",
+            "available": true
+          },
+          {
+            "size": "46",
+            "cm": "29.5",
+            "available": false
+          }
+        ],
+        "images": [
+          "https://easydrop.one/media/uploads/images/base/ab9cf10f-5771-468d-8401-476951319866.jpeg"
+        ],
+        "inStock": true,
+        "slug": "nn35-khutro-36-nn37"
+      },
+      {
+        "id": "262501",
+        "sku": "NN38",
+        "color": "NN38 Сірий",
+        "colorSlug": "nn38-grey",
+        "price": 2400,
+        "oldPrice": 4000,
+        "costPrice": 1900,
+        "sizes": [
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45"
+        ],
+        "sizeChart": [
+          {
+            "size": "36",
+            "cm": "22.5",
+            "available": false
+          },
+          {
+            "size": "37",
+            "cm": "23.5",
+            "available": false
+          },
+          {
+            "size": "38",
+            "cm": "24.0",
+            "available": false
+          },
+          {
+            "size": "39",
+            "cm": "25.0",
+            "available": false
+          },
+          {
+            "size": "40",
+            "cm": "25.5",
+            "available": true
+          },
+          {
+            "size": "41",
+            "cm": "26.0",
+            "available": true
+          },
+          {
+            "size": "42",
+            "cm": "26.5",
+            "available": true
+          },
+          {
+            "size": "43",
+            "cm": "27.5",
+            "available": true
+          },
+          {
+            "size": "44",
+            "cm": "28.0",
+            "available": true
+          },
+          {
+            "size": "45",
+            "cm": "29.0",
+            "available": true
+          },
+          {
+            "size": "46",
+            "cm": "29.5",
+            "available": false
+          }
+        ],
+        "images": [
+          "https://easydrop.one/media/uploads/images/base/7f1c25b0-f6dc-4eb4-9a96-762747406e90.jpeg"
+        ],
+        "inStock": true,
+        "slug": "nn36-khutro-36-nn38"
+      }
+    ],
+    "addedAt": 1796131626
   },
   {
     "id": "262342",
