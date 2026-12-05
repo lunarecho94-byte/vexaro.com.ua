@@ -36,11 +36,11 @@ ARRIVALS_STATE_FILE = os.path.join(LOCAL_FEED_DIR, 'arrivals_state.json')
 RESTOCK_ABSENCE_SECONDS = 7200  # 2h absence before a restock counts as a fresh arrival
 
 EXPORT_URLS = [
-    # Combined 9 suppliers feed (single request)
+    # Combined 10 suppliers feed (single request)
     (
         "https://easydrop.one/prom-export?key=30816448450308,12333849528094,70419283037987,"
         "11341144510008,64017479183198,05766417715725,33422967305889,20169905339896,"
-        "42147462915546&pid=86764974149158"
+        "42147462915546,44303097809616&pid=86764974149158"
     )
 ]
 EXPORT_URL = EXPORT_URLS[0] if EXPORT_URLS else ''
