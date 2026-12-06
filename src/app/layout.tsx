@@ -8,6 +8,7 @@ import { FavoritesDrawer } from '@/components/FavoritesDrawer';
 import { MetaPixel } from '@/components/MetaPixel';
 import { ScrollRestorer } from '@/components/ScrollRestorer';
 import { ScrollToTop } from '@/components/ScrollToTop';
+import { WinterSnowfall } from '@/components/WinterAtmosphere';
 
 import { SITE_URL, SITE_NAME } from '@/lib/config';
 
@@ -74,6 +75,7 @@ export default function RootLayout({
         <Suspense fallback={null}>
           <ScrollToTop />
         </Suspense>
+        <WinterSnowfall />
       </body>
     </html>
   );

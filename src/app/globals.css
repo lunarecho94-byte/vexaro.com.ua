@@ -140,3 +140,58 @@ button, a {
 .animate-vexaro-shimmer {
   animation: vexaro-shimmer 4s ease-in-out infinite;
 }
+
+/* Winter & New Year Festive Animations */
+@keyframes festive-twinkle {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes santa-bob {
+  0%, 100% {
+    transform: rotate(-14deg) translateY(0);
+  }
+  50% {
+    transform: rotate(-9deg) translateY(-1.5px);
+  }
+}
+
+.animate-festive-a {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: festive-twinkle 2.2s ease-in-out infinite;
+}
+
+.animate-festive-b {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: festive-twinkle 2.6s ease-in-out 0.7s infinite;
+}
+
+.animate-festive-c {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: festive-twinkle 2.4s ease-in-out 1.3s infinite;
+}
+
+.animate-santa-bob {
+  transform-origin: bottom center;
+  animation: santa-bob 3.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-festive-a,
+  .animate-festive-b,
+  .animate-festive-c,
+  .animate-santa-bob,
+  .animate-vexaro-glow,
+  .animate-vexaro-shimmer {
+    animation: none !important;
+  }
+}

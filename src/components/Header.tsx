@@ -7,6 +7,7 @@ import { useCartStore } from '@/lib/cart-store';
 import { useFavoritesStore } from '@/lib/favorites-store';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { VexaroLogo } from '@/components/VexaroLogo';
+import { FestiveGarland } from '@/components/WinterAtmosphere';
 
 export function Header() {
   const router = useRouter();
@@ -38,8 +39,9 @@ export function Header() {
   };
 
   return (
-    <header className="sticky top-0 z-40 w-full border-b border-border bg-surface/95 backdrop-blur-md">
-      <div className="mx-auto flex h-14 sm:h-16 max-w-7xl items-center justify-between px-3 sm:px-6">
+    <header className="sticky top-0 z-40 w-full border-b border-sky-200/75 bg-surface/95 backdrop-blur-md">
+      <FestiveGarland />
+      <div className="mx-auto flex h-14 sm:h-16 max-w-7xl items-center justify-between px-3 sm:px-6 pt-1">
         {/* Brand / Logo */}
         <Link
           href="/"

@@ -12,10 +12,15 @@ export function Footer() {
 
   return (
     <footer
-      className={`border-t border-border bg-surface text-muted transition-colors ${
+      className={`relative border-t border-sky-200/80 bg-surface text-muted transition-colors ${
         isProductPage ? 'mt-4 sm:mt-8 pb-24 sm:pb-0' : 'mt-16'
       }`}
     >
+      {/* Subtle frosted winter crest */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none h-1 w-full bg-gradient-to-r from-sky-200/60 via-emerald-300/60 to-amber-200/60"
+      />
       {/* Guarantees bar - shown only on catalog/home pages, hidden on product page to prevent duplicate */}
       {!isProductPage && (
         <div className="border-b border-border py-8">
@@ -132,8 +137,13 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 border-t border-border pt-6 text-center text-xs text-muted">
-          © {new Date().getFullYear()} VEXARO. Всі права захищено.
+        <div className="mt-8 border-t border-border pt-6 flex flex-col items-center gap-1.5 text-center text-xs text-muted">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-sky-200/80 bg-sky-50/70 px-3 py-0.5 text-[11px] font-medium text-sky-700">
+            <span aria-hidden="true">❄️</span>
+            З прийдешніми зимовими святами!
+            <span aria-hidden="true">✨</span>
+          </span>
+          <span>© {new Date().getFullYear()} VEXARO. Всі права захищено.</span>
         </div>
       </div>
     </footer>

@@ -9,6 +9,20 @@ interface VexaroLogoProps {
   className?: string;
 }
 
+function FestiveSantaHat({ className = '' }: { className?: string }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 32 24"
+      className={`pointer-events-none absolute z-10 animate-santa-bob drop-shadow-sm ${className}`}
+    >
+      <path d="M5 17 C7 6, 17 2, 26 7 C22 10, 20 13, 21 17 Z" fill="#e11d48" />
+      <circle cx="26.5" cy="7.5" r="3" fill="#ffffff" />
+      <rect x="3" y="15.5" width="20" height="4.5" rx="2.25" fill="#ffffff" />
+    </svg>
+  );
+}
+
 export function VexaroLogo({
   variant = 'header',
   animated = true,
@@ -67,9 +81,10 @@ export function VexaroLogo({
   if (variant === 'footer') {
     return (
       <div className={`group relative inline-flex items-center gap-3 ${className}`}>
-        {/* Animated emblem */}
+        {/* Animated emblem with festive Santa hat */}
         <div className="relative">
-          <div className="absolute -inset-1 rounded-full bg-lime-400/15 blur-sm opacity-70 group-hover:opacity-100 transition-opacity" />
+          <div className="absolute -inset-1 rounded-full bg-sky-300/20 blur-sm opacity-75 group-hover:opacity-100 transition-opacity" />
+          <FestiveSantaHat className="-top-3 -left-2 h-5 w-6" />
           <Image
             src="/images/vexaro-emblem.png"
             alt="VEXARO"
@@ -95,11 +110,14 @@ export function VexaroLogo({
   // Default: 'header' variant
   return (
     <div className={`group relative inline-flex items-center gap-2 sm:gap-2.5 py-1 ${className}`}>
-      {/* Dynamic neon aura behind emblem */}
+      {/* Dynamic frosty-neon aura behind emblem + festive Santa hat */}
       <div className="relative flex items-center justify-center shrink-0">
         {animated && (
-          <div className="absolute -inset-1 rounded-full bg-lime-400/25 blur-sm opacity-60 transition-all duration-500 group-hover:opacity-100 group-hover:scale-125" />
+          <div className="absolute -inset-1 rounded-full bg-sky-300/25 blur-sm opacity-70 transition-all duration-500 group-hover:opacity-100 group-hover:scale-125" />
         )}
+
+        {/* Santa hat accent perched on emblem */}
+        <FestiveSantaHat className="-top-2.5 -left-1.5 sm:-top-3 sm:-left-2 h-4 w-5 sm:h-5 sm:w-6" />
 
         {/* Orbit Emblem with breathing glow and hover rotation */}
         <div
