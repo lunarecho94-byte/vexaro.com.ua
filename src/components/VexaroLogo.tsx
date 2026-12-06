@@ -16,9 +16,9 @@ function FestiveSantaHat({ className = '' }: { className?: string }) {
       viewBox="0 0 32 24"
       className={`pointer-events-none absolute z-10 animate-santa-bob drop-shadow-sm ${className}`}
     >
-      <path d="M5 17 C7 6, 17 2, 26 7 C22 10, 20 13, 21 17 Z" fill="#e11d48" />
-      <circle cx="26.5" cy="7.5" r="3" fill="#ffffff" />
-      <rect x="3" y="15.5" width="20" height="4.5" rx="2.25" fill="#ffffff" />
+      <path d="M5 17 C7 6, 17 2, 26 7 C22 10, 20 13, 21 17 Z" fill="#e11d48" stroke="#be123c" strokeWidth="0.7" />
+      <circle cx="26.5" cy="7.5" r="3" fill="#ffffff" stroke="#94a3b8" strokeWidth="0.8" />
+      <rect x="3" y="15.5" width="20" height="4.5" rx="2.25" fill="#ffffff" stroke="#94a3b8" strokeWidth="0.8" />
     </svg>
   );
 }

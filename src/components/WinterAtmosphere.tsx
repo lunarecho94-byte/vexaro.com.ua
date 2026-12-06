@@ -19,36 +19,58 @@ interface Flake {
 }
 
 const SPARKLE_TINTS = [
-  'rgba(251, 191, 36, ', // warm New Year gold
-  'rgba(52, 211, 153, ', // emerald VEXARO accent
-  'rgba(56, 189, 248, ', // frosty ice blue
+  'rgba(245, 158, 11, ', // rich New Year gold
+  'rgba(16, 185, 129, ', // VEXARO emerald
+  'rgba(14, 165, 233, ', // frosty sky blue
+  'rgba(244, 63, 94, ',  // holiday ruby
+];
+
+// Hardware-accelerated CSS fallback crystals so animations remain crisp on every phone & WebView
+const CSS_FLAKES: Array<{
+  left: string;
+  size: number;
+  dur: string;
+  delay: string;
+  drift: string;
+  color: string;
+  glyph: string;
+}> = [
+  { left: '6%', size: 13, dur: '10s', delay: '-2s', drift: '18px', color: '#0ea5e9', glyph: '❄' },
+  { left: '16%', size: 10, dur: '12.5s', delay: '-6s', drift: '-16px', color: '#f59e0b', glyph: '✦' },
+  { left: '27%', size: 15, dur: '11.5s', delay: '-4s', drift: '22px', color: '#38bdf8', glyph: '❄' },
+  { left: '39%', size: 11, dur: '9.5s', delay: '-7s', drift: '-20px', color: '#10b981', glyph: '✦' },
+  { left: '51%', size: 14, dur: '13s', delay: '-1s', drift: '16px', color: '#0284c7', glyph: '❅' },
+  { left: '63%', size: 10, dur: '10.5s', delay: '-5s', drift: '-18px', color: '#f43f5e', glyph: '✦' },
+  { left: '74%', size: 15, dur: '12s', delay: '-8.5s', drift: '24px', color: '#0ea5e9', glyph: '❄' },
+  { left: '85%', size: 11, dur: '11s', delay: '-3s', drift: '-22px', color: '#f59e0b', glyph: '✦' },
+  { left: '93%', size: 13, dur: '10.2s', delay: '-6.5s', drift: '14px', color: '#38bdf8', glyph: '❅' },
 ];
 
 function createFlake(width: number, height: number, randomY: boolean): Flake {
   const roll = Math.random();
   const kind: Flake['kind'] =
-    roll < 0.14 ? 'crystal' : roll < 0.24 ? 'sparkle' : 'dot';
+    roll < 0.22 ? 'crystal' : roll < 0.34 ? 'sparkle' : 'dot';
 
-  const depth = 0.4 + Math.random() * 0.6;
+  const depth = 0.45 + Math.random() * 0.55;
   const r =
     kind === 'crystal'
-      ? 4.2 + Math.random() * 4.0
+      ? 4.8 + Math.random() * 4.4
       : kind === 'sparkle'
-      ? 2.0 + Math.random() * 2.2
-      : 1.5 + depth * 2.8;
+      ? 2.2 + Math.random() * 2.2
+      : 1.8 + depth * 3.0;
 
   return {
     x: Math.random() * width,
     y: randomY ? Math.random() * height : -16 - Math.random() * 24,
     r,
-    vy: (0.45 + depth * 0.95) * (kind === 'crystal' ? 0.85 : 1),
-    vx: (Math.random() - 0.5) * 0.25,
+    vy: (0.55 + depth * 0.95) * (kind === 'crystal' ? 0.85 : 1),
+    vx: (Math.random() - 0.5) * 0.28,
     swayAmp: 0.25 + Math.random() * 0.65,
     swayFreq: 0.008 + Math.random() * 0.012,
     phase: Math.random() * Math.PI * 2,
     rot: Math.random() * Math.PI * 2,
-    rotSpeed: (Math.random() - 0.5) * 0.018,
-    alpha: kind === 'sparkle' ? 0.55 + Math.random() * 0.35 : 0.45 + depth * 0.4,
+    rotSpeed: (Math.random() - 0.5) * 0.02,
+    alpha: kind === 'sparkle' ? 0.65 + Math.random() * 0.3 : 0.55 + depth * 0.35,
     kind,
     tint: SPARKLE_TINTS[Math.floor(Math.random() * SPARKLE_TINTS.length)],
   };
@@ -58,9 +80,9 @@ function drawCrystal(ctx: CanvasRenderingContext2D, flake: Flake) {
   ctx.save();
   ctx.translate(flake.x, flake.y);
   ctx.rotate(flake.rot);
-  ctx.strokeStyle = `rgba(14, 165, 233, ${flake.alpha * 0.62})`;
+  ctx.strokeStyle = `rgba(2, 132, 199, ${Math.min(0.88, flake.alpha * 0.85)})`;
   ctx.fillStyle = `rgba(255, 255, 255, ${Math.min(1, flake.alpha + 0.15)})`;
-  ctx.lineWidth = 1.15;
+  ctx.lineWidth = 1.3;
   ctx.lineCap = 'round';
 
   const r = flake.r;
@@ -71,24 +93,24 @@ function drawCrystal(ctx: CanvasRenderingContext2D, flake: Flake) {
     ctx.lineTo(0, -r);
     ctx.stroke();
 
-    // Small crystalline branches
     ctx.beginPath();
-    ctx.moveTo(0, -r * 0.58);
-    ctx.lineTo(-r * 0.26, -r * 0.8);
-    ctx.moveTo(0, -r * 0.58);
-    ctx.lineTo(r * 0.26, -r * 0.8);
+    ctx.moveTo(0, -r * 0.56);
+    ctx.lineTo(-r * 0.28, -r * 0.8);
+    ctx.moveTo(0, -r * 0.56);
+    ctx.lineTo(r * 0.28, -r * 0.8);
     ctx.stroke();
   }
 
   ctx.beginPath();
-  ctx.arc(0, 0, r * 0.22, 0, Math.PI * 2);
+  ctx.arc(0, 0, r * 0.24, 0, Math.PI * 2);
   ctx.fill();
   ctx.restore();
 }
 
 /**
- * Full-viewport winter snowfall & festive bokeh canvas overlay.
- * Automatically pauses when tab is hidden and disables animation under prefers-reduced-motion.
+ * Full-viewport winter snowfall & festive bokeh overlay.
+ * Combines a DPR-aware canvas with hardware-composited CSS flakes so every mobile
+ * device and in-app WebView displays smooth snowfall over light and dark surfaces.
  */
 export function WinterSnowfall() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -97,29 +119,27 @@ export function WinterSnowfall() {
     const canvas = canvasRef.current;
     if (!canvas || typeof window === 'undefined') return;
 
-    const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
-    if (motionQuery.matches) return;
-
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
     let rafId = 0;
-    let width = window.innerWidth;
-    let height = window.innerHeight;
+    let width = Math.max(window.innerWidth || 0, document.documentElement.clientWidth || 0);
+    let height = Math.max(window.innerHeight || 0, document.documentElement.clientHeight || 0);
     let dpr = Math.min(window.devicePixelRatio || 1, 2);
     let flakes: Flake[] = [];
     let tick = 0;
-    let isPaused = document.hidden || motionQuery.matches;
 
     const computeCount = (w: number) => {
-      if (w < 640) return 30;
-      if (w < 1024) return 44;
-      return 62;
+      if (w < 640) return 38;
+      if (w < 1024) return 48;
+      return 64;
     };
 
     const resize = () => {
-      width = window.innerWidth;
-      height = window.innerHeight;
+      width = Math.max(window.innerWidth || 0, document.documentElement.clientWidth || 0);
+      height = Math.max(window.innerHeight || 0, document.documentElement.clientHeight || 0);
+      if (width <= 0 || height <= 0) return;
+
       dpr = Math.min(window.devicePixelRatio || 1, 2);
       canvas.width = Math.floor(width * dpr);
       canvas.height = Math.floor(height * dpr);
@@ -138,9 +158,13 @@ export function WinterSnowfall() {
     };
 
     const render = () => {
-      if (isPaused) {
+      if (document.hidden) {
         rafId = 0;
         return;
+      }
+
+      if (width <= 0 || height <= 0) {
+        resize();
       }
 
       tick += 1;
@@ -162,22 +186,22 @@ export function WinterSnowfall() {
         if (f.kind === 'crystal') {
           drawCrystal(ctx, f);
         } else if (f.kind === 'sparkle') {
-          const pulse = 0.45 + 0.55 * Math.sin(tick * 0.05 + f.phase);
+          const pulse = 0.45 + 0.55 * Math.sin(tick * 0.055 + f.phase);
           const a = f.alpha * pulse;
           ctx.beginPath();
-          ctx.arc(f.x, f.y, f.r * (0.9 + pulse * 0.25), 0, Math.PI * 2);
+          ctx.arc(f.x, f.y, f.r * (0.9 + pulse * 0.28), 0, Math.PI * 2);
           ctx.fillStyle = `${f.tint}${a.toFixed(2)})`;
           ctx.fill();
         } else {
-          // Frosted circle with subtle sky-blue halo so flakes remain crisp on light backgrounds
+          // Icy sky-blue halo + bright white center so snowflakes stay visible on white cards
           ctx.beginPath();
-          ctx.arc(f.x, f.y, f.r + 0.9, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(125, 211, 252, ${(f.alpha * 0.32).toFixed(2)})`;
+          ctx.arc(f.x, f.y, f.r + 1.1, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(56, 189, 248, ${(f.alpha * 0.46).toFixed(2)})`;
           ctx.fill();
 
           ctx.beginPath();
           ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(255, 255, 255, ${Math.min(0.95, f.alpha + 0.1).toFixed(2)})`;
+          ctx.fillStyle = `rgba(255, 255, 255, ${Math.min(0.96, f.alpha + 0.14).toFixed(2)})`;
           ctx.fill();
         }
       }
@@ -185,58 +209,87 @@ export function WinterSnowfall() {
       rafId = window.requestAnimationFrame(render);
     };
 
-    const startIfReady = () => {
-      isPaused = document.hidden || motionQuery.matches;
-      if (isPaused) {
+    const ensureRunning = () => {
+      if (document.hidden) {
         if (rafId) {
           window.cancelAnimationFrame(rafId);
           rafId = 0;
         }
-        ctx.clearRect(0, 0, width, height);
         return;
       }
+      resize();
       if (!rafId) {
         rafId = window.requestAnimationFrame(render);
       }
     };
 
     resize();
-    startIfReady();
+    ensureRunning();
+    const mountTimer = window.setTimeout(resize, 180);
 
     window.addEventListener('resize', resize, { passive: true });
-    document.addEventListener('visibilitychange', startIfReady);
-    motionQuery.addEventListener('change', startIfReady);
+    window.addEventListener('orientationchange', resize, { passive: true });
+    window.addEventListener('pageshow', ensureRunning);
+    document.addEventListener('visibilitychange', ensureRunning);
 
     return () => {
+      window.clearTimeout(mountTimer);
       if (rafId) window.cancelAnimationFrame(rafId);
       window.removeEventListener('resize', resize);
-      document.removeEventListener('visibilitychange', startIfReady);
-      motionQuery.removeEventListener('change', startIfReady);
+      window.removeEventListener('orientationchange', resize);
+      window.removeEventListener('pageshow', ensureRunning);
+      document.removeEventListener('visibilitychange', ensureRunning);
     };
   }, []);
 
   return (
-    <canvas
-      ref={canvasRef}
-      aria-hidden="true"
-      className="pointer-events-none fixed inset-0 z-[35] h-full w-full"
-    />
+    <>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-0 z-[45] overflow-hidden select-none"
+      >
+        {CSS_FLAKES.map((flake, idx) => (
+          <span
+            key={idx}
+            className="css-snow-flake"
+            style={
+              {
+                left: flake.left,
+                fontSize: `${flake.size}px`,
+                color: flake.color,
+                textShadow: '0 0 6px rgba(14, 165, 233, 0.35)',
+                '--snow-dur': flake.dur,
+                '--snow-delay': flake.delay,
+                '--snow-drift': flake.drift,
+              } as React.CSSProperties
+            }
+          >
+            {flake.glyph}
+          </span>
+        ))}
+      </div>
+      <canvas
+        ref={canvasRef}
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-0 z-[45] h-full w-full"
+      />
+    </>
   );
 }
 
 const GARLAND_BULBS = [
-  { x: 18, y: 9, color: '#fbbf24', glow: 'rgba(251, 191, 36, 0.75)', cls: 'animate-festive-a' },
-  { x: 54, y: 12, color: '#f43f5e', glow: 'rgba(244, 63, 94, 0.7)', cls: 'animate-festive-b' },
-  { x: 92, y: 9, color: '#10b981', glow: 'rgba(16, 185, 129, 0.75)', cls: 'animate-festive-c' },
-  { x: 132, y: 12, color: '#38bdf8', glow: 'rgba(56, 189, 248, 0.75)', cls: 'animate-festive-a' },
-  { x: 170, y: 9, color: '#fbbf24', glow: 'rgba(251, 191, 36, 0.75)', cls: 'animate-festive-b' },
-  { x: 208, y: 12, color: '#f43f5e', glow: 'rgba(244, 63, 94, 0.7)', cls: 'animate-festive-c' },
-  { x: 248, y: 9, color: '#10b981', glow: 'rgba(16, 185, 129, 0.75)', cls: 'animate-festive-b' },
-  { x: 286, y: 12, color: '#38bdf8', glow: 'rgba(56, 189, 248, 0.75)', cls: 'animate-festive-a' },
+  { x: 18, y: 10, color: '#f59e0b', glow: 'rgba(245, 158, 11, 0.85)', cls: 'animate-festive-a' },
+  { x: 54, y: 13, color: '#f43f5e', glow: 'rgba(244, 63, 94, 0.8)', cls: 'animate-festive-b' },
+  { x: 92, y: 10, color: '#10b981', glow: 'rgba(16, 185, 129, 0.85)', cls: 'animate-festive-c' },
+  { x: 132, y: 13, color: '#0ea5e9', glow: 'rgba(14, 165, 233, 0.85)', cls: 'animate-festive-a' },
+  { x: 170, y: 10, color: '#f59e0b', glow: 'rgba(245, 158, 11, 0.85)', cls: 'animate-festive-b' },
+  { x: 208, y: 13, color: '#f43f5e', glow: 'rgba(244, 63, 94, 0.8)', cls: 'animate-festive-c' },
+  { x: 248, y: 10, color: '#10b981', glow: 'rgba(16, 185, 129, 0.85)', cls: 'animate-festive-b' },
+  { x: 286, y: 13, color: '#0ea5e9', glow: 'rgba(14, 165, 233, 0.85)', cls: 'animate-festive-a' },
 ];
 
 /**
- * Delicate twinkling New Year fairy-light garland positioned along the top edge of the header.
+ * Twinkling New Year fairy-light garland along the top edge of the header.
  */
 export function FestiveGarland() {
   return (
@@ -248,28 +301,28 @@ export function FestiveGarland() {
         {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((segment) => (
           <svg
             key={segment}
-            viewBox="0 0 300 22"
+            viewBox="0 0 300 24"
             preserveAspectRatio="none"
             className="h-5 w-[300px] shrink-0 overflow-visible"
           >
             <path
-              d="M0,2 Q37,14 75,3 T150,3 T225,3 T300,2"
+              d="M0,2 Q37,15 75,3 T150,3 T225,3 T300,2"
               fill="none"
-              stroke="rgba(113, 113, 122, 0.35)"
-              strokeWidth="1.2"
+              stroke="rgba(6, 95, 70, 0.45)"
+              strokeWidth="1.5"
             />
             {GARLAND_BULBS.map((b, idx) => (
-              <g key={idx} className={b.cls}>
-                <circle cx={b.x} cy={b.y + 3.5} r="5.5" fill={b.glow} opacity="0.28" />
-                <rect x={b.x - 1.5} y={b.y - 1.5} width="3" height="2.4" rx="0.6" fill="#52525b" />
+              <g key={idx} className={b.cls} style={{ color: b.color }}>
+                <circle cx={b.x} cy={b.y + 4} r="7" fill={b.glow} opacity="0.32" />
+                <rect x={b.x - 1.8} y={b.y - 1.5} width="3.6" height="2.6" rx="0.7" fill="#3f3f46" />
                 <ellipse
                   cx={b.x}
-                  cy={b.y + 3.5}
-                  rx="2.6"
-                  ry="3.6"
+                  cy={b.y + 4}
+                  rx="3.3"
+                  ry="4.5"
                   fill={b.color}
                 />
-                <circle cx={b.x - 0.7} cy={b.y + 2.3} r="0.8" fill="rgba(255,255,255,0.85)" />
+                <circle cx={b.x - 0.8} cy={b.y + 2.5} r="0.9" fill="rgba(255,255,255,0.9)" />
               </g>
             ))}
           </svg>
