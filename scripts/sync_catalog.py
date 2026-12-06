@@ -258,6 +258,12 @@ EXCLUDED_SIZES_BY_SKU = {}
 # Custom product title and brand overrides by SKU
 CUSTOM_PRODUCT_OVERRIDES = {}
 
+# Fixed retail price overrides by SKU requested by store owner
+CUSTOM_PRICE_BY_SKU = {
+    'UG067': 1499,
+    'UG068': 1499,
+}
+
 EXCLUDED_NAME_PATTERNS = re.compile(
     r'\b(slides?|slippers?|clogs?|mules?|sandals?|'
     r'flip.?flops?|adimule|tazz|tasman|funkette|disquette|tazzlita|lanah|goldenstar|'
@@ -978,8 +984,8 @@ def main():
 
         gender_slug, gender_title = determine_gender(clean_name, brand_slug, sorted_sizes, desc, cname)
 
-        # Pricing markup: flat 500 UAH markup on all products per store owner request
-        price = int(raw_price + 500)
+        # Pricing markup: flat 500 UAH markup on all products per store owner request (or fixed SKU price)
+        price = CUSTOM_PRICE_BY_SKU.get(clean_sku.upper(), int(raw_price + 500))
 
         # Old crossed-out price (40% discount badge, whole hryvnias)
         old_price = int(round(price / 0.60))
@@ -3304,14 +3310,18 @@ def main():
         }
         products = [parent_nn3x] + other_products_nn3x
 
-    # Enforce uniform flat 500 UAH markup on every product and variation
+    # Enforce uniform flat 500 UAH markup on every product and variation (respecting fixed SKU prices)
     MARKUP_UAH = 500
     for p in products:
         vars_list = p.get('variations')
         if vars_list:
             for v in vars_list:
+                v_sku = str(v.get('sku', '')).strip().upper()
                 vc = v.get('costPrice')
-                if vc and vc > 0:
+                if v_sku in CUSTOM_PRICE_BY_SKU:
+                    v['price'] = CUSTOM_PRICE_BY_SKU[v_sku]
+                    v['oldPrice'] = int(round(v['price'] / 0.60))
+                elif vc and vc > 0:
                     v['price'] = int(vc + MARKUP_UAH)
                     v['oldPrice'] = int(round(v['price'] / 0.60))
             v_costs = [v['costPrice'] for v in vars_list if v.get('costPrice') and v['costPrice'] > 0]
@@ -3322,8 +3332,12 @@ def main():
             p['price'] = p['minPrice']
             p['oldPrice'] = max(v.get('oldPrice') or int(round(v['price'] / 0.60)) for v in vars_list)
         else:
+            p_sku = str(p.get('sku', '')).strip().upper()
             pc = p.get('costPrice')
-            if pc and pc > 0:
+            if p_sku in CUSTOM_PRICE_BY_SKU:
+                p['price'] = CUSTOM_PRICE_BY_SKU[p_sku]
+                p['oldPrice'] = int(round(p['price'] / 0.60))
+            elif pc and pc > 0:
                 p['price'] = int(pc + MARKUP_UAH)
                 p['oldPrice'] = int(round(p['price'] / 0.60))
 
