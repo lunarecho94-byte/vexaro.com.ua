@@ -1,15 +1,15 @@
 {
-  "total": 3171,
+  "total": 3174,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1172
+      "count": 1171
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 750
+      "count": 747
     },
     {
       "name": "Adidas",
@@ -19,7 +19,7 @@
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 270
+      "count": 271
     },
     {
       "name": "Інші бренди",
@@ -29,7 +29,7 @@
     {
       "name": "Salomon",
       "slug": "salomon",
-      "count": 70
+      "count": 71
     },
     {
       "name": "On Cloud",
@@ -47,14 +47,14 @@
       "count": 54
     },
     {
-      "name": "Air Jordan",
-      "slug": "jordan",
+      "name": "Balenciaga",
+      "slug": "balenciaga",
       "count": 46
     },
     {
-      "name": "Balenciaga",
-      "slug": "balenciaga",
-      "count": 45
+      "name": "Air Jordan",
+      "slug": "jordan",
+      "count": 46
     },
     {
       "name": "Off-White",
@@ -72,13 +72,13 @@
       "count": 20
     },
     {
-      "name": "Dior",
-      "slug": "dior",
-      "count": 18
-    },
-    {
       "name": "Vans",
       "slug": "vans",
+      "count": 20
+    },
+    {
+      "name": "Dior",
+      "slug": "dior",
       "count": 18
     },
     {
@@ -87,14 +87,14 @@
       "count": 14
     },
     {
+      "name": "The North Face",
+      "slug": "tnf",
+      "count": 14
+    },
+    {
       "name": "Loro Piana",
       "slug": "loropiana",
       "count": 13
-    },
-    {
-      "name": "The North Face",
-      "slug": "tnf",
-      "count": 12
     },
     {
       "name": "Alexander McQueen",
@@ -186,19 +186,19 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3171
+      "count": 3174
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1642
+      "count": 1647
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 963
+      "count": 961
     },
     {
       "name": "Унісекс",
@@ -210,7 +210,7 @@
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2928
+      "count": 2931
     },
     {
       "name": "Зима",
