@@ -1,25 +1,25 @@
 {
-  "total": 3168,
+  "total": 3171,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1170
+      "count": 1172
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 754
+      "count": 750
     },
     {
       "name": "Adidas",
       "slug": "adidas",
-      "count": 313
+      "count": 310
     },
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 271
+      "count": 270
     },
     {
       "name": "Інші бренди",
@@ -29,7 +29,7 @@
     {
       "name": "Salomon",
       "slug": "salomon",
-      "count": 69
+      "count": 70
     },
     {
       "name": "On Cloud",
@@ -44,17 +44,17 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 52
+      "count": 54
     },
     {
       "name": "Air Jordan",
       "slug": "jordan",
-      "count": 45
+      "count": 46
     },
     {
       "name": "Balenciaga",
       "slug": "balenciaga",
-      "count": 43
+      "count": 45
     },
     {
       "name": "Off-White",
@@ -92,13 +92,13 @@
       "count": 13
     },
     {
-      "name": "Alexander McQueen",
-      "slug": "mcqueen",
-      "count": 11
-    },
-    {
       "name": "The North Face",
       "slug": "tnf",
+      "count": 12
+    },
+    {
+      "name": "Alexander McQueen",
+      "slug": "mcqueen",
       "count": 11
     },
     {
@@ -132,6 +132,11 @@
       "count": 7
     },
     {
+      "name": "Miu Miu",
+      "slug": "miumiu",
+      "count": 6
+    },
+    {
       "name": "Bottega Veneta",
       "slug": "bottega",
       "count": 5
@@ -142,19 +147,14 @@
       "count": 5
     },
     {
-      "name": "Miu Miu",
-      "slug": "miumiu",
-      "count": 5
+      "name": "Celine",
+      "slug": "celine",
+      "count": 3
     },
     {
       "name": "Stone Island",
       "slug": "stoneisland",
       "count": 3
-    },
-    {
-      "name": "Celine",
-      "slug": "celine",
-      "count": 2
     },
     {
       "name": "Prada",
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3168
+      "count": 3171
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1631
+      "count": 1642
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 968
+      "count": 963
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 569
+      "count": 566
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2929
+      "count": 2928
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 239
+      "count": 243
     }
   ],
   "sizes": [
@@ -227,6 +227,7 @@
     "40",
     "41",
     "42",
+    "42.5",
     "43",
     "44",
     "45",
