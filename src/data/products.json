@@ -672,7 +672,6 @@
     "material": "Натуральная замша , Мех",
     "country": "В'єтнам",
     "sizes": [
-      "37",
       "38",
       "39",
       "41"
@@ -686,7 +685,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": true
+        "available": false
       },
       {
         "size": "38",
@@ -18033,101 +18032,6 @@
       "description": "Замовляйте Asics Onitsuka Tiger Takuten Grey 36 (арт. #DAS13071) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1795810277
-  },
-  {
-    "id": "139555",
-    "slug": "new-balance-9060-full-black-36-dnb112",
-    "name": "New Balance 9060 full Black 36",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "women",
-    "genderName": "Жіночі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2850,
-    "oldPrice": 4750,
-    "costPrice": 2350,
-    "sku": "#DNB112",
-    "material": "Натуральна замша,текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "36",
-      "37",
-      "41"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": true
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": true
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/f791a0f7-446f-4c9c-b78b-881e6c0df2c9.jpg",
-      "https://easydrop.one/media/uploads/images/base/fe034937-8b70-4d67-8b30-4c985b19b94e.jpg",
-      "https://easydrop.one/media/uploads/images/base/7f1826c2-0651-4ad6-9c94-dc189dd94ba3.jpg",
-      "https://easydrop.one/media/uploads/images/base/d3b63575-3453-42fe-9332-ed35bf0be61f.jpg"
-    ],
-    "description": "Модель: New Balance 9060 full Black 36. Артикул: #DNB112. Матеріал: Натуральна замша,текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 9060 full Black 36 (арт. #DNB112) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 9060 full Black 36 (арт. #DNB112) за 2850 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1795799585
   },
   {
     "id": "261235",
@@ -78317,7 +78221,6 @@
     "sizes": [
       "41",
       "44",
-      "45",
       "46"
     ],
     "sizeChart": [
@@ -78369,7 +78272,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -89382,98 +89285,6 @@
     "seo": {
       "title": "Nike Ava Rover 36 (арт. 3074) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Nike Ava Rover 36 (арт. 3074) за 2650 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "240380",
-    "slug": "new-balance-9060-grey-gore-tex-cordura-36-0938",
-    "name": "New Balance 9060 Grey Gore Tex Cordura 36",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2600,
-    "oldPrice": 4333,
-    "costPrice": 2100,
-    "sku": "0938",
-    "material": "Cordura",
-    "country": "В'єтнам",
-    "sizes": [
-      "36",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": true
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/647c3b44-dce9-4745-bfd4-8d8f9305ada1.jpg"
-    ],
-    "description": "Модель: New Balance 9060 Grey Gore Tex Cordura 36. Артикул: 0938. Матеріал: Cordura. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 9060 Grey Gore Tex Cordura 36 (арт. 0938) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 9060 Grey Gore Tex Cordura 36 (арт. 0938) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -279563,8 +279374,7 @@
     "sizes": [
       "37",
       "38",
-      "39",
-      "41"
+      "39"
     ],
     "sizeChart": [
       {
@@ -279595,7 +279405,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
