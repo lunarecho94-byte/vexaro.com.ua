@@ -1,5 +1,5 @@
 {
-  "total": 3174,
+  "total": 3173,
   "brands": [
     {
       "name": "Nike",
@@ -9,7 +9,7 @@
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 747
+      "count": 746
     },
     {
       "name": "Adidas",
@@ -24,7 +24,7 @@
     {
       "name": "Інші бренди",
       "slug": "other",
-      "count": 99
+      "count": 100
     },
     {
       "name": "Salomon",
@@ -74,7 +74,7 @@
     {
       "name": "Vans",
       "slug": "vans",
-      "count": 20
+      "count": 19
     },
     {
       "name": "Dior",
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3174
+      "count": 3173
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1647
+      "count": 1643
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 961
+      "count": 962
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 566
+      "count": 568
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2931
+      "count": 2929
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 243
+      "count": 244
     }
   ],
   "sizes": [
