@@ -299,7 +299,6 @@
     "sizes": [
       "37",
       "38",
-      "40",
       "41"
     ],
     "sizeChart": [
@@ -326,7 +325,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
@@ -771,6 +770,7 @@
       "42",
       "43",
       "44",
+      "45",
       "46"
     ],
     "sizeChart": [
@@ -822,7 +822,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": false
+        "available": true
       },
       {
         "size": "46",
@@ -1723,6 +1723,7 @@
       "38",
       "39",
       "40",
+      "42",
       "44",
       "45"
     ],
@@ -1760,7 +1761,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": false
+        "available": true
       },
       {
         "size": "43",
@@ -2097,7 +2098,8 @@
     "sizes": [
       "37",
       "38",
-      "39"
+      "39",
+      "41"
     ],
     "sizeChart": [
       {
@@ -2128,7 +2130,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -4506,6 +4508,101 @@
     "addedAt": 1796806671
   },
   {
+    "id": "199603",
+    "slug": "nike-air-jordan-5-retro-psg-36-1541tp",
+    "name": "Nike Air Jordan 5 Retro PSG 36",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2930,
+    "oldPrice": 4883,
+    "costPrice": 2430,
+    "sku": "1541TP",
+    "material": "нубук",
+    "country": "Китай",
+    "sizes": [
+      "42",
+      "43",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/d1455f57-6d73-4c10-a22a-e396edb1306b.jpg",
+      "https://easydrop.one/media/uploads/images/base/a2fe3b31-58d0-4db8-a517-aaf36db0498e.jpg",
+      "https://easydrop.one/media/uploads/images/base/9dc09579-c9da-4fec-acdc-7eb7e9a90f46.jpg",
+      "https://easydrop.one/media/uploads/images/base/7a577dca-b2e3-4922-9243-aa89411056e9.jpg"
+    ],
+    "description": "Модель: Nike Air Jordan 5 Retro PSG 36. Артикул: 1541TP. Матеріал: нубук. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike Air Jordan 5 Retro PSG 36 (арт. 1541TP) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike Air Jordan 5 Retro PSG 36 (арт. 1541TP) за 2930 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796806671
+  },
+  {
     "id": "256421",
     "slug": "salomon-xt-6-vintage-khaki-gore-tex-36-12002",
     "name": "Salomon XT-6 Vintage Khaki Gore-Tex 36",
@@ -6676,7 +6773,8 @@
       "37",
       "38",
       "39",
-      "40"
+      "40",
+      "41"
     ],
     "sizeChart": [
       {
@@ -6707,7 +6805,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -6867,7 +6965,8 @@
       "40",
       "41",
       "42",
-      "43"
+      "43",
+      "44"
     ],
     "sizeChart": [
       {
@@ -6913,7 +7012,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": false
+        "available": true
       },
       {
         "size": "45",
@@ -7441,7 +7540,8 @@
       "39",
       "40",
       "41",
-      "44"
+      "44",
+      "45"
     ],
     "sizeChart": [
       {
@@ -7492,7 +7592,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": false
+        "available": true
       },
       {
         "size": "46",
@@ -9587,6 +9687,98 @@
     "seo": {
       "title": "New Balance 740 | Gore-Tex | (термо)36 (арт. 1780) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте New Balance 740 | Gore-Tex | (термо)36 (арт. 1780) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796665841
+  },
+  {
+    "id": "121793",
+    "slug": "new-balance-1906r-cordura-gore-tex-termo-36-2388",
+    "name": "New Balance 1906R | Cordura | Gore-Tex | (термо)36",
+    "brand": "New Balance",
+    "brandSlug": "newbalance",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2750,
+    "oldPrice": 4583,
+    "costPrice": 2250,
+    "sku": "2388",
+    "material": "Текстиль / комбінований",
+    "country": "-",
+    "sizes": [
+      "41",
+      "43",
+      "44"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "23.0",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/f1b8850c-1ca0-4f4f-a9bb-610d49c9b0b4.jpg"
+    ],
+    "description": "Модель: New Balance 1906R | Cordura | Gore-Tex | (термо)36. Артикул: 2388. Матеріал: Текстиль / комбінований. Сезон: Зима. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "New Balance 1906R | Cordura | Gore-Tex | (термо)36 (арт. 2388) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте New Balance 1906R | Cordura | Gore-Tex | (термо)36 (арт. 2388) за 2750 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796665841
   },
@@ -14698,6 +14890,98 @@
     "addedAt": 1796468480
   },
   {
+    "id": "194356",
+    "slug": "nike-p-6000-grey-gore-tex-36-np12",
+    "name": "Nike P-6000 Grey Gore-Tex 36",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3100,
+    "oldPrice": 5167,
+    "costPrice": 2600,
+    "sku": "NP12",
+    "material": "Шкіра/Gore-tex",
+    "country": "Китай",
+    "sizes": [
+      "37",
+      "38",
+      "40"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": true
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/bb17abae-c71b-4735-957e-5d2cc31d4658.jpg"
+    ],
+    "description": "Модель: Nike P-6000 Grey Gore-Tex 36. Артикул: NP12. Матеріал: Шкіра/Gore-tex. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike P-6000 Grey Gore-Tex 36 (арт. NP12) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike P-6000 Grey Gore-Tex 36 (арт. NP12) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796468480
+  },
+  {
     "id": "188103",
     "slug": "asics-gel-nyc-coffee-brown-36-asn14",
     "name": "Asics Gel-NYC Coffee Brown 36",
@@ -19251,6 +19535,101 @@
     "addedAt": 1796315264
   },
   {
+    "id": "64510",
+    "slug": "krosivky-nike-air-max-90-surplus-cordura-black-chorni-36-ks1933",
+    "name": "Кросівки Nike Air Max 90 Surplus Cordura Black (чорні) 36",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2690,
+    "oldPrice": 4483,
+    "costPrice": 2190,
+    "sku": "KS 1933",
+    "material": "Шкіра, текстиль",
+    "country": "В'єтнам",
+    "sizes": [
+      "41",
+      "42",
+      "44"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/97a2c079-f55d-4be0-b8fa-e45ae27110a6.jpg",
+      "https://easydrop.one/media/uploads/images/base/071ec6d1-678e-4ced-8175-504ded97bb6a.jpg",
+      "https://easydrop.one/media/uploads/images/base/74333f4f-acfb-4f72-a19b-58a939c5e5c9.jpg",
+      "https://easydrop.one/media/uploads/images/base/0a0d3dc4-0a7f-4426-935f-0c3d5530d4f1.jpg"
+    ],
+    "description": "Модель: Кросівки Nike Air Max 90 Surplus Cordura Black (чорні) 36. Артикул: KS 1933. Матеріал: Шкіра, текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Кросівки Nike Air Max 90 Surplus Cordura Black (чорні) 36 (арт. KS 1933) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Кросівки Nike Air Max 90 Surplus Cordura Black (чорні) 36 (арт. KS 1933) за 2690 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796315264
+  },
+  {
     "id": "249983",
     "slug": "nike-v2k-termo-36-ntr791",
     "name": "Nike V2K (термо)36",
@@ -21259,6 +21638,98 @@
       }
     ],
     "addedAt": 1796131626
+  },
+  {
+    "id": "262342",
+    "slug": "salomon-x-ultra-5-gray-gore-tex-fur-36-sl016",
+    "name": "Salomon x Ultra 5 Gray Gore-Tex Fur 36",
+    "brand": "Salomon",
+    "brandSlug": "salomon",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3300,
+    "oldPrice": 5500,
+    "costPrice": 2800,
+    "sku": "SL016",
+    "material": "Шкіра/текстиль",
+    "country": "-",
+    "sizes": [
+      "41",
+      "44",
+      "46"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": true
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/793e28f6-ad08-42d7-8c73-24ae71f6d862.jpg"
+    ],
+    "description": "Модель: Salomon x Ultra 5 Gray Gore-Tex Fur 36. Артикул: SL016. Матеріал: Шкіра/текстиль. Сезон: Демісезон. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Salomon x Ultra 5 Gray Gore-Tex Fur 36 (арт. SL016) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Salomon x Ultra 5 Gray Gore-Tex Fur 36 (арт. SL016) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796128170
   },
   {
     "id": "199953",
@@ -28841,6 +29312,98 @@
     "seo": {
       "title": "CL36 36 (арт. CL36) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте CL36 36 (арт. CL36) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
+    "id": "260031",
+    "slug": "vans-mte-sk8-hi-khutro-36-vn08",
+    "name": "Vans MTE SK8-HI ХУТРО 36",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2600,
+    "oldPrice": 4333,
+    "costPrice": 2100,
+    "sku": "VN08",
+    "material": "Шкіра, хутро, текстиль, піна, гума",
+    "country": "В'єтнам",
+    "sizes": [
+      "42",
+      "44",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/1cbcb277-0ba2-4712-9133-cc277f3010c1.jpeg"
+    ],
+    "description": "Модель: Vans MTE SK8-HI ХУТРО 36. Артикул: VN08. Матеріал: Шкіра, хутро, текстиль, піна, гума. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Vans MTE SK8-HI ХУТРО 36 (арт. VN08) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Vans MTE SK8-HI ХУТРО 36 (арт. VN08) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -54153,6 +54716,7 @@
       "37",
       "38",
       "39",
+      "40",
       "42",
       "43",
       "44"
@@ -54181,7 +54745,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": false
+        "available": true
       },
       {
         "size": "41",
@@ -67374,8 +67938,7 @@
     "sizes": [
       "36",
       "41",
-      "43",
-      "44"
+      "43"
     ],
     "sizeChart": [
       {
@@ -67421,7 +67984,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -103561,7 +104124,8 @@
       "39",
       "42",
       "43",
-      "44"
+      "44",
+      "46"
     ],
     "sizeChart": [
       {
@@ -103617,7 +104181,7 @@
       {
         "size": "46",
         "cm": "29.5",
-        "available": false
+        "available": true
       }
     ],
     "inStock": true,
@@ -105004,6 +105568,7 @@
       "36",
       "37",
       "38",
+      "41",
       "43",
       "44",
       "45"
@@ -105037,7 +105602,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -166885,7 +167450,8 @@
     "sizes": [
       "37",
       "38",
-      "39"
+      "39",
+      "40"
     ],
     "sizeChart": [
       {
@@ -166911,7 +167477,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": false
+        "available": true
       },
       {
         "size": "41",
@@ -174694,6 +175260,7 @@
     "country": "В'єтнам",
     "sizes": [
       "40",
+      "41",
       "42",
       "44"
     ],
@@ -174726,7 +175293,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -257177,6 +257744,98 @@
     "addedAt": 0
   },
   {
+    "id": "110226",
+    "slug": "nike-air-max-dn-black-and-dark-smoke-grey-36-1770",
+    "name": "Nike Air Max DN \"Black and Dark Smoke Grey\" 36",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2299,
+    "oldPrice": 3832,
+    "costPrice": 1799,
+    "sku": "1770",
+    "material": "Текстиль",
+    "country": "В'єтнам",
+    "sizes": [
+      "40",
+      "42",
+      "44"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/bbe948fd-00ba-4a3d-84d8-b1167058c98b.jpeg"
+    ],
+    "description": "Модель: Nike Air Max DN \"Black and Dark Smoke Grey\" 36. Артикул: 1770. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike Air Max DN \"Black and Dark Smoke Grey\" 36 (арт. 1770) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike Air Max DN \"Black and Dark Smoke Grey\" 36 (арт. 1770) за 2299 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
     "id": "110213",
     "slug": "new-balance-9060-team-verde-bosque-36-1802",
     "name": "New Balance 9060 Team Verde Bosque 36",
@@ -275771,6 +276430,98 @@
     "seo": {
       "title": "New Balance 9060 36 (арт. 1323) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте New Balance 9060 36 (арт. 1323) за 2300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
+    "id": "83099",
+    "slug": "adidas-fear-of-god-athletics-36-1318",
+    "name": "Adidas Fear of God Athletics 36",
+    "brand": "Adidas",
+    "brandSlug": "adidas",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 1500,
+    "oldPrice": 2500,
+    "costPrice": 1000,
+    "sku": "1318",
+    "material": "Текстиль / комбінований",
+    "country": "-",
+    "sizes": [
+      "41",
+      "43",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/0cd144dd-ba76-4940-9168-215ee57669e1.jpg"
+    ],
+    "description": "Модель: Adidas Fear of God Athletics 36. Артикул: 1318. Матеріал: Текстиль / комбінований. Сезон: Демісезон. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Adidas Fear of God Athletics 36 (арт. 1318) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Adidas Fear of God Athletics 36 (арт. 1318) за 1500 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
