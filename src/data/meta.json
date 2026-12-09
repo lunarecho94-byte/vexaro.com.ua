@@ -1,30 +1,30 @@
 {
-  "total": 3172,
+  "total": 3165,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1168
+      "count": 1167
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 746
+      "count": 743
     },
     {
       "name": "Adidas",
       "slug": "adidas",
-      "count": 314
+      "count": 313
     },
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 273
+      "count": 272
     },
     {
       "name": "Інші бренди",
       "slug": "other",
-      "count": 96
+      "count": 97
     },
     {
       "name": "Salomon",
@@ -44,7 +44,7 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 51
+      "count": 52
     },
     {
       "name": "Balenciaga",
@@ -59,7 +59,7 @@
     {
       "name": "Off-White",
       "slug": "offwhite",
-      "count": 30
+      "count": 28
     },
     {
       "name": "Golden Goose",
@@ -82,14 +82,14 @@
       "count": 19
     },
     {
-      "name": "Lacoste",
-      "slug": "lacoste",
-      "count": 14
-    },
-    {
       "name": "The North Face",
       "slug": "tnf",
       "count": 14
+    },
+    {
+      "name": "Lacoste",
+      "slug": "lacoste",
+      "count": 13
     },
     {
       "name": "Loro Piana",
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3172
+      "count": 3165
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1630
+      "count": 1628
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 966
+      "count": 965
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 576
+      "count": 572
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2937
+      "count": 2933
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 235
+      "count": 232
     }
   ],
   "sizes": [
