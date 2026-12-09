@@ -1,30 +1,30 @@
 {
-  "total": 3165,
+  "total": 3172,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1167
+      "count": 1168
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 743
+      "count": 746
     },
     {
       "name": "Adidas",
       "slug": "adidas",
-      "count": 313
+      "count": 314
     },
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 272
+      "count": 273
     },
     {
       "name": "Інші бренди",
       "slug": "other",
-      "count": 97
+      "count": 96
     },
     {
       "name": "Salomon",
@@ -44,7 +44,7 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 52
+      "count": 51
     },
     {
       "name": "Balenciaga",
@@ -59,7 +59,7 @@
     {
       "name": "Off-White",
       "slug": "offwhite",
-      "count": 28
+      "count": 30
     },
     {
       "name": "Golden Goose",
@@ -82,14 +82,14 @@
       "count": 19
     },
     {
-      "name": "The North Face",
-      "slug": "tnf",
+      "name": "Lacoste",
+      "slug": "lacoste",
       "count": 14
     },
     {
-      "name": "Lacoste",
-      "slug": "lacoste",
-      "count": 13
+      "name": "The North Face",
+      "slug": "tnf",
+      "count": 14
     },
     {
       "name": "Loro Piana",
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3165
+      "count": 3172
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1628
+      "count": 1630
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 965
+      "count": 966
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 572
+      "count": 576
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2933
+      "count": 2937
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 232
+      "count": 235
     }
   ],
   "sizes": [
