@@ -1,15 +1,15 @@
 {
-  "total": 3153,
+  "total": 3146,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1161
+      "count": 1159
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 742
+      "count": 741
     },
     {
       "name": "Adidas",
@@ -19,12 +19,12 @@
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 273
+      "count": 272
     },
     {
       "name": "Інші бренди",
       "slug": "other",
-      "count": 92
+      "count": 95
     },
     {
       "name": "Salomon",
@@ -44,7 +44,7 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 55
+      "count": 51
     },
     {
       "name": "Balenciaga",
@@ -54,7 +54,7 @@
     {
       "name": "Air Jordan",
       "slug": "jordan",
-      "count": 41
+      "count": 42
     },
     {
       "name": "Off-White",
@@ -64,7 +64,7 @@
     {
       "name": "Golden Goose",
       "slug": "goldengoose",
-      "count": 25
+      "count": 23
     },
     {
       "name": "Vans",
@@ -72,13 +72,13 @@
       "count": 22
     },
     {
-      "name": "Puma",
-      "slug": "puma",
-      "count": 20
-    },
-    {
       "name": "Dior",
       "slug": "dior",
+      "count": 19
+    },
+    {
+      "name": "Puma",
+      "slug": "puma",
       "count": 19
     },
     {
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3153
+      "count": 3146
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1608
+      "count": 1609
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 969
+      "count": 962
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 576
+      "count": 575
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2927
+      "count": 2921
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 226
+      "count": 225
     }
   ],
   "sizes": [
