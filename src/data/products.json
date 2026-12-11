@@ -1049,98 +1049,6 @@
     "addedAt": 1797008482
   },
   {
-    "id": "249684",
-    "slug": "air-jordan-retro-4-fur-black-cat-36-3048",
-    "name": "Air Jordan Retro 4 Fur Black Cat 36",
-    "brand": "Air Jordan",
-    "brandSlug": "jordan",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 3100,
-    "oldPrice": 5167,
-    "costPrice": 2600,
-    "sku": "3048",
-    "material": "Кожа , мех",
-    "country": "В'єтнам",
-    "sizes": [
-      "37",
-      "38",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": true
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": true
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/018047b5-8628-4ea2-b0ac-59747c032b96.jpeg"
-    ],
-    "description": "Модель: Air Jordan Retro 4 Fur Black Cat 36. Артикул: 3048. Матеріал: Кожа , мех. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Air Jordan Retro 4 Fur Black Cat 36 (арт. 3048) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Air Jordan Retro 4 Fur Black Cat 36 (арт. 3048) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797008482
-  },
-  {
     "id": "213144",
     "slug": "jordan-13-retro-playoffs-36-nj046",
     "name": "Jordan 13 Retro Playoffs 36",
@@ -1545,7 +1453,6 @@
       "40",
       "41",
       "42",
-      "43",
       "44"
     ],
     "sizeChart": [
@@ -1587,7 +1494,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -1904,8 +1811,8 @@
     "brandSlug": "asics",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
+    "gender": "women",
+    "genderName": "Жіночі",
     "season": "winter",
     "seasonName": "Зима",
     "price": 2950,
@@ -1920,8 +1827,7 @@
       "38",
       "39",
       "40",
-      "41",
-      "42"
+      "41"
     ],
     "sizeChart": [
       {
@@ -1957,7 +1863,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -4258,101 +4164,6 @@
     "seo": {
       "title": "Puma Suede XL pink + додаткові шнурки 36 (арт. #DPU04) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Puma Suede XL pink + додаткові шнурки 36 (арт. #DPU04) за 2850 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796927201
-  },
-  {
-    "id": "73455",
-    "slug": "ugg-mini-platform-grey-36-dugg02",
-    "name": "UGG mini platform grey 36",
-    "brand": "UGG",
-    "brandSlug": "ugg",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "women",
-    "genderName": "Жіночі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 3300,
-    "oldPrice": 5500,
-    "costPrice": 2800,
-    "sku": "#DUGG02",
-    "material": "Натуральна замша,натуральне хутро",
-    "country": "В'єтнам",
-    "sizes": [
-      "38",
-      "39",
-      "40"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": true
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": true
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/c11ce3fc-6ff6-4672-9b65-b23e4fe192c5.jpeg",
-      "https://easydrop.one/media/uploads/images/base/1615ed7c-2372-44e3-a165-89625ab2a02d.jpeg",
-      "https://easydrop.one/media/uploads/images/base/7ae1c43e-e719-405a-a441-c3ddc072425c.jpeg",
-      "https://easydrop.one/media/uploads/images/base/c352a3b5-8ba1-4281-84be-ba6686057d3b.jpeg"
-    ],
-    "description": "Модель: UGG mini platform grey 36. Артикул: #DUGG02. Матеріал: Натуральна замша,натуральне хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "UGG mini platform grey 36 (арт. #DUGG02) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте UGG mini platform grey 36 (арт. #DUGG02) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796927201
   },
@@ -10754,8 +10565,8 @@
     "brandSlug": "newbalance",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
+    "gender": "women",
+    "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
     "price": 3100,
@@ -10769,8 +10580,7 @@
       "38",
       "39",
       "40",
-      "41",
-      "44"
+      "41"
     ],
     "sizeChart": [
       {
@@ -10816,7 +10626,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -10954,7 +10764,6 @@
     "material": "Gore-Tex/Хутро",
     "country": "-",
     "sizes": [
-      "37",
       "38",
       "39",
       "40",
@@ -10969,7 +10778,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": true
+        "available": false
       },
       {
         "size": "38",
@@ -22322,7 +22131,6 @@
     "sizes": [
       "43",
       "44",
-      "45",
       "46"
     ],
     "sizeChart": [
@@ -22374,7 +22182,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -24827,7 +24635,6 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
-      "43",
       "44",
       "45"
     ],
@@ -24870,7 +24677,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -28323,8 +28130,7 @@
       "38",
       "39",
       "40",
-      "42",
-      "43"
+      "42"
     ],
     "sizeChart": [
       {
@@ -28365,7 +28171,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -31092,8 +30898,7 @@
     "sizes": [
       "41",
       "43",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -31144,7 +30949,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -35217,8 +35022,7 @@
     "sizes": [
       "41",
       "42",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -35269,7 +35073,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -45896,7 +45700,6 @@
     "material": "Кожа , Замша , Текстиль",
     "country": "В'єтнам",
     "sizes": [
-      "41",
       "43",
       "45",
       "46"
@@ -45930,7 +45733,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -55422,7 +55225,6 @@
       "40",
       "41",
       "42",
-      "43",
       "44"
     ],
     "sizeChart": [
@@ -55464,7 +55266,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -146576,8 +146378,7 @@
       "38",
       "41",
       "42",
-      "43",
-      "44"
+      "43"
     ],
     "sizeChart": [
       {
@@ -146623,7 +146424,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -190204,8 +190005,7 @@
     "sizes": [
       "36",
       "38",
-      "40",
-      "41"
+      "40"
     ],
     "sizeChart": [
       {
@@ -190236,7 +190036,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -194057,7 +193857,6 @@
       "37",
       "39",
       "41",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -194104,7 +193903,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -237693,8 +237492,7 @@
       "36",
       "37",
       "38",
-      "39",
-      "41"
+      "39"
     ],
     "sizeChart": [
       {
@@ -237725,7 +237523,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -239022,8 +238820,7 @@
     "sizes": [
       "37",
       "38",
-      "39",
-      "41"
+      "39"
     ],
     "sizeChart": [
       {
@@ -239054,7 +238851,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -250575,7 +250372,6 @@
     "material": "Водонепроникний текстиль",
     "country": "Китай",
     "sizes": [
-      "41",
       "42",
       "43",
       "44"
@@ -250609,7 +250405,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -251995,7 +251791,6 @@
     "country": "В'єтнам",
     "sizes": [
       "40",
-      "41",
       "42",
       "43",
       "44",
@@ -252030,7 +251825,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -270006,7 +269801,6 @@
     "country": "В'єтнам",
     "sizes": [
       "38",
-      "39",
       "40",
       "41"
     ],
@@ -270029,7 +269823,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
