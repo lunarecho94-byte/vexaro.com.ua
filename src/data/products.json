@@ -3291,98 +3291,6 @@
     "addedAt": 1796844649
   },
   {
-    "id": "260311",
-    "slug": "asics-gel-pickax-grey-black-36-4005",
-    "name": "Asics Gel-Pickax Grey Black 36",
-    "brand": "Asics",
-    "brandSlug": "asics",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3100,
-    "oldPrice": 5167,
-    "costPrice": 2600,
-    "sku": "4005",
-    "material": "Текстиль, замша",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "42"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/68450db7-c649-4422-89ba-9c62c94eb264.jpeg"
-    ],
-    "description": "Модель: Asics Gel-Pickax Grey Black 36. Артикул: 4005. Матеріал: Текстиль, замша. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Asics Gel-Pickax Grey Black 36 (арт. 4005) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Asics Gel-Pickax Grey Black 36 (арт. 4005) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796844649
-  },
-  {
     "id": "254636",
     "slug": "off-white-out-off-office-white-fuchsia-36-doff03",
     "name": "Off-White Out off Office White Fuchsia 36",
@@ -52623,6 +52531,7 @@
     "inStock": true,
     "isHit": true,
     "images": [
+      "https://easydrop.one/media/uploads/images/base/a2f3ba05-3635-427b-b6e8-a2fd098b16e6.jpeg",
       "https://easydrop.one/media/uploads/images/base/5b31cf54-33a8-49dc-a5f9-4aacf926b90c.jpg",
       "https://easydrop.one/media/uploads/images/base/56201aca-50b7-4a80-8fe7-806b79f9c224.jpg",
       "https://easydrop.one/media/uploads/images/base/a95be450-5d4e-42d3-b81c-35149e505fa4.jpg",
@@ -52638,6 +52547,83 @@
       "description": "Замовляйте зимові кросівки UGG LOWMEL SNEAKERS у різних кольорах від 3000 ₴. Натуральна замша та хутро. Доставка Новою Поштою 1–2 дні, накладений платіж."
     },
     "variations": [
+      {
+        "id": "199670",
+        "sku": "2394",
+        "color": "CHESTNUT 36",
+        "colorSlug": "chestnut-36",
+        "price": 4300,
+        "oldPrice": 7167,
+        "costPrice": 3800,
+        "sizes": [
+          "37",
+          "38",
+          "39",
+          "40"
+        ],
+        "sizeChart": [
+          {
+            "size": "36",
+            "cm": "22.5",
+            "available": false
+          },
+          {
+            "size": "37",
+            "cm": "23.5",
+            "available": true
+          },
+          {
+            "size": "38",
+            "cm": "24.0",
+            "available": true
+          },
+          {
+            "size": "39",
+            "cm": "25.0",
+            "available": true
+          },
+          {
+            "size": "40",
+            "cm": "25.5",
+            "available": true
+          },
+          {
+            "size": "41",
+            "cm": "26.0",
+            "available": false
+          },
+          {
+            "size": "42",
+            "cm": "26.5",
+            "available": false
+          },
+          {
+            "size": "43",
+            "cm": "27.5",
+            "available": false
+          },
+          {
+            "size": "44",
+            "cm": "28.0",
+            "available": false
+          },
+          {
+            "size": "45",
+            "cm": "29.0",
+            "available": false
+          },
+          {
+            "size": "46",
+            "cm": "29.5",
+            "available": false
+          }
+        ],
+        "images": [
+          "https://easydrop.one/media/uploads/images/base/a2f3ba05-3635-427b-b6e8-a2fd098b16e6.jpeg"
+        ],
+        "inStock": true,
+        "slug": "ugg-lowmel-sneaker-chestnut-36-2394"
+      },
       {
         "id": "192843",
         "sku": "OW01",
@@ -85688,8 +85674,7 @@
       "38",
       "41",
       "43",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -85740,7 +85725,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -86507,101 +86492,6 @@
     "seo": {
       "title": "Кросівки New Balance 574 Total Black (чорні) 36 (арт. KS 2767) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Кросівки New Balance 574 Total Black (чорні) 36 (арт. KS 2767) за 2590 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "241778",
-    "slug": "new-balance-740-thinsulate-termo-gore-tex-grey-black-36-1630tp",
-    "name": "New Balance 740 Thinsulate Termo Gore-Tex Grey/Black 36",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2860,
-    "oldPrice": 4767,
-    "costPrice": 2360,
-    "sku": "1630TP",
-    "material": "Gore-Tex /Термо, текстиль,замш",
-    "country": "Китай",
-    "sizes": [
-      "41",
-      "42",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/0ddb8335-e609-4ae7-bb2e-dc165fbf84e2.jpg",
-      "https://easydrop.one/media/uploads/images/base/f7691ca0-5d84-4f8f-b348-a95837ceb44d.jpg",
-      "https://easydrop.one/media/uploads/images/base/d9231245-96e1-4112-95ab-66cd9c313b2f.jpg",
-      "https://easydrop.one/media/uploads/images/base/ae6a1b91-feb7-49ad-80a7-761c673f346d.jpg"
-    ],
-    "description": "Модель: New Balance 740 Thinsulate Termo Gore-Tex Grey/Black 36. Артикул: 1630TP. Матеріал: Gore-Tex /Термо, текстиль,замш. Сезон: Зима. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 740 Thinsulate Termo Gore-Tex Grey/Black 36 (арт. 1630TP) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 740 Thinsulate Termo Gore-Tex Grey/Black 36 (арт. 1630TP) за 2860 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -171305,7 +171195,6 @@
         "costPrice": 3400,
         "sizes": [
           "36",
-          "37",
           "38",
           "41",
           "42",
@@ -171322,7 +171211,7 @@
           {
             "size": "37",
             "cm": "23.5",
-            "available": true
+            "available": false
           },
           {
             "size": "38",
@@ -258841,6 +258730,7 @@
       "36",
       "37",
       "38",
+      "39",
       "40",
       "41",
       "42",
@@ -258867,7 +258757,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": false
+        "available": true
       },
       {
         "size": "40",
@@ -298172,8 +298062,7 @@
     "sizes": [
       "36",
       "37",
-      "39",
-      "40"
+      "39"
     ],
     "sizeChart": [
       {
@@ -298204,7 +298093,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
