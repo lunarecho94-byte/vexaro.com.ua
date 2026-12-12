@@ -13,3 +13,5 @@ scripts/*.tmp
 scripts/.sync_daemon.pid
 tsconfig.tsbuildinfo
 README.md
+.state
+state

@@ -1,0 +1,50 @@
+name: Catalog sync + Telegram autopost
+
+on:
+  schedule:
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+    inputs:
+      post_limit:
+        description: 'How many new products to post to @vexaro_ua in this run'
+        default: '3'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Check out sync state
+        run: |
+          if git fetch --depth=1 origin sync-state; then
+            git worktree add .state FETCH_HEAD
+            git -C .state checkout -B sync-state
+          else
+            echo "sync-state branch is missing" && exit 1
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install pillow==11.0.0
+
+      - name: Sync catalog and post new arrivals
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: '@vexaro_ua'
+          POST_LIMIT: ${{ github.event.inputs.post_limit || '3' }}
+          VEXARO_STATE_DIR: ${{ github.workspace }}/.state
+        run: bash scripts/cloud_sync.sh

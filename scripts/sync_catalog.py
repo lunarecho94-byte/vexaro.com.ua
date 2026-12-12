@@ -32,7 +32,8 @@ FALLBACK_FEED = ''
 
 OUTPUT_PRODUCTS = os.path.join(SRC_DATA_DIR, 'products.json')
 OUTPUT_META = os.path.join(SRC_DATA_DIR, 'meta.json')
-ARRIVALS_STATE_FILE = os.path.join(LOCAL_FEED_DIR, 'arrivals_state.json')
+STATE_DIR = os.environ.get('VEXARO_STATE_DIR', os.path.join(PROJECT_DIR, 'state'))
+ARRIVALS_STATE_FILE = os.path.join(STATE_DIR, 'arrivals_state.json')
 RESTOCK_ABSENCE_SECONDS = 7200  # 2h absence before a restock counts as a fresh arrival
 
 EXPORT_URLS = [
@@ -3493,7 +3494,7 @@ def main():
         if known_id not in current_ids and known_id not in absent_since:
             absent_since[known_id] = now_ts
 
-    os.makedirs(LOCAL_FEED_DIR, exist_ok=True)
+    os.makedirs(STATE_DIR, exist_ok=True)
     tmp_state = ARRIVALS_STATE_FILE + '.tmp'
     with open(tmp_state, 'w', encoding='utf-8') as af:
         json.dump({'arrivals': arrivals, 'absentSince': absent_since}, af, ensure_ascii=False, indent=2)

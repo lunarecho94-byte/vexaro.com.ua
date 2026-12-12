@@ -40,3 +40,7 @@ scripts/*.tmp
 
 scratch/
 scripts/.sync_daemon.pid
+
+# sync state worktree (lives on the sync-state branch)
+/.state/
+/state/

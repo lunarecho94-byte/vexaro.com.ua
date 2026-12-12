@@ -11,15 +11,16 @@ import tempfile
 from datetime import datetime
 from PIL import Image, ImageOps
 
-SCRATCH_DIR = "/Users/mac/.gemini/antigravity/scratch"
-PROJECT_DIR = "/Users/mac/.gemini/antigravity/scratch/urban-next"
+PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PRODUCTS_FILE = os.path.join(PROJECT_DIR, "src/data/products.json")
-HISTORY_FILE = os.path.join(SCRATCH_DIR, "posted_history.json")
-LEGACY_SKUS_FILE = os.path.join(SCRATCH_DIR, "posted_skus.json")
-LOG_FILE = os.path.join(PROJECT_DIR, "scripts/sync.log")
+# Posted-history lives outside main (sync-state branch worktree in CI) so it never triggers a site rebuild
+STATE_DIR = os.environ.get("VEXARO_STATE_DIR", os.path.join(PROJECT_DIR, "state"))
+HISTORY_FILE = os.path.join(STATE_DIR, "telegram_posted.json")
 
-BOT_TOKEN = "8926985754:AAGpoNZNwtE3tcBR9snwXLkEkhrLMT4Rs4A"
-CHANNEL_ID = "@vexaro_ua"
+# Secrets come only from the environment (GitHub Actions secret), never from code
+BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+CHANNEL_ID = os.environ.get("TELEGRAM_CHANNEL_ID", "@vexaro_ua").strip()
+SITE_URL = os.environ.get("SITE_URL", "https://vexaro.com.ua").rstrip("/")
 MANAGER_LINK = '<a href="https://t.me/+380974524435">@менеджер (+380974524435)</a>'
 
 def log(msg):
@@ -46,8 +47,12 @@ def normalize_name(name):
 def get_image_id(img_url):
     if not img_url:
         return ""
-    # Extract filename like "9b7c6641-c9fe-4b5d-9558-9ea6ae686b67.jpg"
-    return os.path.basename(img_url.split('?')[0]).lower()
+    path = img_url.split('?')[0]
+    # Locally hosted photos share generic names (img-1.jpg), so their whole path is the id
+    if path.startswith('/'):
+        return path.lower()
+    # Supplier photos have unique names like "9b7c6641-c9fe-4b5d-9558-9ea6ae686b67.jpg"
+    return os.path.basename(path).lower()
 
 def load_posted_history():
     history = {'skus': set(), 'images': set(), 'names': set()}
@@ -61,16 +66,6 @@ def load_posted_history():
         except Exception as e:
             log(f"Error loading history file: {e}")
             
-    # Also merge from legacy file if it has extra items
-    if os.path.exists(LEGACY_SKUS_FILE):
-        try:
-            with open(LEGACY_SKUS_FILE, "r", encoding="utf-8") as f:
-                legacy = json.load(f)
-                for s in legacy:
-                    history['skus'].add(normalize_sku(s))
-        except Exception:
-            pass
-            
     return history
 
 def save_posted_history(history):
@@ -82,6 +77,7 @@ def save_posted_history(history):
     # Atomic write to HISTORY_FILE
     try:
         dir_name = os.path.dirname(HISTORY_FILE)
+        os.makedirs(dir_name, exist_ok=True)
         with tempfile.NamedTemporaryFile("w", dir=dir_name, delete=False, encoding="utf-8") as tf:
             json.dump(data, tf, ensure_ascii=False, indent=2)
             temp_name = tf.name
@@ -89,15 +85,6 @@ def save_posted_history(history):
     except Exception as e:
         log(f"Error atomically saving history: {e}")
         
-    # Also update legacy file
-    try:
-        dir_name = os.path.dirname(LEGACY_SKUS_FILE)
-        with tempfile.NamedTemporaryFile("w", dir=dir_name, delete=False, encoding="utf-8") as tf:
-            json.dump(data['skus'], tf, ensure_ascii=False, indent=2)
-            temp_name = tf.name
-        os.replace(temp_name, LEGACY_SKUS_FILE)
-    except Exception:
-        pass
 
 def is_already_posted(prod, history):
     sku = normalize_sku(prod.get('sku'))
@@ -160,6 +147,13 @@ def format_caption(prod):
     )
     return caption
 
+def product_url(prod):
+    slug = prod.get('slug', '')
+    if not slug:
+        return SITE_URL
+    q = urllib.parse.urlencode({'utm_source': 'telegram', 'utm_medium': 'channel', 'utm_campaign': 'autopost'})
+    return f"{SITE_URL}/product/{urllib.parse.quote(slug)}?{q}"
+
 def check_recent_channel_for_product(prod):
     """Verifies whether product was posted in the latest channel messages."""
     url = f"https://t.me/s/{CHANNEL_ID.lstrip('@')}"
@@ -187,7 +181,7 @@ def send_product(prod):
         
     img_url = images[0]
     if img_url.startswith('/'):
-        img_url = f"https://vexaro.com.ua{img_url}"
+        img_url = f"{SITE_URL}{img_url}"
         
     caption = format_caption(prod)
     
@@ -217,6 +211,8 @@ def send_product(prod):
     body.extend([f'--{boundary}'.encode(), b'Content-Disposition: form-data; name="chat_id"', b'', CHANNEL_ID.encode()])
     body.extend([f'--{boundary}'.encode(), b'Content-Disposition: form-data; name="caption"', b'', caption.encode('utf-8')])
     body.extend([f'--{boundary}'.encode(), b'Content-Disposition: form-data; name="parse_mode"', b'', b'HTML'])
+    keyboard = json.dumps({'inline_keyboard': [[{'text': '🛒 Купити на сайті', 'url': product_url(prod)}]]}, ensure_ascii=False)
+    body.extend([f'--{boundary}'.encode(), b'Content-Disposition: form-data; name="reply_markup"', b'', keyboard.encode('utf-8')])
     body.extend([f'--{boundary}'.encode(), b'Content-Disposition: form-data; name="photo"; filename="photo.jpg"', b'Content-Type: image/jpeg', b'', img_data])
     body.extend([f'--{boundary}--'.encode(), b''])
     payload = b'\r\n'.join(body)
@@ -301,5 +297,8 @@ def sync_new_products(limit=3):
     return success
 
 if __name__ == "__main__":
+    if not BOT_TOKEN:
+        log("TELEGRAM_BOT_TOKEN is not set: autoposting runs only in GitHub Actions. Nothing to do here.")
+        sys.exit(0)
     limit = int(sys.argv[1]) if len(sys.argv) > 1 else 3
     sync_new_products(limit)
