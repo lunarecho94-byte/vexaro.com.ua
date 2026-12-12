@@ -2,7 +2,15 @@ name: Catalog sync + Telegram autopost
 
 on:
   schedule:
-    - cron: '*/20 * * * *'
+    # Off-peak minutes: GitHub delays or drops runs scheduled at :00/:20/:40 under load
+    - cron: '7,27,47 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/catalog-sync.yml'
+      - 'scripts/cloud_sync.sh'
+      - 'scripts/sync_catalog.py'
+      - 'scripts/post_to_telegram.py'
   workflow_dispatch:
     inputs:
       post_limit:
