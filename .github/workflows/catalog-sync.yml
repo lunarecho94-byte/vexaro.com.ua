@@ -3,7 +3,7 @@ name: Catalog sync + Telegram autopost
 on:
   schedule:
     # Off-peak minutes: GitHub delays or drops runs scheduled at :00/:20/:40 under load
-    - cron: '7,27,47 * * * *'
+    - cron: '5,25,45 * * * *'
   push:
     branches: [main]
     paths:
