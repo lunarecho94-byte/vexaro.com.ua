@@ -19,6 +19,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: catalog-sync
@@ -27,8 +28,11 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
+      - name: Remember start time
+        run: echo "RUN_STARTED=$(date +%s)" >> "$GITHUB_ENV"
+
       - uses: actions/checkout@v4
         with:
           ref: main
@@ -56,3 +60,24 @@ jobs:
           POST_LIMIT: ${{ github.event.inputs.post_limit || '3' }}
           VEXARO_STATE_DIR: ${{ github.workspace }}/.state
         run: bash scripts/cloud_sync.sh
+
+      # GitHub's cron does not fire reliably for this repo, so each run starts the next one
+      # ~20 minutes after it began. workflow_dispatch from GITHUB_TOKEN is allowed to start runs.
+      # The schedule above stays as a backup that revives the chain if it ever breaks.
+      - name: Start the next run in ~20 minutes
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          elapsed=$(( $(date +%s) - RUN_STARTED ))
+          wait=$(( 1200 - elapsed ))
+          if [ "$wait" -gt 0 ]; then echo "Waiting ${wait}s"; sleep "$wait"; fi
+          others=$(gh run list -R "$GITHUB_REPOSITORY" --workflow catalog-sync.yml --limit 20 \
+            --json databaseId,status \
+            -q "[.[] | select(.databaseId != ${GITHUB_RUN_ID} and (.status == \"queued\" or .status == \"in_progress\" or .status == \"waiting\" or .status == \"pending\" or .status == \"requested\"))] | length")
+          if [ "$others" = "0" ]; then
+            gh workflow run catalog-sync.yml -R "$GITHUB_REPOSITORY" --ref main
+            echo "Next run requested."
+          else
+            echo "Another run is already queued ($others), not chaining."
+          fi
