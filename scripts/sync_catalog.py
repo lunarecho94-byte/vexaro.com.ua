@@ -549,6 +549,29 @@ def determine_gender(name, brand_slug, sizes, desc="", cname=""):
     return 'unisex', 'Унісекс'
 
 
+def strip_variant_size(title, size):
+    """EasyDrop appends each variant's own size to its name ("Nike Dunk Grey 36").
+    We take the name of the first variant of a group, so that size leaked into the
+    catalog title. Drop it, but only when it equals that variant's own size, so real
+    model numbers (Vomero 18, Mexico 66) are never touched. Runs after
+    clean_product_title, because that function strips trailing brackets and would
+    eat the ")" of "(чорні)" once the size is gone."""
+    size = (size or '').strip()
+    if not title or not size:
+        return title
+    cleaned = re.sub(r'(?:\s+|(?<=[)\]]))' + re.escape(size) + r'\s*$', '', title)
+    return cleaned.strip(' -.,') or title
+
+
+def load_existing_slugs():
+    """id -> slug of the products already published, so URLs of live products never change."""
+    try:
+        with open(OUTPUT_PRODUCTS, encoding='utf-8') as f:
+            return {str(p['id']): p['slug'] for p in json.load(f) if p.get('id') and p.get('slug')}
+    except (OSError, ValueError, TypeError, KeyError):
+        return {}
+
+
 def clean_product_title(name, brand_slug, brand_title, cname=""):
     t = name.strip()
     if not t:
@@ -864,6 +887,7 @@ def main():
     gender_map = {}
     size_set = set()
     slug_set = set()
+    existing_slugs = load_existing_slugs()
 
     min_price = float('inf')
     max_price = 0
@@ -967,6 +991,8 @@ def main():
         clean_name = clean_product_title(name, brand_slug, brand_title, cname)
         if not clean_name:
             continue
+        _first_param = first.find('param')
+        clean_name = strip_variant_size(clean_name, clean_text(_first_param.text) if _first_param is not None and _first_param.text else '')
 
         if clean_sku.upper() in CUSTOM_PRODUCT_OVERRIDES:
             ov = CUSTOM_PRODUCT_OVERRIDES[clean_sku.upper()]
@@ -996,7 +1022,7 @@ def main():
             max_price = price
 
         clean_sku = str(art).strip()
-        slug = create_slug(clean_name, clean_sku, gid)
+        slug = existing_slugs.get(str(gid)) or create_slug(clean_name, clean_sku, gid)
         if slug in slug_set:
             slug = f"{slug}-{gid}"
         slug_set.add(slug)
