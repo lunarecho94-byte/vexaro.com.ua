@@ -17,6 +17,9 @@ LOG_FILE="$PROJECT_DIR/scripts/sync.log"
 
 echo "[$TIMESTAMP] === Starting VEXARO Sneakers Auto-Sync ===" >> "$LOG_FILE"
 
+# Pick up commits made elsewhere (fixes pushed from GitHub) so the push below is never rejected
+git pull --rebase --autostash origin main >> "$LOG_FILE" 2>&1 || echo "[$TIMESTAMP] Warning: git pull failed, continuing with local copy" >> "$LOG_FILE"
+
 # 1. Run Python sync script
 python3 -u "$PROJECT_DIR/scripts/sync_catalog.py" --download >> "$LOG_FILE" 2>&1 || {
     echo "[$TIMESTAMP] Download attempt encountered network issue, continuing with cached supplier feed..." >> "$LOG_FILE"
