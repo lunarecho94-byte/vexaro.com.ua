@@ -11,6 +11,7 @@ import { FavoriteButton } from './FavoriteButton';
 import { FootSizeSlider } from './FootSizeSlider';
 import { ShoppingBag, Ruler, Check, Zap, Truck, ShieldCheck, RefreshCw } from 'lucide-react';
 import { isHitProduct } from '@/lib/product-badges';
+import { TelegramChannelCTA } from '@/components/TelegramChannelCTA';
 
 interface ProductDetailViewProps {
   product: Product;
@@ -286,6 +287,11 @@ export function ProductDetailView({ product }: ProductDetailViewProps) {
 
             <FavoriteButton product={product} variant="panel" />
           </div>
+        </div>
+
+        {/* Telegram channel invite */}
+        <div className="py-5 border-b border-border">
+          <TelegramChannelCTA placement="product" />
         </div>
 
         {/* Specifications Table */}

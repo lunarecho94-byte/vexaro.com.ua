@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Truck, ShieldCheck, RefreshCw, Mail } from 'lucide-react';
 import { VexaroLogo } from '@/components/VexaroLogo';
+import { TelegramChannelFooterLink } from '@/components/TelegramChannelCTA';
 
 export function Footer() {
   const pathname = usePathname();
@@ -123,6 +124,9 @@ export function Footer() {
                   </svg>
                   Telegram: +38 (097) 452-44-35
                 </a>
+              </li>
+              <li>
+                <TelegramChannelFooterLink />
               </li>
               <li>
                 <a

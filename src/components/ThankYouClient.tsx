@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
+import { TelegramChannelCTA } from '@/components/TelegramChannelCTA';
 import { CheckCircle2, Truck, Phone, ArrowLeft, PackageCheck } from 'lucide-react';
 
 export function ThankYouClient() {
@@ -161,6 +162,8 @@ export function ThankYouClient() {
           </div>
         </div>
       </div>
+
+      <TelegramChannelCTA placement="thank-you" />
 
       <div className="pt-2">
         <Link

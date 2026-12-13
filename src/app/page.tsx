@@ -1,3 +1,4 @@
+import { TelegramChannelCTA } from '@/components/TelegramChannelCTA';
 import { Metadata } from 'next';
 import { Suspense } from 'react';
 import { getProducts, getCatalogMeta } from '@/lib/products';
@@ -118,6 +119,8 @@ export default async function CatalogPage({ searchParams }: PageProps) {
           </p>
         </div>
       </div>
+
+      <TelegramChannelCTA placement="catalog" variant="strip" />
 
       {/* Interactive Filters (Suspense wrapped) */}
       <Suspense fallback={<div className="h-12 w-full animate-pulse rounded-lg bg-surface mb-6" />}>
