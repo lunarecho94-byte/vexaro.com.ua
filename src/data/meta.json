@@ -1,10 +1,10 @@
 {
-  "total": 3136,
+  "total": 3137,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1151
+      "count": 1152
     },
     {
       "name": "New Balance",
@@ -186,7 +186,7 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3136
+      "count": 3137
     }
   ],
   "genders": [
@@ -203,7 +203,7 @@
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 571
+      "count": 572
     }
   ],
   "seasons": [
@@ -215,7 +215,7 @@
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 219
+      "count": 220
     }
   ],
   "sizes": [
