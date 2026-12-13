@@ -1,39 +1,37 @@
 [
   {
-    "id": "264011",
-    "slug": "ugg-1166",
-    "name": "UGG",
-    "brand": "UGG",
-    "brandSlug": "ugg",
+    "id": "175939",
+    "slug": "salomon-xt-6-black-silver-gore-tex-0474",
+    "name": "Salomon XT-6 Black Silver Gore Tex",
+    "brand": "Salomon",
+    "brandSlug": "salomon",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "women",
-    "genderName": "Жіночі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 3100,
-    "oldPrice": 5167,
-    "costPrice": 2600,
-    "sku": "1166",
-    "material": "Хутро",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2800,
+    "oldPrice": 4667,
+    "costPrice": 2300,
+    "sku": "0474",
+    "material": "Gore Tex",
     "country": "В'єтнам",
     "sizes": [
-      "37",
+      "36",
       "38",
-      "39",
-      "40",
-      "41"
+      "43"
     ],
     "sizeChart": [
       {
         "size": "36",
         "cm": "22.5",
-        "available": false
+        "available": true
       },
       {
         "size": "37",
         "cm": "23.5",
-        "available": true
+        "available": false
       },
       {
         "size": "38",
@@ -43,17 +41,17 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -63,7 +61,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -84,580 +82,19 @@
     "inStock": true,
     "isHit": true,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/2ba2eb71-2668-4185-970f-250912c7f4c4.jpeg"
+      "https://easydrop.one/media/uploads/images/base/1253667f-2c5b-42e8-bdad-c12f693a805c.jpeg"
     ],
-    "description": "Модель: UGG. Артикул: 1166. Матеріал: Хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "description": "Модель: Salomon XT-6 Black Silver Gore Tex. Артикул: 0474. Матеріал: Gore Tex. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
-      "title": "UGG (арт. 1166) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте UGG (арт. 1166) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "title": "Salomon XT-6 Black Silver Gore Tex (арт. 0474) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Salomon XT-6 Black Silver Gore Tex (арт. 0474) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
-    "addedAt": 1797170273
+    "addedAt": 1797159395
   },
   {
-    "id": "253042",
-    "slug": "krosivky-nike-air-jordan-5-retro-anthracite-ks2831",
-    "name": "Кросівки Nike Air Jordan 5 Retro Anthracite",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2950,
-    "oldPrice": 4917,
-    "costPrice": 2450,
-    "sku": "KS 2831",
-    "material": "Шкіра. текстиль",
-    "country": "Китай",
-    "sizes": [
-      "41",
-      "42",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/71116bb5-50e4-4608-9094-e35b32587ffc.jpg",
-      "https://easydrop.one/media/uploads/images/base/62178910-1b7d-4434-82b5-41d053179f00.jpg",
-      "https://easydrop.one/media/uploads/images/base/c48838f0-aa56-4f48-9257-9c043245604f.jpg",
-      "https://easydrop.one/media/uploads/images/base/e0244f6e-55e6-436b-a257-895d962a6ebe.jpg"
-    ],
-    "description": "Модель: Кросівки Nike Air Jordan 5 Retro Anthracite. Артикул: KS 2831. Матеріал: Шкіра. текстиль. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Кросівки Nike Air Jordan 5 Retro Anthracite (арт. KS 2831) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Кросівки Nike Air Jordan 5 Retro Anthracite (арт. KS 2831) за 2950 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797170273
-  },
-  {
-    "id": "249751",
-    "slug": "krosivky-asics-gel-nyc-gray-gore-tex-termo-ks2816",
-    "name": "Кросівки Asics Gel NYC Gray Gore-Tex (термо)",
-    "brand": "Asics",
-    "brandSlug": "asics",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2680,
-    "oldPrice": 4467,
-    "costPrice": 2180,
-    "sku": "KS 2816",
-    "material": "Нейлон,шкіра,замш",
-    "country": "Китай",
-    "sizes": [
-      "42",
-      "43",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/9b8bd0eb-c0c5-4f99-9af6-0f9e1549adae.jpg",
-      "https://easydrop.one/media/uploads/images/base/8fc99f23-449b-4dd7-9e82-5a35687cbe18.jpg",
-      "https://easydrop.one/media/uploads/images/base/b47891c2-515c-4319-b1fb-98d4dc8b91d1.jpg",
-      "https://easydrop.one/media/uploads/images/base/87bf6669-d495-48e3-9b08-09397ca5f5fd.jpg"
-    ],
-    "description": "Модель: Кросівки Asics Gel NYC Gray Gore-Tex (термо). Артикул: KS 2816. Матеріал: Нейлон,шкіра,замш. Сезон: Зима. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Кросівки Asics Gel NYC Gray Gore-Tex (термо) (арт. KS 2816) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Кросівки Asics Gel NYC Gray Gore-Tex (термо) (арт. KS 2816) за 2680 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797170273
-  },
-  {
-    "id": "248368",
-    "slug": "the-north-face-glenclyffe-low-triple-black-3009",
-    "name": "The North Face Glenclyffe Low Triple Black",
-    "brand": "The North Face",
-    "brandSlug": "tnf",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3300,
-    "oldPrice": 5500,
-    "costPrice": 2800,
-    "sku": "3009",
-    "material": "Текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "42",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/bc2acb76-c3ae-4a59-9efc-e340bfcf2dc7.jpeg"
-    ],
-    "description": "Модель: The North Face Glenclyffe Low Triple Black. Артикул: 3009. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "The North Face Glenclyffe Low Triple Black (арт. 3009) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте The North Face Glenclyffe Low Triple Black (арт. 3009) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797170273
-  },
-  {
-    "id": "203197",
-    "slug": "the-north-face-glenclyffe-low-black-haki-2536",
-    "name": "The North Face Glenclyffe Low Black Haki",
-    "brand": "The North Face",
-    "brandSlug": "tnf",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3300,
-    "oldPrice": 5500,
-    "costPrice": 2800,
-    "sku": "2536",
-    "material": "Текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "42",
-      "43",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/ad07891e-df44-4cde-ab0f-91feb4a052f4.jpeg"
-    ],
-    "description": "Модель: The North Face Glenclyffe Low Black Haki. Артикул: 2536. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "The North Face Glenclyffe Low Black Haki (арт. 2536) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте The North Face Glenclyffe Low Black Haki (арт. 2536) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797170273
-  },
-  {
-    "id": "202634",
-    "slug": "air-jordan-retro-3-low-black-cat-2512",
-    "name": "Air Jordan Retro 3 Low Black Cat",
-    "brand": "Air Jordan",
-    "brandSlug": "jordan",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3200,
-    "oldPrice": 5333,
-    "costPrice": 2700,
-    "sku": "2512",
-    "material": "Кожа",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/df5ac155-f51a-45b0-b9bc-682dac24817c.jpeg"
-    ],
-    "description": "Модель: Air Jordan Retro 3 Low Black Cat. Артикул: 2512. Матеріал: Кожа. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Air Jordan Retro 3 Low Black Cat (арт. 2512) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Air Jordan Retro 3 Low Black Cat (арт. 2512) за 3200 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797170273
-  },
-  {
-    "id": "191753",
-    "slug": "nike-air-more-uptempo-low-brown-chokolate-2353",
-    "name": "Nike Air More Uptempo Low Brown Chokolate",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2900,
-    "oldPrice": 4833,
-    "costPrice": 2400,
-    "sku": "2353",
-    "material": "Кожа",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/ddeadacf-34b6-4ecf-b049-3ab0935c779d.jpeg"
-    ],
-    "description": "Модель: Nike Air More Uptempo Low Brown Chokolate. Артикул: 2353. Матеріал: Кожа. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike Air More Uptempo Low Brown Chokolate (арт. 2353) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Air More Uptempo Low Brown Chokolate (арт. 2353) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797170273
-  },
-  {
-    "id": "189530",
-    "slug": "krosivky-new-balance-1906r-cordura-gore-tex-brown-termo-ks2649",
-    "name": "Кросівки New Balance 1906R Cordura Gore-Tex Brown (термо)",
+    "id": "258756",
+    "slug": "new-balance-530-black-gore-tex-termo-1122",
+    "name": "New Balance 530 Black Gore Tex, (термо)",
     "brand": "New Balance",
     "brandSlug": "newbalance",
     "category": "Взуття",
@@ -666,16 +103,16 @@
     "genderName": "Чоловічі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 2700,
-    "oldPrice": 4500,
-    "costPrice": 2200,
-    "sku": "KS 2649",
-    "material": "Текстиль, шкіра, замша",
-    "country": "Китай",
+    "price": 2800,
+    "oldPrice": 4667,
+    "costPrice": 2300,
+    "sku": "1122",
+    "material": "Gore Tex Термо",
+    "country": "В'єтнам",
     "sizes": [
-      "43",
+      "41",
       "44",
-      "46"
+      "45"
     ],
     "sizeChart": [
       {
@@ -706,7 +143,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -716,107 +153,12 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
         "cm": "28.0",
         "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": true
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/fa997bb2-22cd-4a10-8c8f-6b625357395a.jpg",
-      "https://easydrop.one/media/uploads/images/base/dcb79a72-0efc-4205-bb47-ebd77ca2c56d.jpg",
-      "https://easydrop.one/media/uploads/images/base/f997c8fa-5a79-4fb1-bacb-dcb9343580ed.jpg",
-      "https://easydrop.one/media/uploads/images/base/6e65d0a5-b0ca-4bec-b985-f1d6eef07975.jpg"
-    ],
-    "description": "Модель: Кросівки New Balance 1906R Cordura Gore-Tex Brown (термо). Артикул: KS 2649. Матеріал: Текстиль, шкіра, замша. Сезон: Зима. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Кросівки New Balance 1906R Cordura Gore-Tex Brown (термо) (арт. KS 2649) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Кросівки New Balance 1906R Cordura Gore-Tex Brown (термо) (арт. KS 2649) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797170273
-  },
-  {
-    "id": "166409",
-    "slug": "nike-air-more-uptempo-low-2272",
-    "name": "Nike Air More Uptempo Low",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2900,
-    "oldPrice": 4833,
-    "costPrice": 2400,
-    "sku": "2272",
-    "material": "Текстиль, шкіра",
-    "country": "В'єтнам",
-    "sizes": [
-      "42",
-      "43",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
       },
       {
         "size": "45",
@@ -832,572 +174,14 @@
     "inStock": true,
     "isHit": false,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/e6867f83-5c73-45b5-bedd-01c50720bfc6.jpg"
+      "https://easydrop.one/media/uploads/images/base/bef8c24d-8a19-4b0d-8687-a80b0bf16d88.jpg"
     ],
-    "description": "Модель: Nike Air More Uptempo Low. Артикул: 2272. Матеріал: Текстиль, шкіра. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "description": "Модель: New Balance 530 Black Gore Tex, (термо). Артикул: 1122. Матеріал: Gore Tex Термо. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
-      "title": "Nike Air More Uptempo Low (арт. 2272) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Air More Uptempo Low (арт. 2272) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "title": "New Balance 530 Black Gore Tex, (термо) (арт. 1122) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте New Balance 530 Black Gore Tex, (термо) (арт. 1122) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
-    "addedAt": 1797170273
-  },
-  {
-    "id": "149140",
-    "slug": "nike-acg-air-zoom-gaiadone-gtx-gore-tex-2017",
-    "name": "Nike ACG Air Zoom Gaiadone Gtx Gore-Tex",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 3700,
-    "oldPrice": 6167,
-    "costPrice": 3200,
-    "sku": "2017",
-    "material": "Текстиль , Прорезиненные вставки",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "42",
-      "43",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/d730c494-f489-4311-bc27-10b09d4f7cd8.jpeg"
-    ],
-    "description": "Модель: Nike ACG Air Zoom Gaiadone Gtx Gore-Tex. Артикул: 2017. Матеріал: Текстиль , Прорезиненные вставки. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike ACG Air Zoom Gaiadone Gtx Gore-Tex (арт. 2017) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike ACG Air Zoom Gaiadone Gtx Gore-Tex (арт. 2017) за 3700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797170273
-  },
-  {
-    "id": "127055",
-    "slug": "ugg-ultra-mini-mid-platform-black-leather-1629",
-    "name": "UGG Ultra Mini Mid Platform Black Leather",
-    "brand": "UGG",
-    "brandSlug": "ugg",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "women",
-    "genderName": "Жіночі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2700,
-    "oldPrice": 4500,
-    "costPrice": 2200,
-    "sku": "1629",
-    "material": "Натуральная замша , Мех",
-    "country": "В'єтнам",
-    "sizes": [
-      "37",
-      "38",
-      "41"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": true
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": true
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/ffb0836b-4134-413f-8e9c-ce6320eaa122.jpeg",
-      "https://easydrop.one/media/uploads/images/base/d847c551-3d76-4c2f-be62-cb51860efeb5.jpeg",
-      "https://easydrop.one/media/uploads/images/base/1e8961c3-44d2-4b5d-ae0c-050890529864.jpeg"
-    ],
-    "description": "Модель: UGG Ultra Mini Mid Platform Black Leather. Артикул: 1629. Матеріал: Натуральная замша , Мех. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "UGG Ultra Mini Mid Platform Black Leather (арт. 1629) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте UGG Ultra Mini Mid Platform Black Leather (арт. 1629) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797170273
-  },
-  {
-    "id": "121373",
-    "slug": "krosivky-nike-acg-art-terra-antarktik-low-black-gray-termo-chorno-siri-ks2403",
-    "name": "Кросівки Nike ACG Art Terra Antarktik Low Black Gray (термо)(чорно/сірі)",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2499,
-    "oldPrice": 4165,
-    "costPrice": 1999,
-    "sku": "KS 2403",
-    "material": "Текстиль",
-    "country": "Китай",
-    "sizes": [
-      "41",
-      "42",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/5b7145a6-087a-4873-bd0a-3c6757c157fa.jpg",
-      "https://easydrop.one/media/uploads/images/base/6fa9eb2e-c9c8-4415-8a4e-6c5d32cca059.jpg",
-      "https://easydrop.one/media/uploads/images/base/7aff8ffd-20e1-4f48-a10d-7330360713f3.jpg",
-      "https://easydrop.one/media/uploads/images/base/3ff13612-c607-4797-ab39-d25e668b1693.jpg"
-    ],
-    "description": "Модель: Кросівки Nike ACG Art Terra Antarktik Low Black Gray (термо)(чорно/сірі). Артикул: KS 2403. Матеріал: Текстиль. Сезон: Зима. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Кросівки Nike ACG Art Terra Antarktik Low Black Gray (термо)(чорно/сірі) (арт. KS 2403) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Кросівки Nike ACG Art Terra Antarktik Low Black Gray (термо)(чорно/сірі) (арт. KS 2403) за 2499 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797170273
-  },
-  {
-    "id": "120970",
-    "slug": "salomon-xt-6-soft-ground-gore-tex-termo-1647",
-    "name": "Salomon XT-6 Soft Ground | Gore-Tex | (термо)",
-    "brand": "Salomon",
-    "brandSlug": "salomon",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 3000,
-    "oldPrice": 5000,
-    "costPrice": 2500,
-    "sku": "1647",
-    "material": "Текстиль / комбінований",
-    "country": "-",
-    "sizes": [
-      "41",
-      "42",
-      "43"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/dbcf3164-4bc1-4908-9774-617067e4edfc.jpg"
-    ],
-    "description": "Модель: Salomon XT-6 Soft Ground | Gore-Tex | (термо). Артикул: 1647. Матеріал: Текстиль / комбінований. Сезон: Зима. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Salomon XT-6 Soft Ground | Gore-Tex | (термо) (арт. 1647) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Salomon XT-6 Soft Ground | Gore-Tex | (термо) (арт. 1647) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797170273
-  },
-  {
-    "id": "109599",
-    "slug": "adidas-y-3-rivalry-1468",
-    "name": "Adidas Y-3 Rivalry",
-    "brand": "Adidas",
-    "brandSlug": "adidas",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 1700,
-    "oldPrice": 2833,
-    "costPrice": 1200,
-    "sku": "1468",
-    "material": "Текстиль / комбінований",
-    "country": "-",
-    "sizes": [
-      "41",
-      "43",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/0ce6099a-8de5-4f8a-b393-e3167af7c882.jpg"
-    ],
-    "description": "Модель: Adidas Y-3 Rivalry. Артикул: 1468. Матеріал: Текстиль / комбінований. Сезон: Демісезон. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Adidas Y-3 Rivalry (арт. 1468) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Adidas Y-3 Rivalry (арт. 1468) за 1700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797170273
-  },
-  {
-    "id": "45528",
-    "slug": "nike-air-jordan-4-sb-pine-green-0934",
-    "name": "Nike Air Jordan 4 SB Pine Green",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2900,
-    "oldPrice": 4833,
-    "costPrice": 2400,
-    "sku": "0934",
-    "material": "Текстиль / комбінований",
-    "country": "-",
-    "sizes": [
-      "40",
-      "41",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/itemimage/657e56aa-50c5-4af0-94db-6dc2c9c1e573.jpg"
-    ],
-    "description": "Модель: Nike Air Jordan 4 SB Pine Green. Артикул: 0934. Матеріал: Текстиль / комбінований. Сезон: Демісезон. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike Air Jordan 4 SB Pine Green (арт. 0934) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Air Jordan 4 SB Pine Green (арт. 0934) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797170273
+    "addedAt": 1797149710
   },
   {
     "id": "257837",
@@ -1511,6 +295,7 @@
     "country": "В'єтнам",
     "sizes": [
       "37",
+      "38",
       "40",
       "41"
     ],
@@ -1528,7 +313,7 @@
       {
         "size": "38",
         "cm": "24.0",
-        "available": false
+        "available": true
       },
       {
         "size": "39",
@@ -2715,7 +1500,6 @@
     "material": "Замша , Натуральный мех",
     "country": "Китай",
     "sizes": [
-      "36",
       "39",
       "40",
       "41"
@@ -2724,7 +1508,7 @@
       {
         "size": "36",
         "cm": "22.5",
-        "available": true
+        "available": false
       },
       {
         "size": "37",
@@ -3463,7 +2247,8 @@
       "42",
       "43",
       "44",
-      "45"
+      "45",
+      "46"
     ],
     "sizeChart": [
       {
@@ -3519,7 +2304,7 @@
       {
         "size": "46",
         "cm": "29.5",
-        "available": false
+        "available": true
       }
     ],
     "inStock": true,
@@ -5529,6 +4314,98 @@
     "addedAt": 1796985066
   },
   {
+    "id": "73044",
+    "slug": "ugg-ultra-mini-platform-black-ug090",
+    "name": "Ugg Ultra Mini Platform Black",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2800,
+    "oldPrice": 4667,
+    "costPrice": 2300,
+    "sku": "UG090",
+    "material": "Замша/овчина",
+    "country": "В'єтнам",
+    "sizes": [
+      "38",
+      "39",
+      "40"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": true
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/2e261a18-ecab-485f-8779-4bb47cca2f1d.jpg"
+    ],
+    "description": "Модель: Ugg Ultra Mini Platform Black. Артикул: UG090. Матеріал: Замша/овчина. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Ugg Ultra Mini Platform Black (арт. UG090) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Ugg Ultra Mini Platform Black (арт. UG090) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796985066
+  },
+  {
     "id": "263607",
     "slug": "the-north-face-glenclyffe-khaki-36-dtnf02",
     "name": "The North Face Glenclyffe Khaki",
@@ -6880,7 +5757,6 @@
     "material": "Замша , Натуральный мех",
     "country": "Китай",
     "sizes": [
-      "36",
       "37",
       "39",
       "40"
@@ -6889,7 +5765,7 @@
       {
         "size": "36",
         "cm": "22.5",
-        "available": true
+        "available": false
       },
       {
         "size": "37",
@@ -7253,6 +6129,7 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
+      "42",
       "43",
       "44",
       "45",
@@ -7292,7 +6169,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": false
+        "available": true
       },
       {
         "size": "43",
@@ -9617,10 +8494,8 @@
     "country": "В'єтнам",
     "sizes": [
       "38",
-      "39",
       "41",
-      "42",
-      "43"
+      "42"
     ],
     "sizeChart": [
       {
@@ -9641,7 +8516,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
@@ -9661,7 +8536,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -10177,8 +9052,7 @@
       "37",
       "38",
       "39",
-      "40",
-      "41"
+      "40"
     ],
     "sizeChart": [
       {
@@ -10209,7 +9083,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -10269,7 +9143,6 @@
     "country": "В'єтнам",
     "sizes": [
       "37",
-      "38",
       "39",
       "40",
       "41"
@@ -10288,7 +9161,7 @@
       {
         "size": "38",
         "cm": "24.0",
-        "available": true
+        "available": false
       },
       {
         "size": "39",
@@ -11399,6 +10272,7 @@
     "country": "-",
     "sizes": [
       "36",
+      "37",
       "38",
       "39",
       "40",
@@ -11417,7 +10291,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": false
+        "available": true
       },
       {
         "size": "38",
@@ -13858,6 +12732,7 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
+      "43",
       "44",
       "45"
     ],
@@ -13900,7 +12775,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -22962,7 +21837,6 @@
     "material": "Текстиль",
     "country": "В'єтнам",
     "sizes": [
-      "37",
       "38",
       "40",
       "41"
@@ -22976,7 +21850,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": true
+        "available": false
       },
       {
         "size": "38",
@@ -25616,6 +24490,98 @@
     "addedAt": 1796043102
   },
   {
+    "id": "261698",
+    "slug": "nike-rivah-low-black-gore-tex-1142",
+    "name": "Nike Rivah Low Black Gore Tex",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2600,
+    "oldPrice": 4333,
+    "costPrice": 2100,
+    "sku": "1142",
+    "material": "Термо, Gore Tex",
+    "country": "В'єтнам",
+    "sizes": [
+      "43",
+      "44",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/0530e010-2f58-4a0c-90dd-55f7ee3f98d5.jpeg"
+    ],
+    "description": "Модель: Nike Rivah Low Black Gore Tex. Артикул: 1142. Матеріал: Термо, Gore Tex. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike Rivah Low Black Gore Tex (арт. 1142) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike Rivah Low Black Gore Tex (арт. 1142) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796043102
+  },
+  {
     "id": "261697",
     "slug": "salomon-odyssey-black-gore-tex-termo-36-1141",
     "name": "Salomon Odyssey Black Gore Tex, (термо)",
@@ -25636,8 +24602,7 @@
     "sizes": [
       "41",
       "42",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -25688,7 +24653,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -25917,7 +24882,6 @@
     "material": "Текстиль",
     "country": "В'єтнам",
     "sizes": [
-      "40",
       "41",
       "42",
       "43",
@@ -25948,7 +24912,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
@@ -29408,98 +28372,6 @@
     "addedAt": 0
   },
   {
-    "id": "260894",
-    "slug": "new-balance-574-grey-gore-tex-khutro-1137",
-    "name": "New Balance 574 Grey Gore Tex, хутро",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 3000,
-    "oldPrice": 5000,
-    "costPrice": 2500,
-    "sku": "1137",
-    "material": "Хутро",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "42",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/fea87b3d-3d98-4d23-932d-c8f2d3251b7f.jpg"
-    ],
-    "description": "Модель: New Balance 574 Grey Gore Tex, хутро. Артикул: 1137. Матеріал: Хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 574 Grey Gore Tex, хутро (арт. 1137) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 574 Grey Gore Tex, хутро (арт. 1137) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
     "id": "260669",
     "slug": "ugg-lo-lowmel-sneaker-pink-36-1136",
     "name": "UGG Lo Lowmel Sneaker Pink",
@@ -29614,7 +28486,8 @@
     "sizes": [
       "41",
       "43",
-      "44"
+      "44",
+      "46"
     ],
     "sizeChart": [
       {
@@ -29670,7 +28543,7 @@
       {
         "size": "46",
         "cm": "29.5",
-        "available": false
+        "available": true
       }
     ],
     "inStock": true,
@@ -31341,6 +30214,7 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
+      "43",
       "44",
       "45",
       "46"
@@ -31384,7 +30258,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -33645,6 +32519,7 @@
     "country": "Китай",
     "sizes": [
       "42",
+      "43",
       "44",
       "45"
     ],
@@ -33687,7 +32562,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -34126,7 +33001,6 @@
     "material": "Шкіра",
     "country": "Китай",
     "sizes": [
-      "41",
       "42",
       "43",
       "44",
@@ -34161,7 +33035,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -34889,6 +33763,7 @@
     "sizes": [
       "37",
       "38",
+      "39",
       "40",
       "41",
       "42",
@@ -34915,7 +33790,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": false
+        "available": true
       },
       {
         "size": "40",
@@ -35557,8 +34432,7 @@
     "sizes": [
       "41",
       "42",
-      "44",
-      "46"
+      "44"
     ],
     "sizeChart": [
       {
@@ -35614,7 +34488,7 @@
       {
         "size": "46",
         "cm": "29.5",
-        "available": true
+        "available": false
       }
     ],
     "inStock": true,
@@ -39270,7 +38144,8 @@
     "sizes": [
       "38",
       "39",
-      "40"
+      "40",
+      "41"
     ],
     "sizeChart": [
       {
@@ -39301,7 +38176,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -40885,8 +39760,6 @@
       "40",
       "41",
       "42",
-      "43",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -40928,12 +39801,12 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -51993,6 +50866,7 @@
     "sizes": [
       "41",
       "42",
+      "43",
       "44"
     ],
     "sizeChart": [
@@ -52034,7 +50908,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -54270,7 +53144,6 @@
       "39",
       "40",
       "41",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -54302,11 +53175,6 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
         "available": true
       },
       {
@@ -54653,7 +53521,6 @@
           "39",
           "40",
           "41",
-          "44",
           "45"
         ],
         "sizeChart": [
@@ -54700,7 +53567,7 @@
           {
             "size": "44",
             "cm": "28.0",
-            "available": true
+            "available": false
           },
           {
             "size": "45",
@@ -62990,8 +61857,6 @@
     "sizes": [
       "36",
       "37",
-      "38",
-      "42",
       "43",
       "44",
       "45"
@@ -63010,7 +61875,7 @@
       {
         "size": "38",
         "cm": "24.0",
-        "available": true
+        "available": false
       },
       {
         "size": "39",
@@ -63030,7 +61895,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -79906,8 +78771,7 @@
     "sizes": [
       "40",
       "41",
-      "42",
-      "45"
+      "42"
     ],
     "sizeChart": [
       {
@@ -79958,7 +78822,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -84754,8 +83618,7 @@
       "41",
       "42",
       "43",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -84806,7 +83669,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -87177,6 +86040,98 @@
     "seo": {
       "title": "New Balance 1906 Black Grey Cordura (арт. 0952) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте New Balance 1906 Black Grey Cordura (арт. 0952) за 2500 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
+    "id": "241857",
+    "slug": "new-balance-1906-black-cordura-0951",
+    "name": "New Balance 1906 Black Cordura",
+    "brand": "New Balance",
+    "brandSlug": "newbalance",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2500,
+    "oldPrice": 4167,
+    "costPrice": 2000,
+    "sku": "0951",
+    "material": "Cordura",
+    "country": "В'єтнам",
+    "sizes": [
+      "42",
+      "43",
+      "44"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "23.0",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/a2c6a273-e7a8-4842-b7d5-c925917bb05c.jpeg"
+    ],
+    "description": "Модель: New Balance 1906 Black Cordura. Артикул: 0951. Матеріал: Cordura. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "New Balance 1906 Black Cordura (арт. 0951) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте New Balance 1906 Black Cordura (арт. 0951) за 2500 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -126276,7 +125231,6 @@
       "40",
       "41",
       "42",
-      "43",
       "44",
       "45"
     ],
@@ -126319,7 +125273,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -138629,7 +137583,6 @@
     "country": "В'єтнам",
     "sizes": [
       "42",
-      "43",
       "44",
       "45"
     ],
@@ -138672,7 +137625,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -165787,7 +164740,6 @@
     "material": "Кожа , замша",
     "country": "В'єтнам",
     "sizes": [
-      "38",
       "39",
       "40",
       "41",
@@ -165810,7 +164762,7 @@
       {
         "size": "38",
         "cm": "24.0",
-        "available": true
+        "available": false
       },
       {
         "size": "39",
@@ -177307,7 +176259,6 @@
     "sizes": [
       "40",
       "41",
-      "42",
       "43",
       "45"
     ],
@@ -177345,7 +176296,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -178335,8 +177286,7 @@
     "sizes": [
       "40",
       "41",
-      "42",
-      "44"
+      "42"
     ],
     "sizeChart": [
       {
@@ -178382,7 +177332,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -189707,7 +188657,6 @@
       "38",
       "41",
       "42",
-      "43",
       "44",
       "45"
     ],
@@ -189750,7 +188699,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -219517,8 +218466,7 @@
       "40",
       "41",
       "42",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -219569,7 +218517,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -233784,6 +232732,101 @@
     "addedAt": 0
   },
   {
+    "id": "144087",
+    "slug": "new-balance-9060-full-white-dnb160",
+    "name": "New Balance 9060 Full White",
+    "brand": "New Balance",
+    "brandSlug": "newbalance",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2650,
+    "oldPrice": 4417,
+    "costPrice": 2150,
+    "sku": "#DNB160",
+    "material": "Натуральна шкіра,текстиль",
+    "country": "В'єтнам",
+    "sizes": [
+      "36",
+      "38",
+      "39"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "23.0",
+        "available": true
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": true
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/6feae3d5-970d-4264-b776-0f82533e9918.jpeg",
+      "https://easydrop.one/media/uploads/images/base/a3320991-291d-41c5-ba87-833f43b82e6c.jpeg",
+      "https://easydrop.one/media/uploads/images/base/ab2d1fd2-d96b-451d-99d8-02981dcf0246.jpeg",
+      "https://easydrop.one/media/uploads/images/base/23c1354a-5c80-48cf-bf63-6bd0fb9f1357.jpeg"
+    ],
+    "description": "Модель: New Balance 9060 Full White. Артикул: #DNB160. Матеріал: Натуральна шкіра,текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "New Balance 9060 Full White (арт. #DNB160) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте New Balance 9060 Full White (арт. #DNB160) за 2650 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
     "id": "144086",
     "slug": "new-balance-9060-bricks-wood-36-dnb159",
     "name": "New Balance 9060 «Bricks & Wood »",
@@ -233998,8 +233041,7 @@
     "sizes": [
       "40",
       "41",
-      "42",
-      "43"
+      "42"
     ],
     "sizeChart": [
       {
@@ -234040,7 +233082,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -235214,7 +234256,8 @@
     "sizes": [
       "36",
       "37",
-      "38"
+      "38",
+      "39"
     ],
     "sizeChart": [
       {
@@ -235235,7 +234278,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": false
+        "available": true
       },
       {
         "size": "40",
@@ -258106,6 +257149,7 @@
     "country": "В'єтнам",
     "sizes": [
       "36",
+      "37",
       "38",
       "39",
       "40",
@@ -258124,7 +257168,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": false
+        "available": true
       },
       {
         "size": "38",
@@ -258374,6 +257418,98 @@
     "seo": {
       "title": "Nike SB Dunk The Born X Raised (арт. 1610) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Nike SB Dunk The Born X Raised (арт. 1610) за 2950 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
+    "id": "104859",
+    "slug": "nike-sb-dunk-low-jarritos-1609",
+    "name": "Nike SB Dunk Low Jarritos",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2199,
+    "oldPrice": 3665,
+    "costPrice": 1699,
+    "sku": "1609",
+    "material": "Текстиль , кожа",
+    "country": "В'єтнам",
+    "sizes": [
+      "38",
+      "40",
+      "41"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/8d75b1ef-e247-4e63-8b5a-7709affdf468.jpeg"
+    ],
+    "description": "Модель: Nike SB Dunk Low Jarritos. Артикул: 1609. Матеріал: Текстиль , кожа. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike SB Dunk Low Jarritos (арт. 1609) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike SB Dunk Low Jarritos (арт. 1609) за 2199 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -267506,8 +266642,7 @@
       "36",
       "37",
       "38",
-      "39",
-      "41"
+      "39"
     ],
     "sizeChart": [
       {
@@ -267538,7 +266673,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -269413,6 +268548,7 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
+      "42",
       "44",
       "45"
     ],
@@ -269450,7 +268586,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": false
+        "available": true
       },
       {
         "size": "43",
@@ -272834,7 +271970,6 @@
     "sizes": [
       "40",
       "41",
-      "43",
       "44"
     ],
     "sizeChart": [
@@ -272876,7 +272011,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -286390,6 +285525,98 @@
     "seo": {
       "title": "Nike Air Max Axis (арт. 456TP) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Nike Air Max Axis (арт. 456TP) за 1650 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
+    "id": "55730",
+    "slug": "nike-air-force-low-904tp",
+    "name": "Nike Air Force Low",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 1695,
+    "oldPrice": 2825,
+    "costPrice": 1195,
+    "sku": "904TP",
+    "material": "замш",
+    "country": "Туреччина",
+    "sizes": [
+      "42",
+      "43",
+      "44"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/ddbcb996-a48c-4c56-9ff9-ac3332962565.jpg"
+    ],
+    "description": "Модель: Nike Air Force Low. Артикул: 904TP. Матеріал: замш. Сезон: Демісезон. Виробництво: Туреччина. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike Air Force Low (арт. 904TP) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike Air Force Low (арт. 904TP) за 1695 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
