@@ -1,5 +1,5 @@
 {
-  "total": 3121,
+  "total": 3122,
   "brands": [
     {
       "name": "Nike",
@@ -24,7 +24,7 @@
     {
       "name": "Інші бренди",
       "slug": "other",
-      "count": 89
+      "count": 90
     },
     {
       "name": "Salomon",
@@ -186,14 +186,14 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3121
+      "count": 3122
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1588
+      "count": 1589
     },
     {
       "name": "Жіночі",
@@ -215,7 +215,7 @@
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 218
+      "count": 219
     }
   ],
   "sizes": [
