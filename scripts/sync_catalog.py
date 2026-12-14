@@ -257,7 +257,15 @@ if os.path.exists(PINNED_FILE):
 EXCLUDED_SIZES_BY_SKU = {}
 
 # Custom product title and brand overrides by SKU
-CUSTOM_PRODUCT_OVERRIDES = {}
+CUSTOM_PRODUCT_OVERRIDES = {
+    # Supplier gives only "TERREX (термо)" / "RERIDS (термо)"; brand and colour taken from the product photos
+    'ATR257': {'name': 'Adidas Terrex Black White (термо)', 'brand': 'Adidas', 'brandSlug': 'adidas'},
+    'ATR256': {'name': 'Adidas Terrex Total Black (термо)', 'brand': 'Adidas', 'brandSlug': 'adidas'},
+    'NTR839': {'name': 'Nike Air Aerios Dark Grey (термо)', 'brand': 'Nike', 'brandSlug': 'nike'},
+    'NTR838': {'name': 'Nike Air Aerios Black White (термо)', 'brand': 'Nike', 'brandSlug': 'nike'},
+    'NTR837': {'name': 'Nike Air Aerios Black Grey (термо)', 'brand': 'Nike', 'brandSlug': 'nike'},
+    'NTR836': {'name': 'Nike Air Aerios Total Black (термо)', 'brand': 'Nike', 'brandSlug': 'nike'},
+}
 
 # Fixed retail price overrides by SKU requested by store owner
 CUSTOM_PRICE_BY_SKU = {
