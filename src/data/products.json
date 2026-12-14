@@ -371,6 +371,98 @@
     "addedAt": 0
   },
   {
+    "id": "260036",
+    "slug": "nike-air-aerios-black-grey-termo-ntr837",
+    "name": "Nike Air Aerios Black Grey (термо)",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2750,
+    "oldPrice": 4583,
+    "costPrice": 2250,
+    "sku": "NTR837",
+    "material": "Влогостійкий текстиль, термоутеплювач, гума, піна, прошиті",
+    "country": "В'єтнам",
+    "sizes": [
+      "41",
+      "43",
+      "44"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/50062b84-4b66-49fd-80d3-f3c7964e4992.jpg"
+    ],
+    "description": "Модель: Nike Air Aerios Black Grey (термо). Артикул: NTR837. Матеріал: Влогостійкий текстиль, термоутеплювач, гума, піна, прошиті. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike Air Aerios Black Grey (термо) (арт. NTR837) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike Air Aerios Black Grey (термо) (арт. NTR837) за 2750 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
     "id": "260035",
     "slug": "rerids-termo-36-ntr836",
     "name": "Nike Air Aerios Total Black (термо)",
@@ -462,193 +554,6 @@
       "description": "Замовляйте Nike Air Aerios Total Black (термо) (арт. NTR836) за 2750 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
-  },
-  {
-    "id": "257880",
-    "slug": "nike-p-6000-black-grey-gore-tex-khutro-1111",
-    "name": "Nike P-6000 Black Grey Gore Tex, хутро",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 3300,
-    "oldPrice": 5500,
-    "costPrice": 2800,
-    "sku": "1111",
-    "material": "Gore Tex, хутро",
-    "country": "В'єтнам",
-    "sizes": [
-      "37",
-      "42",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": true
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/13e50b05-45b8-447d-b1d5-40e9e27e8c4f.jpg"
-    ],
-    "description": "Модель: Nike P-6000 Black Grey Gore Tex, хутро. Артикул: 1111. Матеріал: Gore Tex, хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike P-6000 Black Grey Gore Tex, хутро (арт. 1111) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike P-6000 Black Grey Gore Tex, хутро (арт. 1111) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797279124
-  },
-  {
-    "id": "230234",
-    "slug": "puma-suede-xl-grey-white-pu15",
-    "name": "Puma Suede XL Grey White",
-    "brand": "Puma",
-    "brandSlug": "puma",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "women",
-    "genderName": "Жіночі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2850,
-    "oldPrice": 4750,
-    "costPrice": 2350,
-    "sku": "PU15",
-    "material": "Замша/шкіра",
-    "country": "Китай",
-    "sizes": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40",
-      "41"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": true
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": true
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": true
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": true
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/03e5fc95-4ae6-4eb9-af56-8f631e89c39d.jpg"
-    ],
-    "description": "Модель: Puma Suede XL Grey White. Артикул: PU15. Матеріал: Замша/шкіра. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Puma Suede XL Grey White (арт. PU15) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Puma Suede XL Grey White (арт. PU15) за 2850 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797279124
   },
   {
     "id": "264117",
@@ -2319,6 +2224,98 @@
     "seo": {
       "title": "Nike Air Max 90 Leather Black/Black (арт. 1643TP) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Nike Air Max 90 Leather Black/Black (арт. 1643TP) за 2740 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1797245247
+  },
+  {
+    "id": "2229",
+    "slug": "new-balance-574-total-black-fur-nb002",
+    "name": "New Balance 574 Total Black Fur",
+    "brand": "New Balance",
+    "brandSlug": "newbalance",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3100,
+    "oldPrice": 5167,
+    "costPrice": 2600,
+    "sku": "NB002",
+    "material": "Замша",
+    "country": "Індонезія",
+    "sizes": [
+      "37",
+      "38",
+      "41"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "23.0",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": true
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/e95fcc59-3086-442e-aa2e-e16c7c8be66e.jpeg"
+    ],
+    "description": "Модель: New Balance 574 Total Black Fur. Артикул: NB002. Матеріал: Замша. Сезон: Демісезон. Виробництво: Індонезія. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "New Balance 574 Total Black Fur (арт. NB002) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте New Balance 574 Total Black Fur (арт. NB002) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797245247
   },
@@ -5114,6 +5111,98 @@
     "seo": {
       "title": "Nike sb Dunk grey black Gore-Tex (арт. #DNK212) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Nike sb Dunk grey black Gore-Tex (арт. #DNK212) за 3150 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1797008482
+  },
+  {
+    "id": "255820",
+    "slug": "new-balance-9060-pink-fur-nb143",
+    "name": "New Balance 9060 Pink Fur",
+    "brand": "New Balance",
+    "brandSlug": "newbalance",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 3000,
+    "oldPrice": 5000,
+    "costPrice": 2500,
+    "sku": "NB143",
+    "material": "Замша/Хутро",
+    "country": "В'єтнам",
+    "sizes": [
+      "36",
+      "38",
+      "39"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "23.0",
+        "available": true
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": true
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/6d3396c2-aee6-48b9-8a6c-07ca57ae0883.jpeg"
+    ],
+    "description": "Модель: New Balance 9060 Pink Fur. Артикул: NB143. Матеріал: Замша/Хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "New Balance 9060 Pink Fur (арт. NB143) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте New Balance 9060 Pink Fur (арт. NB143) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797008482
   },
@@ -8056,7 +8145,7 @@
     "inStock": true,
     "isHit": true,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/8af7cb37-3422-4055-b992-8df7eed25f71.jpeg"
+      "https://easydrop.one/media/uploads/images/base/39385aaa-f6b1-4f67-a0ce-a55a49b59301.jpeg"
     ],
     "description": "Модель: New Balance 9060 (термо). Артикул: NB530. Матеріал: Шкіра, замша, вологостійкий текстиль, термоутеплювач, гума, піна, прошиті. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
@@ -8149,7 +8238,7 @@
     "inStock": true,
     "isHit": true,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/5e2d12ad-bcf2-4ee7-a6e7-fce6933870f3.jpeg"
+      "https://easydrop.one/media/uploads/images/base/cb6c638d-83ef-4645-815d-e8bf5871a4c3.jpeg"
     ],
     "description": "Модель: New Balance 9060 (термо). Артикул: NB529. Матеріал: Шкіра, замша, вологостійкий текстиль, термоутеплювач, гума, піна, прошиті. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
@@ -12044,7 +12133,8 @@
       "36",
       "37",
       "38",
-      "39"
+      "39",
+      "41"
     ],
     "sizeChart": [
       {
@@ -12075,7 +12165,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -15126,7 +15216,7 @@
     "inStock": true,
     "isHit": false,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/61e4273b-d546-4538-a126-e14713dab53e.jpeg"
+      "https://easydrop.one/media/uploads/images/base/eb975550-dabb-4e1a-8ae1-a54a6c23bf60.jpg"
     ],
     "description": "Модель: NN39 ХУТРО. Артикул: NN39. Матеріал: Замша, шкіра, хутро, вологостійкий текстиль, піна, гума. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
@@ -52823,8 +52913,8 @@
     "inStock": true,
     "isHit": true,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/9b9487f7-72f3-4f7b-b656-c3c64ed0d5b4.jpg",
       "https://easydrop.one/media/uploads/images/base/5b31cf54-33a8-49dc-a5f9-4aacf926b90c.jpg",
+      "https://easydrop.one/media/uploads/images/base/9b9487f7-72f3-4f7b-b656-c3c64ed0d5b4.jpg",
       "https://easydrop.one/media/uploads/images/base/56201aca-50b7-4a80-8fe7-806b79f9c224.jpg",
       "https://easydrop.one/media/uploads/images/base/a95be450-5d4e-42d3-b81c-35149e505fa4.jpg",
       "https://easydrop.one/media/uploads/images/base/85efc1cc-6d3d-431b-991f-7ebabac2cbbb.jpg",
@@ -52838,6 +52928,83 @@
       "description": "Замовляйте зимові кросівки UGG LOWMEL SNEAKERS у різних кольорах від 3000 ₴. Натуральна замша та хутро. Доставка Новою Поштою 1–2 дні, накладений платіж."
     },
     "variations": [
+      {
+        "id": "192843",
+        "sku": "OW01",
+        "color": "LOWMEL SNEAKER CHESTNUT",
+        "colorSlug": "lowmel-sneaker-chestnut",
+        "price": 4500,
+        "oldPrice": 7500,
+        "costPrice": 4000,
+        "sizes": [
+          "37",
+          "38",
+          "39",
+          "40"
+        ],
+        "sizeChart": [
+          {
+            "size": "36",
+            "cm": "22.5",
+            "available": false
+          },
+          {
+            "size": "37",
+            "cm": "23.5",
+            "available": true
+          },
+          {
+            "size": "38",
+            "cm": "24.0",
+            "available": true
+          },
+          {
+            "size": "39",
+            "cm": "25.0",
+            "available": true
+          },
+          {
+            "size": "40",
+            "cm": "25.5",
+            "available": true
+          },
+          {
+            "size": "41",
+            "cm": "26.0",
+            "available": false
+          },
+          {
+            "size": "42",
+            "cm": "26.5",
+            "available": false
+          },
+          {
+            "size": "43",
+            "cm": "27.5",
+            "available": false
+          },
+          {
+            "size": "44",
+            "cm": "28.0",
+            "available": false
+          },
+          {
+            "size": "45",
+            "cm": "29.0",
+            "available": false
+          },
+          {
+            "size": "46",
+            "cm": "29.5",
+            "available": false
+          }
+        ],
+        "images": [
+          "https://easydrop.one/media/uploads/images/base/5b31cf54-33a8-49dc-a5f9-4aacf926b90c.jpg"
+        ],
+        "inStock": true,
+        "slug": "lowmel-sneaker-chestnut-ow01"
+      },
       {
         "id": "259721",
         "sku": "OW09",
@@ -52914,82 +53081,6 @@
         ],
         "inStock": true,
         "slug": "lowmel-sneaker-white-pink-ow09"
-      },
-      {
-        "id": "192843",
-        "sku": "OW01",
-        "color": "LOWMEL SNEAKER CHESTNUT",
-        "colorSlug": "lowmel-sneaker-chestnut",
-        "price": 4500,
-        "oldPrice": 7500,
-        "costPrice": 4000,
-        "sizes": [
-          "38",
-          "39",
-          "40"
-        ],
-        "sizeChart": [
-          {
-            "size": "36",
-            "cm": "22.5",
-            "available": false
-          },
-          {
-            "size": "37",
-            "cm": "23.5",
-            "available": false
-          },
-          {
-            "size": "38",
-            "cm": "24.0",
-            "available": true
-          },
-          {
-            "size": "39",
-            "cm": "25.0",
-            "available": true
-          },
-          {
-            "size": "40",
-            "cm": "25.5",
-            "available": true
-          },
-          {
-            "size": "41",
-            "cm": "26.0",
-            "available": false
-          },
-          {
-            "size": "42",
-            "cm": "26.5",
-            "available": false
-          },
-          {
-            "size": "43",
-            "cm": "27.5",
-            "available": false
-          },
-          {
-            "size": "44",
-            "cm": "28.0",
-            "available": false
-          },
-          {
-            "size": "45",
-            "cm": "29.0",
-            "available": false
-          },
-          {
-            "size": "46",
-            "cm": "29.5",
-            "available": false
-          }
-        ],
-        "images": [
-          "https://easydrop.one/media/uploads/images/base/5b31cf54-33a8-49dc-a5f9-4aacf926b90c.jpg"
-        ],
-        "inStock": true,
-        "slug": "lowmel-sneaker-chestnut-ow01"
       },
       {
         "id": "259717",
@@ -63873,6 +63964,7 @@
     "material": "текстиль+шкіра",
     "country": "Китай",
     "sizes": [
+      "41",
       "43",
       "44",
       "45"
@@ -63906,7 +63998,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -88742,6 +88834,7 @@
     "material": "Текстиль, піна",
     "country": "В'єтнам",
     "sizes": [
+      "40",
       "41",
       "42",
       "43",
@@ -88772,7 +88865,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": false
+        "available": true
       },
       {
         "size": "41",
@@ -116867,7 +116960,8 @@
       "41",
       "42",
       "43",
-      "44"
+      "44",
+      "45"
     ],
     "sizeChart": [
       {
@@ -116918,7 +117012,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": false
+        "available": true
       },
       {
         "size": "46",
@@ -124659,6 +124753,7 @@
     "material": "Текстиль , Резина",
     "country": "В'єтнам",
     "sizes": [
+      "40",
       "41",
       "42",
       "43",
@@ -124689,7 +124784,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": false
+        "available": true
       },
       {
         "size": "41",
@@ -163799,6 +163894,7 @@
       "38",
       "39",
       "40",
+      "41",
       "42",
       "43",
       "44",
@@ -163833,7 +163929,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -180702,6 +180798,7 @@
       "36",
       "37",
       "38",
+      "39",
       "40",
       "41"
     ],
@@ -180724,7 +180821,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": false
+        "available": true
       },
       {
         "size": "40",
@@ -239764,6 +239861,7 @@
       "40",
       "41",
       "42",
+      "43",
       "44",
       "45"
     ],
@@ -239806,7 +239904,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
