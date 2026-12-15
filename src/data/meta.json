@@ -1,20 +1,20 @@
 {
-  "total": 3109,
+  "total": 3105,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1148
+      "count": 1146
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 726
+      "count": 724
     },
     {
       "name": "Adidas",
       "slug": "adidas",
-      "count": 317
+      "count": 319
     },
     {
       "name": "Asics",
@@ -39,12 +39,12 @@
     {
       "name": "Premiata",
       "slug": "premiata",
-      "count": 59
+      "count": 60
     },
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 53
+      "count": 50
     },
     {
       "name": "Balenciaga",
@@ -67,14 +67,14 @@
       "count": 25
     },
     {
-      "name": "Vans",
-      "slug": "vans",
+      "name": "Puma",
+      "slug": "puma",
       "count": 21
     },
     {
-      "name": "Puma",
-      "slug": "puma",
-      "count": 20
+      "name": "Vans",
+      "slug": "vans",
+      "count": 21
     },
     {
       "name": "Dior",
@@ -92,13 +92,13 @@
       "count": 13
     },
     {
-      "name": "The North Face",
-      "slug": "tnf",
-      "count": 12
-    },
-    {
       "name": "Alexander McQueen",
       "slug": "mcqueen",
+      "count": 11
+    },
+    {
+      "name": "The North Face",
+      "slug": "tnf",
       "count": 11
     },
     {
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3109
+      "count": 3105
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1573
+      "count": 1571
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 965
+      "count": 962
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 571
+      "count": 572
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2903
+      "count": 2901
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 206
+      "count": 204
     }
   ],
   "sizes": [
