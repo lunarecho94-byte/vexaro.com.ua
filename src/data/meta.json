@@ -1,5 +1,5 @@
 {
-  "total": 3104,
+  "total": 3103,
   "brands": [
     {
       "name": "Nike",
@@ -107,11 +107,6 @@
       "count": 9
     },
     {
-      "name": "Reebok",
-      "slug": "reebok",
-      "count": 9
-    },
-    {
       "name": "Alo Yoga",
       "slug": "aloyoga",
       "count": 8
@@ -119,6 +114,11 @@
     {
       "name": "Converse",
       "slug": "converse",
+      "count": 8
+    },
+    {
+      "name": "Reebok",
+      "slug": "reebok",
       "count": 8
     },
     {
@@ -186,14 +186,14 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3104
+      "count": 3103
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1571
+      "count": 1570
     },
     {
       "name": "Жіночі",
@@ -215,7 +215,7 @@
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 200
+      "count": 199
     }
   ],
   "sizes": [
