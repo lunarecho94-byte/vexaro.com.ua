@@ -7621,6 +7621,7 @@
     "sizes": [
       "41",
       "42",
+      "44",
       "45"
     ],
     "sizeChart": [
@@ -7667,7 +7668,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": false
+        "available": true
       },
       {
         "size": "45",
@@ -35305,6 +35306,7 @@
     "material": "Шкіра",
     "country": "В'єтнам",
     "sizes": [
+      "41",
       "43",
       "44",
       "45",
@@ -35339,7 +35341,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
