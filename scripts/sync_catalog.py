@@ -265,6 +265,12 @@ CUSTOM_PRODUCT_OVERRIDES = {
     'NTR838': {'name': 'Nike Air Aerios Black White (термо)', 'brand': 'Nike', 'brandSlug': 'nike'},
     'NTR837': {'name': 'Nike Air Aerios Black Grey (термо)', 'brand': 'Nike', 'brandSlug': 'nike'},
     'NTR836': {'name': 'Nike Air Aerios Total Black (термо)', 'brand': 'Nike', 'brandSlug': 'nike'},
+    # Supplier names all five just "Nike V2K"; colours taken from the product photos
+    'NTR683': {'name': 'Nike V2K Brown', 'brand': 'Nike', 'brandSlug': 'nike'},
+    'NTR759': {'name': 'Nike V2K Grey', 'brand': 'Nike', 'brandSlug': 'nike'},
+    'NTR758': {'name': 'Nike V2K Grey White', 'brand': 'Nike', 'brandSlug': 'nike'},
+    'NTR756': {'name': 'Nike V2K Black Grey', 'brand': 'Nike', 'brandSlug': 'nike'},
+    'NTR755': {'name': 'Nike V2K Total Black', 'brand': 'Nike', 'brandSlug': 'nike'},
 }
 
 # Fixed retail price overrides by SKU requested by store owner
