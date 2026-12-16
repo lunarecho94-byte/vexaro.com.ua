@@ -1,5 +1,5 @@
 {
-  "total": 3100,
+  "total": 3104,
   "brands": [
     {
       "name": "Nike",
@@ -19,7 +19,7 @@
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 271
+      "count": 275
     },
     {
       "name": "Інші бренди",
@@ -186,7 +186,7 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3100
+      "count": 3104
     }
   ],
   "genders": [
@@ -198,7 +198,7 @@
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 958
+      "count": 962
     },
     {
       "name": "Унісекс",
@@ -215,7 +215,7 @@
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 196
+      "count": 200
     }
   ],
   "sizes": [
