@@ -46,6 +46,14 @@ EXPORT_URLS = [
 ]
 EXPORT_URL = EXPORT_URLS[0] if EXPORT_URLS else ''
 
+# Separate feed of supplier Everest|Drop. Used ONLY to refresh stock and prices of the
+# curated products below (matched by EasyDrop group id); the rest of this supplier's
+# catalog is intentionally NOT added to the store (owner decision 2026-12-16).
+CURATED_STOCK_FEED_URL = "https://easydrop.one/prom-export?key=02227787063390&pid=86764974149158"
+CURATED_STOCK_FILE = os.path.join(LOCAL_FEED_DIR, 'easydrop_curated_stock.xml')
+EASYDROP_SIZE_CM = {'36': '22.5', '37': '23.5', '38': '24.0', '39': '25.0', '40': '25.5', '41': '26.0',
+                    '42': '26.5', '43': '27.5', '44': '28.0', '45': '29.0', '46': '29.5'}
+
 
 def get_feed_files():
     if not EXPORT_URLS:
@@ -432,6 +440,81 @@ CURATED_PRODUCTS = [{'id': '252517',
                          '2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки '
                          '(накладений платіж).'}}]
 
+
+
+def download_curated_stock_feed():
+    """Download the curated-products stock feed; keep the cached copy if download fails."""
+    if not CURATED_STOCK_FEED_URL:
+        return
+    os.makedirs(LOCAL_FEED_DIR, exist_ok=True)
+    temp_path = CURATED_STOCK_FILE + '.tmp'
+    try:
+        print("Downloading curated products stock feed from EasyDrop...")
+        req = urllib.request.Request(CURATED_STOCK_FEED_URL, headers={'User-Agent': 'Mozilla/5.0'})
+        with urllib.request.urlopen(req, timeout=300) as response, open(temp_path, 'wb') as out_file:
+            shutil.copyfileobj(response, out_file)
+        if os.path.getsize(temp_path) < 5000:
+            raise ValueError("curated stock feed is too small")
+        ET.parse(temp_path)
+        os.replace(temp_path, CURATED_STOCK_FILE)
+    except Exception as e:
+        if os.path.exists(temp_path):
+            os.remove(temp_path)
+        print(f"Curated stock feed warning: {e} (keeping cached/static curated data)")
+
+
+def refresh_curated_from_stock_feed():
+    """Update sizes, stock and price of CURATED_PRODUCTS from the supplier feed.
+
+    If the feed could not be loaded, curated products keep their saved data.
+    If the feed loaded but a product is gone or has fewer than 3 sizes in stock,
+    it gets no sizes and is dropped by the normal >= 3 sizes rule.
+    """
+    if not os.path.exists(CURATED_STOCK_FILE):
+        return
+    try:
+        root = ET.parse(CURATED_STOCK_FILE).getroot()
+    except Exception as e:
+        print(f"Curated stock feed unreadable: {e}")
+        return
+    by_group = defaultdict(list)
+    for it in root.iter('item'):
+        by_group[str(it.get('group_id', ''))].append(it)
+    for cp in CURATED_PRODUCTS:
+        items = by_group.get(str(cp['id']), [])
+        avail = []
+        for it in items:
+            size = ''
+            for prm in it.findall('param'):
+                if (prm.get('name') or '').strip().lower() in ('розмір', 'размер', 'size'):
+                    size = (prm.text or '').strip()
+            is_avail = it.get('available') == 'true' or (it.findtext('available') or '') == 'true'
+            if size and is_avail and size not in avail:
+                avail.append(size)
+        avail = sort_sizes(avail)
+        cp['sizes'] = avail
+        cp['inStock'] = len(avail) > 0
+        if items:
+            try:
+                cost = int(items[0].findtext('priceuah') or 0)
+            except ValueError:
+                cost = 0
+            if cost > 0:
+                cp['costPrice'] = cost
+                cp['price'] = CUSTOM_PRICE_BY_SKU.get(str(cp.get('sku', '')).upper(), cost + 500)
+                for key in ('seo',):
+                    if isinstance(cp.get(key), dict):
+                        cp[key]['description'] = (
+                            f"Замовляйте {cp['name']} (арт. {cp['sku']}) за {cp['price']} ₴. "
+                            "Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+                        )
+        run = [s for s in EASYDROP_SIZE_CM if int(s) <= max([41] + [int(x) for x in avail if x.isdigit()])]
+        old_cm = {row['size']: row['cm'] for row in cp.get('sizeChart', [])}
+        cp['sizeChart'] = [
+            {'size': s, 'cm': old_cm.get(s) or EASYDROP_SIZE_CM[s], 'available': s in avail}
+            for s in run
+        ]
+        print(f"Curated {cp['sku']}: sizes {avail}, price {cp.get('price')}")
 
 def download_export_feed():
     os.makedirs(LOCAL_FEED_DIR, exist_ok=True)
@@ -1003,6 +1086,7 @@ def main():
 
     if '--download' in sys.argv:
         download_export_feed()
+        download_curated_stock_feed()
     elif not os.path.exists(EXPORT_FILE):
         if FALLBACK_FEED and os.path.exists(FALLBACK_FEED):
             print(f"Copying fallback feed from {FALLBACK_FEED}...")
@@ -1275,6 +1359,7 @@ def main():
             size_set.add(s)
 
     # Inject curated products permanently requested by store owner (strictly >= 3 sizes)
+    refresh_curated_from_stock_feed()
     for cp in CURATED_PRODUCTS:
         if len([s for s in cp.get('sizes', []) if s]) < 3:
             continue
