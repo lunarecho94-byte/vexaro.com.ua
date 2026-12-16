@@ -1,25 +1,25 @@
 {
-  "total": 3107,
+  "total": 3104,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1148
+      "count": 1150
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 723
+      "count": 722
     },
     {
       "name": "Adidas",
       "slug": "adidas",
-      "count": 321
+      "count": 318
     },
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 274
+      "count": 273
     },
     {
       "name": "Інші бренди",
@@ -29,7 +29,7 @@
     {
       "name": "Salomon",
       "slug": "salomon",
-      "count": 65
+      "count": 66
     },
     {
       "name": "On Cloud",
@@ -44,7 +44,7 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 48
+      "count": 49
     },
     {
       "name": "Balenciaga",
@@ -84,7 +84,7 @@
     {
       "name": "Lacoste",
       "slug": "lacoste",
-      "count": 14
+      "count": 13
     },
     {
       "name": "Loro Piana",
@@ -147,11 +147,6 @@
       "count": 5
     },
     {
-      "name": "Stone Island",
-      "slug": "stoneisland",
-      "count": 3
-    },
-    {
       "name": "Celine",
       "slug": "celine",
       "count": 2
@@ -159,6 +154,11 @@
     {
       "name": "Prada",
       "slug": "prada",
+      "count": 2
+    },
+    {
+      "name": "Stone Island",
+      "slug": "stoneisland",
       "count": 2
     },
     {
@@ -186,19 +186,19 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3107
+      "count": 3104
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1571
+      "count": 1572
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 965
+      "count": 961
     },
     {
       "name": "Унісекс",
@@ -210,12 +210,12 @@
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2907
+      "count": 2902
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 200
+      "count": 202
     }
   ],
   "sizes": [
