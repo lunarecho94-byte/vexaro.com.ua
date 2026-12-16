@@ -1,5 +1,5 @@
 {
-  "total": 3102,
+  "total": 3103,
   "brands": [
     {
       "name": "Nike",
@@ -44,7 +44,7 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 49
+      "count": 50
     },
     {
       "name": "Balenciaga",
@@ -186,7 +186,7 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3102
+      "count": 3103
     }
   ],
   "genders": [
@@ -198,7 +198,7 @@
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 960
+      "count": 961
     },
     {
       "name": "Унісекс",
@@ -215,7 +215,7 @@
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 198
+      "count": 199
     }
   ],
   "sizes": [
