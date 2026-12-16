@@ -4,17 +4,17 @@
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1151
+      "count": 1148
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 722
+      "count": 723
     },
     {
       "name": "Adidas",
       "slug": "adidas",
-      "count": 319
+      "count": 321
     },
     {
       "name": "Asics",
@@ -24,12 +24,12 @@
     {
       "name": "Інші бренди",
       "slug": "other",
-      "count": 83
+      "count": 84
     },
     {
       "name": "Salomon",
       "slug": "salomon",
-      "count": 66
+      "count": 65
     },
     {
       "name": "On Cloud",
@@ -44,7 +44,7 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 49
+      "count": 48
     },
     {
       "name": "Balenciaga",
@@ -67,14 +67,14 @@
       "count": 25
     },
     {
-      "name": "Vans",
-      "slug": "vans",
-      "count": 22
-    },
-    {
       "name": "Puma",
       "slug": "puma",
-      "count": 20
+      "count": 21
+    },
+    {
+      "name": "Vans",
+      "slug": "vans",
+      "count": 21
     },
     {
       "name": "Dior",
@@ -84,7 +84,7 @@
     {
       "name": "Lacoste",
       "slug": "lacoste",
-      "count": 13
+      "count": 14
     },
     {
       "name": "Loro Piana",
@@ -147,18 +147,18 @@
       "count": 5
     },
     {
+      "name": "Stone Island",
+      "slug": "stoneisland",
+      "count": 3
+    },
+    {
       "name": "Celine",
       "slug": "celine",
-      "count": 3
+      "count": 2
     },
     {
       "name": "Prada",
       "slug": "prada",
-      "count": 2
-    },
-    {
-      "name": "Stone Island",
-      "slug": "stoneisland",
       "count": 2
     },
     {
@@ -193,29 +193,29 @@
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1573
+      "count": 1571
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 962
+      "count": 965
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 572
+      "count": 571
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2905
+      "count": 2907
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 202
+      "count": 200
     }
   ],
   "sizes": [
