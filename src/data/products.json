@@ -389,7 +389,6 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
-      "42",
       "43",
       "44",
       "45",
@@ -429,7 +428,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -556,101 +555,6 @@
     "seo": {
       "title": "Кросівки The North Face Glenclyffe Low GTX Olive (термо) (арт. KS 2863) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Кросівки The North Face Glenclyffe Low GTX Olive (термо) (арт. KS 2863) за 2950 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797446118
-  },
-  {
-    "id": "253041",
-    "slug": "nike-air-jordan-5-retro-gore-tex-pratsyuyuchyy-off-noir-wmns-ks2832",
-    "name": "Nike Air Jordan 5 Retro Gore-Tex ПРАЦЮЮЧИЙ! Off Noir WMNS",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3399,
-    "oldPrice": 5665,
-    "costPrice": 2899,
-    "sku": "KS 2832",
-    "material": "Нубук",
-    "country": "Китай",
-    "sizes": [
-      "41",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/8e4096a1-09c8-4f5c-b2cb-fbaec894a93d.jpg",
-      "https://easydrop.one/media/uploads/images/base/e0554937-d574-452e-93f0-2b4cae5d1c11.jpg",
-      "https://easydrop.one/media/uploads/images/base/4b0e5b4a-e265-4299-8cb0-eeace76613f5.jpg",
-      "https://easydrop.one/media/uploads/images/base/87a1ccde-bb66-43c1-acee-08b37c17bd14.jpg"
-    ],
-    "description": "Модель: Nike Air Jordan 5 Retro Gore-Tex ПРАЦЮЮЧИЙ! Off Noir WMNS. Артикул: KS 2832. Матеріал: Нубук. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike Air Jordan 5 Retro Gore-Tex ПРАЦЮЮЧИЙ! Off Noir WMNS (арт. KS 2832) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Air Jordan 5 Retro Gore-Tex ПРАЦЮЮЧИЙ! Off Noir WMNS (арт. KS 2832) за 3399 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797446118
   },
@@ -11108,7 +11012,6 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
-      "42",
       "43",
       "44"
     ],
@@ -11146,7 +11049,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -53251,7 +53154,6 @@
       "38",
       "39",
       "40",
-      "42",
       "45"
     ],
     "sizeChart": [
@@ -53278,11 +53180,6 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
         "available": true
       },
       {
@@ -53549,7 +53446,6 @@
           "38",
           "39",
           "40",
-          "42",
           "45"
         ],
         "sizeChart": [
@@ -53586,7 +53482,7 @@
           {
             "size": "42",
             "cm": "26.5",
-            "available": true
+            "available": false
           },
           {
             "size": "43",
