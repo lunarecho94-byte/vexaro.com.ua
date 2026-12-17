@@ -275,103 +275,6 @@
     "addedAt": 1797413419
   },
   {
-    "id": "199602",
-    "slug": "nike-air-jordan-5-retro-x-off-white-1540tp",
-    "name": "Nike Air Jordan 5 Retro X Off-White",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2990,
-    "oldPrice": 4983,
-    "costPrice": 2490,
-    "sku": "1540TP",
-    "material": "текстиль+рефлективний язичок",
-    "country": "Китай",
-    "sizes": [
-      "41",
-      "42",
-      "43",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/d9f2fd00-481d-4cbd-99e1-b63c5a4981c3.jpg",
-      "https://easydrop.one/media/uploads/images/base/400f440b-a464-40d4-a895-6eec5c140ee4.png",
-      "https://easydrop.one/media/uploads/images/base/29fcb12c-0e6a-4992-8d47-636c33c9f8eb.jpg",
-      "https://easydrop.one/media/uploads/images/base/36ef8bd3-2cf4-4d6e-88f5-0de263f4dc54.jpg"
-    ],
-    "description": "Модель: Nike Air Jordan 5 Retro X Off-White. Артикул: 1540TP. Матеріал: текстиль+рефлективний язичок. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike Air Jordan 5 Retro X Off-White (арт. 1540TP) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Air Jordan 5 Retro X Off-White (арт. 1540TP) за 2990 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797535728
-  },
-  {
     "id": "262773",
     "slug": "ugg-1146",
     "name": "UGG",
@@ -552,6 +455,98 @@
     "seo": {
       "title": "New Balance 574 Black Gore Tex, хутро (арт. 1139) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте New Balance 574 Black Gore Tex, хутро (арт. 1139) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1797527224
+  },
+  {
+    "id": "259374",
+    "slug": "ugg-lo-lowmel-sneaker-chestnut-1124",
+    "name": "UGG Lo Lowmel Sneaker Chestnut",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 4300,
+    "oldPrice": 7167,
+    "costPrice": 3800,
+    "sku": "1124",
+    "material": "Хутро",
+    "country": "В'єтнам",
+    "sizes": [
+      "37",
+      "38",
+      "40"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": true
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/4034aa94-f45b-4366-8e0a-b238279806df.jpeg"
+    ],
+    "description": "Модель: UGG Lo Lowmel Sneaker Chestnut. Артикул: 1124. Матеріал: Хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "UGG Lo Lowmel Sneaker Chestnut (арт. 1124) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте UGG Lo Lowmel Sneaker Chestnut (арт. 1124) за 4300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797527224
   },
@@ -4378,6 +4373,98 @@
     "addedAt": 1797510276
   },
   {
+    "id": "249272",
+    "slug": "nike-acg-air-terra-antarktik-gore-tex-black-white-nk169",
+    "name": "Nike ACG Air Terra Antarktik GORE-TEX Black White",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 3300,
+    "oldPrice": 5500,
+    "costPrice": 2800,
+    "sku": "NK169",
+    "material": "Текстиль",
+    "country": "Китай",
+    "sizes": [
+      "39",
+      "41",
+      "42"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": true
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/e492704e-b0d4-4dc7-bee3-f334f9effb85.jpeg"
+    ],
+    "description": "Модель: Nike ACG Air Terra Antarktik GORE-TEX Black White. Артикул: NK169. Матеріал: Текстиль. Сезон: Зима. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike ACG Air Terra Antarktik GORE-TEX Black White (арт. NK169) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike ACG Air Terra Antarktik GORE-TEX Black White (арт. NK169) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1797510276
+  },
+  {
     "id": "241000",
     "slug": "nike-air-more-uptempo-low-black-1623tp",
     "name": "Nike Air More Uptempo Low Black",
@@ -5068,6 +5155,7 @@
       "40",
       "41",
       "42",
+      "43",
       "44",
       "45"
     ],
@@ -5110,7 +5198,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -5162,6 +5250,7 @@
       "40",
       "41",
       "42",
+      "43",
       "44",
       "45"
     ],
@@ -5204,7 +5293,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -11535,6 +11624,98 @@
     "addedAt": 1797259760
   },
   {
+    "id": "202634",
+    "slug": "air-jordan-retro-3-low-black-cat-2512",
+    "name": "Air Jordan Retro 3 Low Black Cat",
+    "brand": "Air Jordan",
+    "brandSlug": "jordan",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3200,
+    "oldPrice": 5333,
+    "costPrice": 2700,
+    "sku": "2512",
+    "material": "Кожа",
+    "country": "В'єтнам",
+    "sizes": [
+      "40",
+      "41",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/df5ac155-f51a-45b0-b9bc-682dac24817c.jpeg"
+    ],
+    "description": "Модель: Air Jordan Retro 3 Low Black Cat. Артикул: 2512. Матеріал: Кожа. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Air Jordan Retro 3 Low Black Cat (арт. 2512) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Air Jordan Retro 3 Low Black Cat (арт. 2512) за 3200 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1797252504
+  },
+  {
     "id": "201212",
     "slug": "nike-air-more-uptempo-cream-pink-2434",
     "name": "Nike Air More Uptempo Cream Pink",
@@ -11931,8 +12112,6 @@
     "country": "Китай",
     "sizes": [
       "41",
-      "42",
-      "43",
       "44",
       "45"
     ],
@@ -11970,12 +12149,12 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -13622,7 +13801,8 @@
       "39",
       "40",
       "41",
-      "42"
+      "42",
+      "43"
     ],
     "sizeChart": [
       {
@@ -13663,7 +13843,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -21759,6 +21939,101 @@
       "description": "Замовляйте New Balance 9060 grey pink (арт. #DNB466) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796646908
+  },
+  {
+    "id": "253945",
+    "slug": "nike-air-force-1-utility-white-black-1661tp",
+    "name": "Nike Air Force 1 Utility White/Black",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2440,
+    "oldPrice": 4067,
+    "costPrice": 1940,
+    "sku": "1661TP",
+    "material": "шкіра+хутро",
+    "country": "Китай",
+    "sizes": [
+      "43",
+      "44",
+      "46"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": true
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/5a451968-d45c-4586-9994-577afc7ad1c7.jpg",
+      "https://easydrop.one/media/uploads/images/base/b7103efa-3761-4e75-afbd-1ab6d15011fc.jpg",
+      "https://easydrop.one/media/uploads/images/base/57acc4cc-3e7e-4699-b58a-aea217b0b02b.jpg",
+      "https://easydrop.one/media/uploads/images/base/682a0a2b-6cd8-48e9-8f44-1b1ad679d98d.jpg"
+    ],
+    "description": "Модель: Nike Air Force 1 Utility White/Black. Артикул: 1661TP. Матеріал: шкіра+хутро. Сезон: Зима. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike Air Force 1 Utility White/Black (арт. 1661TP) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike Air Force 1 Utility White/Black (арт. 1661TP) за 2440 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1796594425
   },
   {
     "id": "103328",
@@ -34289,7 +34564,8 @@
       "38",
       "39",
       "40",
-      "41"
+      "41",
+      "42"
     ],
     "sizeChart": [
       {
@@ -34325,7 +34601,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": false
+        "available": true
       },
       {
         "size": "43",
@@ -36566,6 +36842,98 @@
     "seo": {
       "title": "Off-White Right Back Burgundy (арт. 3088) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Off-White Right Back Burgundy (арт. 3088) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
+    "id": "260041",
+    "slug": "adidas-terrex-black-white-termo-atr257",
+    "name": "Adidas Terrex Black White (термо)",
+    "brand": "Adidas",
+    "brandSlug": "adidas",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2700,
+    "oldPrice": 4500,
+    "costPrice": 2200,
+    "sku": "ATR257",
+    "material": "Вологостійкий текстиль, термоутеплювач, піна, гума",
+    "country": "В'єтнам",
+    "sizes": [
+      "43",
+      "44",
+      "46"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": true
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/b865af39-11f1-4942-a378-b4a3ed82a623.jpeg"
+    ],
+    "description": "Модель: Adidas Terrex Black White (термо). Артикул: ATR257. Матеріал: Вологостійкий текстиль, термоутеплювач, піна, гума. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Adidas Terrex Black White (термо) (арт. ATR257) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Adidas Terrex Black White (термо) (арт. ATR257) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -111849,6 +112217,7 @@
       "38",
       "40",
       "41",
+      "44",
       "45"
     ],
     "sizeChart": [
@@ -111895,7 +112264,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": false
+        "available": true
       },
       {
         "size": "45",
@@ -127649,8 +128018,6 @@
     "country": "Китай",
     "sizes": [
       "41",
-      "42",
-      "43",
       "44",
       "45"
     ],
@@ -127688,12 +128055,12 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -127941,7 +128308,6 @@
     "sizes": [
       "41",
       "42",
-      "43",
       "44",
       "45"
     ],
@@ -127984,7 +128350,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -138199,6 +138565,98 @@
     "seo": {
       "title": "Asics Gel Kahana Grey (арт. 0834) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Asics Gel Kahana Grey (арт. 0834) за 2400 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
+    "id": "217994",
+    "slug": "nike-air-max-plus-dn-violet-0829",
+    "name": "Nike Air Max Plus DN Violet",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2700,
+    "oldPrice": 4500,
+    "costPrice": 2200,
+    "sku": "0829",
+    "material": "Текстиль",
+    "country": "В'єтнам",
+    "sizes": [
+      "37",
+      "38",
+      "39"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": true
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": true
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/4a9e2fa5-6bdc-412e-a239-e1ea1f8b8368.jpeg"
+    ],
+    "description": "Модель: Nike Air Max Plus DN Violet. Артикул: 0829. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike Air Max Plus DN Violet (арт. 0829) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike Air Max Plus DN Violet (арт. 0829) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -150496,7 +150954,8 @@
       "41",
       "42",
       "43",
-      "44"
+      "44",
+      "45"
     ],
     "sizeChart": [
       {
@@ -150547,7 +151006,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": false
+        "available": true
       },
       {
         "size": "46",
@@ -169837,7 +170296,8 @@
     "sizes": [
       "37",
       "38",
-      "39"
+      "39",
+      "40"
     ],
     "sizeChart": [
       {
@@ -169863,7 +170323,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": false
+        "available": true
       },
       {
         "size": "41",
@@ -217516,16 +217976,14 @@
     "genderName": "Чоловічі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2760,
-    "oldPrice": 4600,
-    "costPrice": 2260,
+    "price": 2730,
+    "oldPrice": 4550,
+    "costPrice": 2230,
     "sku": "1450TP",
     "material": "текстиль",
     "country": "Китай",
     "sizes": [
       "41",
-      "42",
-      "43",
       "44",
       "45"
     ],
@@ -217563,12 +218021,12 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -217594,7 +218052,7 @@
     "description": "Модель: NIKE AIR MAX DN. Артикул: 1450TP. Матеріал: текстиль. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "NIKE AIR MAX DN (арт. 1450TP) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте NIKE AIR MAX DN (арт. 1450TP) за 2760 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте NIKE AIR MAX DN (арт. 1450TP) за 2730 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -287439,7 +287897,6 @@
     "material": "Шкіра",
     "country": "Китай",
     "sizes": [
-      "41",
       "42",
       "43",
       "44",
@@ -287474,7 +287931,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
