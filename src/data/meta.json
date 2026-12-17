@@ -1,5 +1,5 @@
 {
-  "total": 3149,
+  "total": 3145,
   "brands": [
     {
       "name": "Nike",
@@ -14,7 +14,7 @@
     {
       "name": "Adidas",
       "slug": "adidas",
-      "count": 334
+      "count": 335
     },
     {
       "name": "Asics",
@@ -42,19 +42,19 @@
       "count": 59
     },
     {
-      "name": "UGG",
-      "slug": "ugg",
-      "count": 52
-    },
-    {
       "name": "Balenciaga",
       "slug": "balenciaga",
+      "count": 47
+    },
+    {
+      "name": "UGG",
+      "slug": "ugg",
       "count": 46
     },
     {
       "name": "Air Jordan",
       "slug": "jordan",
-      "count": 42
+      "count": 41
     },
     {
       "name": "Off-White",
@@ -102,6 +102,11 @@
       "count": 9
     },
     {
+      "name": "The North Face",
+      "slug": "tnf",
+      "count": 9
+    },
+    {
       "name": "Alo Yoga",
       "slug": "aloyoga",
       "count": 8
@@ -114,11 +119,6 @@
     {
       "name": "Reebok",
       "slug": "reebok",
-      "count": 8
-    },
-    {
-      "name": "The North Face",
-      "slug": "tnf",
       "count": 8
     },
     {
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3149
+      "count": 3145
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1590
+      "count": 1592
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 977
+      "count": 972
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 582
+      "count": 581
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2943
+      "count": 2946
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 206
+      "count": 199
     }
   ],
   "sizes": [
