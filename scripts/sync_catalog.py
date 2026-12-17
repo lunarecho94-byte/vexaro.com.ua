@@ -279,6 +279,33 @@ CUSTOM_PRODUCT_OVERRIDES = {
     'NTR758': {'name': 'Nike V2K Grey White', 'brand': 'Nike', 'brandSlug': 'nike'},
     'NTR756': {'name': 'Nike V2K Black Grey', 'brand': 'Nike', 'brandSlug': 'nike'},
     'NTR755': {'name': 'Nike V2K Total Black', 'brand': 'Nike', 'brandSlug': 'nike'},
+    # Keyed by product id (ID:<group id>): some article numbers are shared by several products.
+    # Supplier gave no model name (only the article number or internal LOT/Cod codes); names taken from the product photos
+    'ID:226407': {'name': 'Лофери замшеві з китицями Brown', 'brand': 'Інші бренди', 'brandSlug': 'other'},
+    'ID:226395': {'name': 'Лофери замшеві з китицями Black', 'brand': 'Інші бренди', 'brandSlug': 'other'},
+    'ID:226394': {'name': 'Мюлі-лофери замшеві Black', 'brand': 'Інші бренди', 'brandSlug': 'other'},
+    'ID:226393': {'name': 'Мюлі-лофери замшеві Brown', 'brand': 'Інші бренди', 'brandSlug': 'other'},
+    'ID:226391': {'name': 'Пенні-лофери замшеві Beige', 'brand': 'Інші бренди', 'brandSlug': 'other'},
+    'ID:226389': {'name': 'Пенні-лофери замшеві Grey', 'brand': 'Інші бренди', 'brandSlug': 'other'},
+    'ID:226387': {'name': 'Лофери замшеві з китицями Camel', 'brand': 'Інші бренди', 'brandSlug': 'other'},
+    'ID:226383': {'name': 'Кеди замшеві Dark Brown', 'brand': 'Інші бренди', 'brandSlug': 'other'},
+    'ID:226382': {'name': 'Кеди замшеві Black', 'brand': 'Інші бренди', 'brandSlug': 'other'},
+    'ID:220525': {'name': 'Adidas Campus 00s Grey White', 'brand': 'Adidas', 'brandSlug': 'adidas'},
+    'ID:220523': {'name': 'New Balance 1906R Silver Navy', 'brand': 'New Balance', 'brandSlug': 'newbalance'},
+    'ID:220522': {'name': 'New Balance 1906R Black', 'brand': 'New Balance', 'brandSlug': 'newbalance'},
+    'ID:220519': {'name': 'Asics Gel Grey White Black', 'brand': 'Asics', 'brandSlug': 'asics'},
+    'ID:220516': {'name': 'Asics Gel-Contend Khaki Black', 'brand': 'Asics', 'brandSlug': 'asics'},
+    'ID:220514': {'name': 'Asics Gel-Contend Beige Brown', 'brand': 'Asics', 'brandSlug': 'asics'},
+    'ID:220513': {'name': 'Asics Gel Navy Black', 'brand': 'Asics', 'brandSlug': 'asics'},
+    'ID:220512': {'name': 'Кросівки сліпони текстильні Black', 'brand': 'Інші бренди', 'brandSlug': 'other'},
+    'ID:112623': {'name': 'Chanel Espadrilles White Black', 'brand': 'Chanel', 'brandSlug': 'chanel'},
+    'ID:194764': {'name': 'UGG Classic Mini Black Leather', 'brand': 'UGG', 'brandSlug': 'ugg'},
+    'ID:194760': {'name': 'UGG Classic Mini Grey', 'brand': 'UGG', 'brandSlug': 'ugg'},
+    'ID:11629': {'name': 'Puma Chelsea Black', 'brand': 'Puma', 'brandSlug': 'puma'},
+    'ID:203486': {'name': 'Кросівки oversize Silver Glitter', 'brand': 'Balenciaga', 'brandSlug': 'balenciaga'},
+    'ID:11668': {'name': 'Черевики на блискавці White', 'brand': 'Інші бренди', 'brandSlug': 'other'},
+    'ID:11663': {'name': 'Челсі на тракторній підошві Black', 'brand': 'Інші бренди', 'brandSlug': 'other'},
+    'ID:11662': {'name': 'Челсі на тракторній підошві Black Green', 'brand': 'Інші бренди', 'brandSlug': 'other'},
 }
 
 # Fixed retail price overrides by SKU requested by store owner
@@ -787,6 +814,21 @@ def determine_gender(name, brand_slug, sizes, desc="", cname=""):
     return 'unisex', 'Унісекс'
 
 
+def tidy_title(name, sku):
+    """Supplier junk in names: leading article number, internal "LOT: 2119 S" / "Cod: 0229" codes, "*Оріг коробка*"."""
+    if not name:
+        return name
+    s = name
+    sku = (sku or '').strip().lstrip('#')
+    if sku and re.fullmatch(r'\d{3,}', sku):
+        s = re.sub(r'^\s*#?' + re.escape(sku) + r'\s+', '', s)
+    s = re.sub(r'\bLOT:\s*\d+(?:\s*S\b)?', ' ', s)
+    s = re.sub(r'\bCod:\s*\d+', ' ', s)
+    s = re.sub(r'\*\s*Оріг\w*\s+коробка\s*\*', ' ', s, flags=re.I)
+    s = re.sub(r'\s{2,}', ' ', s).strip(' -.,')
+    return s or name
+
+
 def strip_variant_size(title, size):
     """EasyDrop appends each variant's own size to its name ("Nike Dunk Grey 36").
     We take the name of the first variant of a group, so that size leaked into the
@@ -1232,9 +1274,11 @@ def main():
             continue
         _first_param = first.find('param')
         clean_name = strip_variant_size(clean_name, clean_text(_first_param.text) if _first_param is not None and _first_param.text else '')
+        clean_name = tidy_title(clean_name, clean_sku)
 
-        if clean_sku.upper() in CUSTOM_PRODUCT_OVERRIDES:
-            ov = CUSTOM_PRODUCT_OVERRIDES[clean_sku.upper()]
+        _ov_key = f'ID:{gid}' if f'ID:{gid}' in CUSTOM_PRODUCT_OVERRIDES else clean_sku.upper()
+        if _ov_key in CUSTOM_PRODUCT_OVERRIDES:
+            ov = CUSTOM_PRODUCT_OVERRIDES[_ov_key]
             if 'name' in ov:
                 clean_name = ov['name']
             if 'brand' in ov:
