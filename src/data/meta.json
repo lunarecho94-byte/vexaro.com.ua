@@ -1,15 +1,15 @@
 {
-  "total": 3155,
+  "total": 3149,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1159
+      "count": 1160
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 719
+      "count": 717
     },
     {
       "name": "Adidas",
@@ -19,7 +19,7 @@
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 291
+      "count": 290
     },
     {
       "name": "Інші бренди",
@@ -44,7 +44,7 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 55
+      "count": 52
     },
     {
       "name": "Balenciaga",
@@ -54,7 +54,7 @@
     {
       "name": "Air Jordan",
       "slug": "jordan",
-      "count": 43
+      "count": 42
     },
     {
       "name": "Off-White",
@@ -102,11 +102,6 @@
       "count": 9
     },
     {
-      "name": "The North Face",
-      "slug": "tnf",
-      "count": 9
-    },
-    {
       "name": "Alo Yoga",
       "slug": "aloyoga",
       "count": 8
@@ -119,6 +114,11 @@
     {
       "name": "Reebok",
       "slug": "reebok",
+      "count": 8
+    },
+    {
+      "name": "The North Face",
+      "slug": "tnf",
       "count": 8
     },
     {
@@ -147,6 +147,11 @@
       "count": 5
     },
     {
+      "name": "Stone Island",
+      "slug": "stoneisland",
+      "count": 3
+    },
+    {
       "name": "Celine",
       "slug": "celine",
       "count": 2
@@ -154,11 +159,6 @@
     {
       "name": "Prada",
       "slug": "prada",
-      "count": 2
-    },
-    {
-      "name": "Stone Island",
-      "slug": "stoneisland",
       "count": 2
     },
     {
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3155
+      "count": 3149
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1593
+      "count": 1590
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 981
+      "count": 977
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 581
+      "count": 582
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2944
+      "count": 2943
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 211
+      "count": 206
     }
   ],
   "sizes": [
