@@ -1,15 +1,15 @@
 {
-  "total": 3143,
+  "total": 3133,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1160
+      "count": 1153
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 720
+      "count": 721
     },
     {
       "name": "Adidas",
@@ -19,7 +19,7 @@
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 296
+      "count": 295
     },
     {
       "name": "Інші бренди",
@@ -44,7 +44,7 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 48
+      "count": 49
     },
     {
       "name": "Balenciaga",
@@ -54,12 +54,12 @@
     {
       "name": "Air Jordan",
       "slug": "jordan",
-      "count": 43
+      "count": 42
     },
     {
       "name": "Off-White",
       "slug": "offwhite",
-      "count": 32
+      "count": 31
     },
     {
       "name": "Golden Goose",
@@ -74,7 +74,7 @@
     {
       "name": "Vans",
       "slug": "vans",
-      "count": 21
+      "count": 20
     },
     {
       "name": "Dior",
@@ -102,11 +102,6 @@
       "count": 9
     },
     {
-      "name": "The North Face",
-      "slug": "tnf",
-      "count": 9
-    },
-    {
       "name": "Alo Yoga",
       "slug": "aloyoga",
       "count": 8
@@ -119,6 +114,11 @@
     {
       "name": "Reebok",
       "slug": "reebok",
+      "count": 8
+    },
+    {
+      "name": "The North Face",
+      "slug": "tnf",
       "count": 8
     },
     {
@@ -186,19 +186,19 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3143
+      "count": 3133
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1594
+      "count": 1583
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 968
+      "count": 969
     },
     {
       "name": "Унісекс",
@@ -210,12 +210,12 @@
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2942
+      "count": 2931
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 201
+      "count": 202
     }
   ],
   "sizes": [
