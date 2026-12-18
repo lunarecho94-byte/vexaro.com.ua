@@ -1,5 +1,5 @@
 {
-  "total": 3153,
+  "total": 3152,
   "brands": [
     {
       "name": "Nike",
@@ -79,7 +79,7 @@
     {
       "name": "Dior",
       "slug": "dior",
-      "count": 18
+      "count": 17
     },
     {
       "name": "Lacoste",
@@ -186,7 +186,7 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3153
+      "count": 3152
     }
   ],
   "genders": [
@@ -198,7 +198,7 @@
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 974
+      "count": 973
     },
     {
       "name": "Унісекс",
@@ -215,7 +215,7 @@
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 203
+      "count": 202
     }
   ],
   "sizes": [
