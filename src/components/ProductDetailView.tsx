@@ -257,32 +257,32 @@ export function ProductDetailView({ product }: ProductDetailViewProps) {
         <div className="flex flex-col gap-3 py-6 border-b border-border">
           <button
             type="button"
-            onClick={handleAddToCart}
+            onClick={handleBuyNow}
             disabled={!product.inStock || !currentAvailableSizes.includes(selectedSize)}
             className="flex h-14 sm:h-16 w-full items-center justify-center gap-3 rounded-2xl bg-primary text-base sm:text-lg font-black uppercase tracking-wider text-white shadow-lg shadow-primary/25 hover:bg-primary-hover hover:shadow-primary/40 active:scale-[0.99] disabled:opacity-40 transition-all"
           >
-            {addedAnimation ? (
-              <>
-                <Check className="h-6 w-6 stroke-[2.5]" />
-                <span>Додано до кошика!</span>
-              </>
-            ) : (
-              <>
-                <ShoppingBag className="h-6 w-6 stroke-[2.5]" />
-                <span>Додати в кошик</span>
-              </>
-            )}
+            <Zap className="h-6 w-6 stroke-[2.5]" />
+            <span>Оформити замовлення</span>
           </button>
 
           <div className="grid grid-cols-2 gap-2.5">
             <button
               type="button"
-              onClick={handleBuyNow}
+              onClick={handleAddToCart}
               disabled={!product.inStock || !currentAvailableSizes.includes(selectedSize)}
               className="flex h-12 w-full items-center justify-center gap-2 rounded-xl border border-border bg-surface text-xs font-bold uppercase tracking-wider text-foreground hover:bg-surface-raised active:scale-[0.99] disabled:opacity-40 transition-all"
             >
-              <Zap className="h-4 w-4 text-primary" />
-              <span>Швидке замовлення</span>
+              {addedAnimation ? (
+                <>
+                  <Check className="h-4 w-4 text-primary" />
+                  <span>Додано!</span>
+                </>
+              ) : (
+                <>
+                  <ShoppingBag className="h-4 w-4 text-primary" />
+                  <span>Додати в кошик</span>
+                </>
+              )}
             </button>
 
             <FavoriteButton product={product} variant="panel" />
@@ -389,23 +389,12 @@ export function ProductDetailView({ product }: ProductDetailViewProps) {
 
             <button
               type="button"
-              onClick={handleAddToCart}
+              onClick={handleBuyNow}
               disabled={!product.inStock || !currentAvailableSizes.includes(selectedSize)}
               className="flex-1 min-w-0 h-14 rounded-2xl bg-primary text-sm sm:text-base font-black uppercase tracking-wider text-white shadow-lg shadow-primary/30 hover:bg-primary-hover active:scale-[0.98] flex items-center justify-center gap-2 px-3 transition-all disabled:opacity-40"
             >
-              {addedAnimation ? (
-                <>
-                  <Check className="h-5 w-5 stroke-[2.5]" />
-                  <span>Додано!</span>
-                </>
-              ) : (
-                <>
-                  <ShoppingBag className="h-5 w-5 stroke-[2.5]" />
-                  <span className="truncate">
-                    В кошик {selectedSize ? `(${selectedSize})` : ''}
-                  </span>
-                </>
-              )}
+              <Zap className="h-5 w-5 stroke-[2.5]" />
+              <span className="truncate">Оформити</span>
             </button>
           </div>
         </div>
