@@ -1,15 +1,15 @@
 {
-  "total": 3155,
+  "total": 3131,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1162
+      "count": 1154
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 723
+      "count": 719
     },
     {
       "name": "Adidas",
@@ -19,17 +19,17 @@
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 296
+      "count": 295
     },
     {
       "name": "Інші бренди",
       "slug": "other",
-      "count": 69
+      "count": 68
     },
     {
       "name": "Salomon",
       "slug": "salomon",
-      "count": 68
+      "count": 66
     },
     {
       "name": "On Cloud",
@@ -54,12 +54,12 @@
     {
       "name": "Air Jordan",
       "slug": "jordan",
-      "count": 44
+      "count": 42
     },
     {
       "name": "Off-White",
       "slug": "offwhite",
-      "count": 32
+      "count": 31
     },
     {
       "name": "Golden Goose",
@@ -74,7 +74,7 @@
     {
       "name": "Vans",
       "slug": "vans",
-      "count": 21
+      "count": 20
     },
     {
       "name": "Dior",
@@ -97,18 +97,8 @@
       "count": 11
     },
     {
-      "name": "The North Face",
-      "slug": "tnf",
-      "count": 11
-    },
-    {
       "name": "Mizuno",
       "slug": "mizuno",
-      "count": 9
-    },
-    {
-      "name": "Under Armour",
-      "slug": "underarmour",
       "count": 9
     },
     {
@@ -124,6 +114,16 @@
     {
       "name": "Reebok",
       "slug": "reebok",
+      "count": 8
+    },
+    {
+      "name": "The North Face",
+      "slug": "tnf",
+      "count": 8
+    },
+    {
+      "name": "Under Armour",
+      "slug": "underarmour",
       "count": 8
     },
     {
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3155
+      "count": 3131
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1604
+      "count": 1582
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 972
+      "count": 969
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 579
+      "count": 580
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2950
+      "count": 2931
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 205
+      "count": 200
     }
   ],
   "sizes": [
