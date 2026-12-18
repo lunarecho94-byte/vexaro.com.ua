@@ -279,6 +279,17 @@ CUSTOM_PRODUCT_OVERRIDES = {
     'NTR758': {'name': 'Nike V2K Grey White', 'brand': 'Nike', 'brandSlug': 'nike'},
     'NTR756': {'name': 'Nike V2K Black Grey', 'brand': 'Nike', 'brandSlug': 'nike'},
     'NTR755': {'name': 'Nike V2K Total Black', 'brand': 'Nike', 'brandSlug': 'nike'},
+    # Supplier name was only the brand ("1146 UGG", "Gucci"); names taken from the product photos
+    'ID:262773': {'name': 'UGG Tasman Platform Chestnut', 'brand': 'UGG', 'brandSlug': 'ugg'},
+    'ID:263205': {'name': 'UGG Ultra Mini Platform Beige', 'brand': 'UGG', 'brandSlug': 'ugg'},
+    'ID:263204': {'name': 'UGG Ultra Mini Platform Dark Brown', 'brand': 'UGG', 'brandSlug': 'ugg'},
+    'ID:56378': {'name': 'Adidas Running Black Purple', 'brand': 'Adidas', 'brandSlug': 'adidas'},
+    'ID:194279': {'name': 'New Balance Black (хутро)', 'brand': 'New Balance', 'brandSlug': 'newbalance'},
+    'ID:183737': {'name': 'Gucci Sneakers Burgundy', 'brand': 'Gucci', 'brandSlug': 'gucci'},
+    'ID:183735': {'name': 'Gucci GG Canvas Sneakers Pink', 'brand': 'Gucci', 'brandSlug': 'gucci'},
+    'ID:183734': {'name': 'Gucci GG Canvas Sneakers Black White', 'brand': 'Gucci', 'brandSlug': 'gucci'},
+    'ID:183732': {'name': 'Gucci GG Canvas Sneakers Peach', 'brand': 'Gucci', 'brandSlug': 'gucci'},
+    'ID:19684': {'name': 'Кеди Force White', 'brand': 'Інші бренди', 'brandSlug': 'other'},
     # Keyed by product id (ID:<group id>): some article numbers are shared by several products.
     # Supplier gave no model name (only the article number or internal LOT/Cod codes); names taken from the product photos
     'ID:226407': {'name': 'Лофери замшеві з китицями Brown', 'brand': 'Інші бренди', 'brandSlug': 'other'},
