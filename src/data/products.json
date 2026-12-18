@@ -275,102 +275,6 @@
     "addedAt": 1797413419
   },
   {
-    "id": "71269",
-    "slug": "krosivky-travis-scott-x-nike-air-max-270-react-yellow-zhovti-ks1545",
-    "name": "Кросівки Travis Scott x Nike Air Max 270 React Yellow (жовті)",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2650,
-    "oldPrice": 4417,
-    "costPrice": 2150,
-    "sku": "KS 1545",
-    "material": "Текстиль",
-    "country": "Китай",
-    "sizes": [
-      "42",
-      "43",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/d928ee89-0481-4fb9-b29d-63958f2d9439.jpg",
-      "https://easydrop.one/media/uploads/images/base/96a17da7-7d5c-4c60-8d67-88f79d84e1bb.jpg",
-      "https://easydrop.one/media/uploads/images/base/cc5470d0-1e81-4324-a6d1-1e9692565e19.jpg",
-      "https://easydrop.one/media/uploads/images/base/a3384c81-8d76-497b-9ef3-d184076e8a28.jpg"
-    ],
-    "description": "Модель: Кросівки Travis Scott x Nike Air Max 270 React Yellow (жовті). Артикул: KS 1545. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Кросівки Travis Scott x Nike Air Max 270 React Yellow (жовті) (арт. KS 1545) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Кросівки Travis Scott x Nike Air Max 270 React Yellow (жовті) (арт. KS 1545) за 2650 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797584352
-  },
-  {
     "id": "199602",
     "slug": "nike-air-jordan-5-retro-x-off-white-1540tp",
     "name": "Nike Air Jordan 5 Retro X Off-White",
@@ -648,6 +552,101 @@
     "seo": {
       "title": "New Balance 574 Black Gore Tex, хутро (арт. 1139) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте New Balance 574 Black Gore Tex, хутро (арт. 1139) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1797527224
+  },
+  {
+    "id": "259222",
+    "slug": "new-balance-530-termo-nb526",
+    "name": "New Balance 530 (термо)",
+    "brand": "New Balance",
+    "brandSlug": "newbalance",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2900,
+    "oldPrice": 4833,
+    "costPrice": 2400,
+    "sku": "NB526",
+    "material": "Шкіра, замша, вологостійкий текстиль, термоутеплювач, гума, піна, прошиті",
+    "country": "В'єтнам",
+    "sizes": [
+      "43",
+      "44",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "23.0",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "/images/products/new-balance-530-termo-nb526/img-1.jpg",
+      "/images/products/new-balance-530-termo-nb526/img-2.jpg",
+      "/images/products/new-balance-530-termo-nb526/img-3.jpg",
+      "/images/products/new-balance-530-termo-nb526/img-4.jpg"
+    ],
+    "description": "Модель: New Balance 530 (термо). Артикул: NB526. Матеріал: Шкіра, замша, вологостійкий текстиль, термоутеплювач, гума, піна, прошиті. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "New Balance 530 (термо) (арт. NB526) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте New Balance 530 (термо) (арт. NB526) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797527224
   },
@@ -6700,6 +6699,7 @@
     "material": "Замша , Натуральный мех",
     "country": "Китай",
     "sizes": [
+      "36",
       "38",
       "39",
       "40"
@@ -6708,7 +6708,7 @@
       {
         "size": "36",
         "cm": "22.5",
-        "available": false
+        "available": true
       },
       {
         "size": "37",
@@ -9393,8 +9393,8 @@
     "brandSlug": "newbalance",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "women",
-    "genderName": "Жіночі",
+    "gender": "unisex",
+    "genderName": "Унісекс",
     "season": "demi",
     "seasonName": "Демісезон",
     "price": 3100,
@@ -9406,7 +9406,9 @@
     "sizes": [
       "37",
       "39",
-      "40"
+      "40",
+      "42",
+      "43"
     ],
     "sizeChart": [
       {
@@ -9442,12 +9444,12 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": false
+        "available": true
       },
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -17820,6 +17822,7 @@
     "material": "Хутро",
     "country": "В'єтнам",
     "sizes": [
+      "37",
       "38",
       "39",
       "40",
@@ -17834,7 +17837,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": false
+        "available": true
       },
       {
         "size": "38",
@@ -19244,7 +19247,8 @@
       "38",
       "39",
       "40",
-      "41"
+      "41",
+      "45"
     ],
     "sizeChart": [
       {
@@ -19295,7 +19299,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": false
+        "available": true
       },
       {
         "size": "46",
@@ -33633,9 +33637,9 @@
     "sizes": [
       "36",
       "38",
+      "39",
       "40",
-      "41",
-      "44"
+      "41"
     ],
     "sizeChart": [
       {
@@ -33656,7 +33660,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": false
+        "available": true
       },
       {
         "size": "40",
@@ -33681,7 +33685,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -49606,6 +49610,7 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
+      "43",
       "44",
       "45",
       "46"
@@ -49649,7 +49654,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -113988,6 +113993,7 @@
     "material": "Текстиль, піна, гума",
     "country": "В'єтнам",
     "sizes": [
+      "41",
       "43",
       "44",
       "46"
@@ -114021,7 +114027,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -191205,6 +191211,98 @@
     "addedAt": 0
   },
   {
+    "id": "178554",
+    "slug": "new-balance-9060-black-white-grey-cordura-termo-0599",
+    "name": "New Balance 9060 Black White Grey Cordura, (термо)",
+    "brand": "New Balance",
+    "brandSlug": "newbalance",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2900,
+    "oldPrice": 4833,
+    "costPrice": 2400,
+    "sku": "0599",
+    "material": "Cordura, Термо",
+    "country": "В'єтнам",
+    "sizes": [
+      "36",
+      "38",
+      "44"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "23.0",
+        "available": true
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/caa2bbc9-7def-44b2-a128-6d943b930012.jpg"
+    ],
+    "description": "Модель: New Balance 9060 Black White Grey Cordura, (термо). Артикул: 0599. Матеріал: Cordura, Термо. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "New Balance 9060 Black White Grey Cordura, (термо) (арт. 0599) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте New Balance 9060 Black White Grey Cordura, (термо) (арт. 0599) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
     "id": "178090",
     "slug": "nike-shox-ride-2xsupreme-black-white-36-0592",
     "name": "Nike Shox Ride 2xSupreme Black White",
@@ -257579,6 +257677,7 @@
     "sizes": [
       "36",
       "38",
+      "39",
       "40",
       "41",
       "42",
@@ -257604,7 +257703,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": false
+        "available": true
       },
       {
         "size": "40",
@@ -267551,6 +267650,7 @@
     "sizes": [
       "40",
       "41",
+      "42",
       "43",
       "44",
       "45"
@@ -267589,7 +267689,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": false
+        "available": true
       },
       {
         "size": "43",
@@ -292253,6 +292353,99 @@
     "seo": {
       "title": "Nike Dunk (арт. B042) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Nike Dunk (арт. B042) за 950 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
+    "id": "20699",
+    "slug": "ozw-white-b038",
+    "name": "Ozw White",
+    "brand": "Інші бренди",
+    "brandSlug": "other",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 950,
+    "oldPrice": 1583,
+    "costPrice": 450,
+    "sku": "B038",
+    "material": "Текстиль/эко кожа",
+    "country": "В'єтнам",
+    "sizes": [
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": true
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": true
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/item_876/9a43080f-00bb-4fc6-9ce8-22142515a29b.webp"
+    ],
+    "description": "Модель: Ozw White. Артикул: B038. Матеріал: Текстиль/эко кожа. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Ozw White (арт. B038) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Ozw White (арт. B038) за 950 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
