@@ -1,15 +1,15 @@
 {
-  "total": 3143,
+  "total": 3155,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1160
+      "count": 1162
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 720
+      "count": 723
     },
     {
       "name": "Adidas",
@@ -29,7 +29,7 @@
     {
       "name": "Salomon",
       "slug": "salomon",
-      "count": 66
+      "count": 68
     },
     {
       "name": "On Cloud",
@@ -44,7 +44,7 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 48
+      "count": 49
     },
     {
       "name": "Balenciaga",
@@ -54,7 +54,7 @@
     {
       "name": "Air Jordan",
       "slug": "jordan",
-      "count": 43
+      "count": 44
     },
     {
       "name": "Off-White",
@@ -97,13 +97,18 @@
       "count": 11
     },
     {
+      "name": "The North Face",
+      "slug": "tnf",
+      "count": 11
+    },
+    {
       "name": "Mizuno",
       "slug": "mizuno",
       "count": 9
     },
     {
-      "name": "The North Face",
-      "slug": "tnf",
+      "name": "Under Armour",
+      "slug": "underarmour",
       "count": 9
     },
     {
@@ -119,11 +124,6 @@
     {
       "name": "Reebok",
       "slug": "reebok",
-      "count": 8
-    },
-    {
-      "name": "Under Armour",
-      "slug": "underarmour",
       "count": 8
     },
     {
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3143
+      "count": 3155
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1594
+      "count": 1604
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 968
+      "count": 972
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 581
+      "count": 579
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2942
+      "count": 2950
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 201
+      "count": 205
     }
   ],
   "sizes": [
