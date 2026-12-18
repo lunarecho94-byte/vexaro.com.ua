@@ -1,5 +1,5 @@
 {
-  "total": 3155,
+  "total": 3158,
   "brands": [
     {
       "name": "Nike",
@@ -9,7 +9,7 @@
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 723
+      "count": 720
     },
     {
       "name": "Adidas",
@@ -19,7 +19,7 @@
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 296
+      "count": 298
     },
     {
       "name": "Інші бренди",
@@ -34,7 +34,7 @@
     {
       "name": "On Cloud",
       "slug": "oncloud",
-      "count": 63
+      "count": 65
     },
     {
       "name": "Premiata",
@@ -44,7 +44,7 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 49
+      "count": 52
     },
     {
       "name": "Balenciaga",
@@ -97,13 +97,13 @@
       "count": 11
     },
     {
-      "name": "The North Face",
-      "slug": "tnf",
-      "count": 11
-    },
-    {
       "name": "Mizuno",
       "slug": "mizuno",
+      "count": 9
+    },
+    {
+      "name": "The North Face",
+      "slug": "tnf",
       "count": 9
     },
     {
@@ -147,6 +147,11 @@
       "count": 5
     },
     {
+      "name": "Stone Island",
+      "slug": "stoneisland",
+      "count": 3
+    },
+    {
       "name": "Celine",
       "slug": "celine",
       "count": 2
@@ -154,11 +159,6 @@
     {
       "name": "Prada",
       "slug": "prada",
-      "count": 2
-    },
-    {
-      "name": "Stone Island",
-      "slug": "stoneisland",
       "count": 2
     },
     {
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3155
+      "count": 3158
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1604
+      "count": 1601
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 972
+      "count": 975
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 579
+      "count": 582
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2950
+      "count": 2954
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 205
+      "count": 204
     }
   ],
   "sizes": [
