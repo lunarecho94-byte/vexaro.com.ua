@@ -242440,7 +242440,6 @@
     "sizes": [
       "41",
       "42",
-      "43",
       "44"
     ],
     "sizeChart": [
@@ -242482,7 +242481,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -258314,7 +258313,6 @@
     "country": "-",
     "sizes": [
       "37",
-      "41",
       "42",
       "43",
       "44",
@@ -258349,7 +258347,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
