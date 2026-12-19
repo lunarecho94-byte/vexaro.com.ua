@@ -1,5 +1,5 @@
 {
-  "total": 3147,
+  "total": 3145,
   "brands": [
     {
       "name": "Nike",
@@ -19,7 +19,7 @@
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 298
+      "count": 297
     },
     {
       "name": "Інші бренди",
@@ -107,11 +107,6 @@
       "count": 9
     },
     {
-      "name": "Under Armour",
-      "slug": "underarmour",
-      "count": 9
-    },
-    {
       "name": "Alo Yoga",
       "slug": "aloyoga",
       "count": 8
@@ -124,6 +119,11 @@
     {
       "name": "Reebok",
       "slug": "reebok",
+      "count": 8
+    },
+    {
+      "name": "Under Armour",
+      "slug": "underarmour",
       "count": 8
     },
     {
@@ -186,14 +186,14 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3147
+      "count": 3145
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1594
+      "count": 1593
     },
     {
       "name": "Жіночі",
@@ -203,14 +203,14 @@
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 583
+      "count": 582
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2953
+      "count": 2951
     },
     {
       "name": "Зима",
