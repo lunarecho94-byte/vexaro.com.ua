@@ -91,7 +91,9 @@ async function sendTelegramNotification(order: any) {
     .map((i: any) => {
       const productUrl = i.slug ? `${SITE_URL}/product/${encodeURIComponent(i.slug)}` : null;
       const title = productUrl ? `<a href="${productUrl}">${esc(i.name)}</a>` : `<b>${esc(i.name)}</b>`;
-      return `• ${title}\n  Розмір: <b>${esc(i.size)}</b> | Арт: <code>${esc(i.sku)}</code> | К-сть: ${i.quantity} шт. | <b>${i.price.toLocaleString('uk-UA')} ₴</b>`;
+      const art = encodeURIComponent(i.sku.trim());
+      const supplierUrl = `https://easydrop.one/catalog-view/923/10734/?search=${art}&item-text=${art}&tags=`;
+      return `• ${title}\n  Розмір: <b>${esc(i.size)}</b> | Арт: <code>${esc(i.sku)}</code> | К-сть: ${i.quantity} шт. | <b>${i.price.toLocaleString('uk-UA')} ₴</b>\n  🏷 Постачальник: <a href="${esc(supplierUrl)}">відкрити в EasyDrop</a>`;
     })
     .join('\n\n');
 
