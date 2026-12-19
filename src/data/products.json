@@ -3970,7 +3970,8 @@
     "sizes": [
       "37",
       "38",
-      "40"
+      "40",
+      "41"
     ],
     "sizeChart": [
       {
@@ -4001,7 +4002,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -7369,6 +7370,98 @@
     "seo": {
       "title": "Asics Gel-Pickax (арт. 2866) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Asics Gel-Pickax (арт. 2866) за 3200 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1797510276
+  },
+  {
+    "id": "210825",
+    "slug": "asics-gel-pickax-2865",
+    "name": "Asics Gel-Pickax",
+    "brand": "Asics",
+    "brandSlug": "asics",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3100,
+    "oldPrice": 5167,
+    "costPrice": 2600,
+    "sku": "2865",
+    "material": "Текстиль, замша",
+    "country": "В'єтнам",
+    "sizes": [
+      "40",
+      "41",
+      "42"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/1045190f-43e6-40cb-9e92-9608772cf391.jpg"
+    ],
+    "description": "Модель: Asics Gel-Pickax. Артикул: 2865. Матеріал: Текстиль, замша. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Asics Gel-Pickax (арт. 2865) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Asics Gel-Pickax (арт. 2865) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797510276
   },
@@ -11631,6 +11724,7 @@
     "material": "Замша",
     "country": "Індонезія",
     "sizes": [
+      "37",
       "39",
       "40",
       "41",
@@ -11645,7 +11739,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": false
+        "available": true
       },
       {
         "size": "38",
@@ -13479,6 +13573,98 @@
       "description": "Замовляйте Nike Jordan 4 Black Pink (арт. 0711) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797259760
+  },
+  {
+    "id": "201212",
+    "slug": "nike-air-more-uptempo-cream-pink-2434",
+    "name": "Nike Air More Uptempo Cream Pink",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2700,
+    "oldPrice": 4500,
+    "costPrice": 2200,
+    "sku": "2434",
+    "material": "Кожа",
+    "country": "В'єтнам",
+    "sizes": [
+      "38",
+      "39",
+      "40"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": true
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/f0a01b08-e747-4a23-a7a9-9db01071e3cc.jpeg"
+    ],
+    "description": "Модель: Nike Air More Uptempo Cream Pink. Артикул: 2434. Матеріал: Кожа. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike Air More Uptempo Cream Pink (арт. 2434) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike Air More Uptempo Cream Pink (арт. 2434) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1797252504
   },
   {
     "id": "10392",
@@ -31542,6 +31728,7 @@
     "material": "Текстиль",
     "country": "В'єтнам",
     "sizes": [
+      "36",
       "38",
       "39",
       "40",
@@ -31555,7 +31742,7 @@
       {
         "size": "36",
         "cm": "22.5",
-        "available": false
+        "available": true
       },
       {
         "size": "37",
@@ -64090,6 +64277,98 @@
     "addedAt": 0
   },
   {
+    "id": "250841",
+    "slug": "new-balance-9060-dark-brown-termo-1022",
+    "name": "New Balance 9060 Dark Brown (термо)",
+    "brand": "New Balance",
+    "brandSlug": "newbalance",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "unisex",
+    "genderName": "Унісекс",
+    "season": "winter",
+    "seasonName": "Зима",
+    "price": 2600,
+    "oldPrice": 4333,
+    "costPrice": 2100,
+    "sku": "1022",
+    "material": "Замш, термо",
+    "country": "В'єтнам",
+    "sizes": [
+      "36",
+      "43",
+      "44"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "23.0",
+        "available": true
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": true,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/4cf750ab-5ce5-4ca7-8e8e-e1d3fa328b5b.jpeg"
+    ],
+    "description": "Модель: New Balance 9060 Dark Brown (термо). Артикул: 1022. Матеріал: Замш, термо. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "New Balance 9060 Dark Brown (термо) (арт. 1022) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте New Balance 9060 Dark Brown (термо) (арт. 1022) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 0
+  },
+  {
     "id": "250839",
     "slug": "new-balance-9060-brown-termo-36-1021",
     "name": "New Balance 9060 Brown (термо)",
@@ -67926,6 +68205,7 @@
       "36",
       "37",
       "41",
+      "43",
       "44",
       "45"
     ],
@@ -67968,7 +68248,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -81543,6 +81823,7 @@
       "38",
       "39",
       "40",
+      "41",
       "44"
     ],
     "sizeChart": [
@@ -81574,7 +81855,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -85692,6 +85973,7 @@
       "40",
       "41",
       "42",
+      "43",
       "44",
       "45"
     ],
@@ -85734,7 +86016,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -176408,9 +176690,9 @@
     "season": "winter",
     "seasonName": "Зима",
     "price": 3600,
-    "oldPrice": 6000,
+    "oldPrice": 8000,
     "minPrice": 3600,
-    "maxPrice": 3600,
+    "maxPrice": 4800,
     "costPrice": 3100,
     "sku": "1415",
     "material": "Натуральна замша, натуральна шкіра, овчина",
@@ -176418,7 +176700,8 @@
     "sizes": [
       "37",
       "38",
-      "40"
+      "40",
+      "41"
     ],
     "sizeChart": [
       {
@@ -176435,11 +176718,17 @@
         "size": "40",
         "cm": "25.5",
         "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
       }
     ],
     "inStock": true,
     "isHit": true,
     "images": [
+      "/images/products/ugg-neumel-chelsea-chocolate-brown/img-1.jpg",
       "/images/products/ugg-neumel-chelsea-beige/img-1.jpg"
     ],
     "description": "Жіночі зимові черевики UGG CHELSEA у фірмовому силуеті челсі з еластичними бічними вставками та теплою підкладкою з натурального хутра. Лінійка поєднує класичні шкіряні та замшеві моделі на платформі, а також версії Neumel Chelsea. Верх із високоякісної замші та шкіри, густе затишне хутро (овчина) всередині, потовщена легка підошва для надійного захисту від зимового холоду та максимального комфорту при щоденному носінні. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
@@ -176448,6 +176737,82 @@
       "description": "Замовляйте зимові черевики UGG CHELSEA у різних кольорах та модифікаціях від 3600 ₴. Натуральна замша, шкіра та тепле хутро. Доставка Новою Поштою 1–2 дні, накладений платіж."
     },
     "variations": [
+      {
+        "id": "257285",
+        "sku": "3093",
+        "color": "Neumel Chocolate Brown",
+        "colorSlug": "neumel-chocolate-brown",
+        "price": 4800,
+        "oldPrice": 8000,
+        "costPrice": 4300,
+        "sizes": [
+          "38",
+          "40",
+          "41"
+        ],
+        "sizeChart": [
+          {
+            "size": "36",
+            "cm": "22.5",
+            "available": false
+          },
+          {
+            "size": "37",
+            "cm": "23.5",
+            "available": false
+          },
+          {
+            "size": "38",
+            "cm": "24.0",
+            "available": true
+          },
+          {
+            "size": "39",
+            "cm": "25.0",
+            "available": false
+          },
+          {
+            "size": "40",
+            "cm": "25.5",
+            "available": true
+          },
+          {
+            "size": "41",
+            "cm": "26.0",
+            "available": true
+          },
+          {
+            "size": "42",
+            "cm": "26.5",
+            "available": false
+          },
+          {
+            "size": "43",
+            "cm": "27.5",
+            "available": false
+          },
+          {
+            "size": "44",
+            "cm": "28.0",
+            "available": false
+          },
+          {
+            "size": "45",
+            "cm": "29.0",
+            "available": false
+          },
+          {
+            "size": "46",
+            "cm": "29.5",
+            "available": false
+          }
+        ],
+        "images": [
+          "/images/products/ugg-neumel-chelsea-chocolate-brown/img-1.jpg"
+        ],
+        "inStock": true,
+        "slug": "ugg-neumel-chelsea-platform-chocolate-brown-3093"
+      },
       {
         "id": "201126",
         "sku": "2401",
@@ -242926,6 +243291,7 @@
       "40",
       "41",
       "42",
+      "43",
       "44",
       "45"
     ],
@@ -242968,7 +243334,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
