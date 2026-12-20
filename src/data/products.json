@@ -2078,6 +2078,7 @@
     "country": "В'єтнам",
     "sizes": [
       "38",
+      "39",
       "40",
       "41"
     ],
@@ -2100,7 +2101,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": false
+        "available": true
       },
       {
         "size": "40",
@@ -2171,7 +2172,8 @@
     "sizes": [
       "38",
       "39",
-      "40"
+      "40",
+      "41"
     ],
     "sizeChart": [
       {
@@ -2202,7 +2204,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -13881,6 +13883,7 @@
     "sizes": [
       "36",
       "37",
+      "38",
       "39"
     ],
     "sizeChart": [
@@ -13897,7 +13900,7 @@
       {
         "size": "38",
         "cm": "24.0",
-        "available": false
+        "available": true
       },
       {
         "size": "39",
@@ -36539,7 +36542,8 @@
     "sizes": [
       "36",
       "37",
-      "38"
+      "38",
+      "40"
     ],
     "sizeChart": [
       {
@@ -36565,7 +36569,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": false
+        "available": true
       },
       {
         "size": "41",
@@ -40969,9 +40973,9 @@
     "genderName": "Жіночі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 2700,
-    "oldPrice": 4500,
-    "costPrice": 2200,
+    "price": 2500,
+    "oldPrice": 4167,
+    "costPrice": 2000,
     "sku": "1119",
     "material": "Термо, Gore Tex",
     "country": "В'єтнам",
@@ -41046,7 +41050,7 @@
     "description": "Модель: Nike P-7000 Black Grey Gore Tex , (термо). Артикул: 1119. Матеріал: Термо, Gore Tex. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Nike P-7000 Black Grey Gore Tex , (термо) (арт. 1119) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike P-7000 Black Grey Gore Tex , (термо) (арт. 1119) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Nike P-7000 Black Grey Gore Tex , (термо) (арт. 1119) за 2500 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -42592,6 +42596,7 @@
     "material": "Шкіра",
     "country": "В'єтнам",
     "sizes": [
+      "43",
       "44",
       "45",
       "46"
@@ -42635,7 +42640,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -45822,8 +45827,7 @@
     "sizes": [
       "41",
       "43",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -45874,7 +45878,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -54044,9 +54048,9 @@
     "genderName": "Чоловічі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 2900,
-    "oldPrice": 4833,
-    "costPrice": 2400,
+    "price": 2600,
+    "oldPrice": 4333,
+    "costPrice": 2100,
     "sku": "1076",
     "material": "Термо, Gore Tex",
     "country": "В'єтнам",
@@ -54121,7 +54125,7 @@
     "description": "Модель: Nike Shox Black Gore Tex (термо). Артикул: 1076. Матеріал: Термо, Gore Tex. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Nike Shox Black Gore Tex (термо) (арт. 1076) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Shox Black Gore Tex (термо) (арт. 1076) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Nike Shox Black Gore Tex (термо) (арт. 1076) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -173981,9 +173985,9 @@
     "season": "winter",
     "seasonName": "Зима",
     "price": 3900,
-    "oldPrice": 7500,
+    "oldPrice": 7167,
     "minPrice": 3900,
-    "maxPrice": 4500,
+    "maxPrice": 4300,
     "costPrice": 3400,
     "sku": "UG129",
     "material": "Натуральна замша, натуральне хутро",
@@ -174147,9 +174151,9 @@
         "sku": "1779",
         "color": "Mustard Seed FUR",
         "colorSlug": "mustard-seed-fur",
-        "price": 4500,
-        "oldPrice": 7500,
-        "costPrice": 4000,
+        "price": 4300,
+        "oldPrice": 7167,
+        "costPrice": 3800,
         "sizes": [
           "36",
           "37",
@@ -178610,98 +178614,6 @@
     "seo": {
       "title": "DC Shoes Court Graffik Black Pink (арт. #DDC021) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте DC Shoes Court Graffik Black Pink (арт. #DDC021) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "192690",
-    "slug": "new-balance-9060-termo-black-grey-36-2410",
-    "name": "New Balance 9060 Termo Black Grey",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2900,
-    "oldPrice": 4833,
-    "costPrice": 2400,
-    "sku": "2410",
-    "material": "Замша , Кожа , Текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/a6b451a2-37ac-4b35-a05d-fa4bfd2b0ceb.jpeg"
-    ],
-    "description": "Модель: New Balance 9060 Termo Black Grey. Артикул: 2410. Матеріал: Замша , Кожа , Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 9060 Termo Black Grey (арт. 2410) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 9060 Termo Black Grey (арт. 2410) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -230062,7 +229974,6 @@
     "sizes": [
       "37",
       "38",
-      "39",
       "40"
     ],
     "sizeChart": [
@@ -230084,7 +229995,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
@@ -238647,9 +238558,7 @@
       "39",
       "40",
       "41",
-      "42",
-      "43",
-      "44"
+      "42"
     ],
     "sizeChart": [
       {
@@ -238690,12 +238599,12 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -238830,9 +238739,9 @@
     "genderName": "Чоловічі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 2800,
-    "oldPrice": 4667,
-    "costPrice": 2300,
+    "price": 2600,
+    "oldPrice": 4333,
+    "costPrice": 2100,
     "sku": "0315",
     "material": "Gore Tex",
     "country": "В'єтнам",
@@ -238906,7 +238815,7 @@
     "description": "Модель: Asics Gel-NYC Total Black (Gore-Tex) (термо). Артикул: 0315. Матеріал: Gore Tex. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Asics Gel-NYC Total Black (Gore-Tex) (термо) (арт. 0315) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Asics Gel-NYC Total Black (Gore-Tex) (термо) (арт. 0315) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Asics Gel-NYC Total Black (Gore-Tex) (термо) (арт. 0315) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -245269,8 +245178,7 @@
       "41",
       "42",
       "43",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -245326,7 +245234,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
