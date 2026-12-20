@@ -1,20 +1,20 @@
 {
-  "total": 3144,
+  "total": 3159,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1164
+      "count": 1173
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 716
+      "count": 717
     },
     {
       "name": "Adidas",
       "slug": "adidas",
-      "count": 335
+      "count": 337
     },
     {
       "name": "Asics",
@@ -22,14 +22,14 @@
       "count": 297
     },
     {
-      "name": "Інші бренди",
-      "slug": "other",
+      "name": "Salomon",
+      "slug": "salomon",
       "count": 67
     },
     {
-      "name": "Salomon",
-      "slug": "salomon",
-      "count": 65
+      "name": "Інші бренди",
+      "slug": "other",
+      "count": 66
     },
     {
       "name": "On Cloud",
@@ -44,12 +44,12 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 50
+      "count": 49
     },
     {
       "name": "Balenciaga",
       "slug": "balenciaga",
-      "count": 46
+      "count": 48
     },
     {
       "name": "Air Jordan",
@@ -97,13 +97,13 @@
       "count": 11
     },
     {
-      "name": "Mizuno",
-      "slug": "mizuno",
-      "count": 9
-    },
-    {
       "name": "The North Face",
       "slug": "tnf",
+      "count": 10
+    },
+    {
+      "name": "Mizuno",
+      "slug": "mizuno",
       "count": 9
     },
     {
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3144
+      "count": 3159
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1592
+      "count": 1605
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 970
+      "count": 968
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 582
+      "count": 586
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2950
+      "count": 2961
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 194
+      "count": 198
     }
   ],
   "sizes": [
