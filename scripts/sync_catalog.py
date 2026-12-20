@@ -558,10 +558,15 @@ def download_export_feed():
     os.makedirs(LOCAL_FEED_DIR, exist_ok=True)
     feed_files = get_feed_files()
     for idx, (url, feed_file) in enumerate(zip(EXPORT_URLS, feed_files)):
+        sep = '&' if '?' in url else '?'
+        fetch_url = f"{url}{sep}_cb={int(time.time())}"
         print(f"Downloading XML feed #{idx+1} from EasyDrop ({url[:60]}...)...")
         req = urllib.request.Request(
-            url,
-            headers={'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36'}
+            fetch_url,
+            headers={
+                'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36',
+                'Cache-Control': 'no-cache',
+            }
         )
         temp_path = feed_file + '.tmp'
         try:
