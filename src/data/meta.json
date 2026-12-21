@@ -1,5 +1,5 @@
 {
-  "total": 3159,
+  "total": 3158,
   "brands": [
     {
       "name": "Nike",
@@ -9,7 +9,7 @@
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 722
+      "count": 721
     },
     {
       "name": "Adidas",
@@ -186,7 +186,7 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3159
+      "count": 3158
     }
   ],
   "genders": [
@@ -198,7 +198,7 @@
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 968
+      "count": 967
     },
     {
       "name": "Унісекс",
@@ -210,7 +210,7 @@
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 2956
+      "count": 2955
     },
     {
       "name": "Зима",
