@@ -129,6 +129,17 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
           onTouchMove={handleTouchMove}
           onTouchEnd={handleTouchEnd}
         >
+          {/* Blurred backdrop for non-square photos (same URL as the main image) */}
+          <Image
+            key={`bg-${currentImage}-${retryCount}`}
+            src={currentImage}
+            alt=""
+            aria-hidden
+            fill
+            sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+            className="pointer-events-none scale-110 object-cover object-center blur-xl opacity-60"
+          />
+          {/* Main photo: shown whole and centred, never cropped */}
           <Image
             key={`${currentImage}-${retryCount}`}
             src={currentImage}
@@ -136,7 +147,7 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
             fill
             sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
             priority={priority}
-            className="object-cover object-center group-hover:scale-105 transition-transform duration-300"
+            className="object-contain object-center group-hover:scale-105 transition-transform duration-300"
             onError={() => {
               if (retryCount < 1 && currentImage.startsWith('http')) {
                 setTimeout(() => setRetryCount((c) => c + 1), 350);
