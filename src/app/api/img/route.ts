@@ -3,7 +3,7 @@ import crypto from 'crypto';
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
-import sharp from 'sharp';
+import sharp, { type OverlayOptions, type Sharp } from 'sharp';
 
 // Keep libvips memory minimal in small container environments
 sharp.cache(false);
@@ -71,9 +71,92 @@ async function fetchWithRetry(url: string): Promise<Buffer> {
   throw lastError instanceof Error ? lastError : new Error('Failed to fetch upstream image');
 }
 
-async function getOptimizedImage(url: string, width: number, quality: number): Promise<Buffer> {
-  const key = crypto.createHash('sha1').update(`${url}|${width}|${quality}`).digest('hex');
-  const cachePath = path.join(CACHE_DIR, `${key}.webp`);
+// Every product frame on the site is square, supplier photos are not. Turn each photo into an
+// exact square without cutting the shoe: tall photos lose spare top/bottom background, wide ones
+// (where cropping would cut the toe or heel) get their own background continued above and below.
+const SQUARE_VERSION = 'sq1';
+const MIN_ASPECT = 0.5; // never crop away more than half of a photo's height
+
+async function toSquare(input: Buffer, size: number): Promise<Sharp> {
+  const { data, info } = await sharp(input)
+    .rotate()
+    .flatten({ background: '#ffffff' })
+    .toColourspace('srgb')
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  const raw = { width: info.width, height: info.height, channels: info.channels };
+  let { width: w, height: h } = info;
+  const side = Math.min(size, Math.max(w, h));
+
+  if (w <= h && w / h >= MIN_ASPECT) {
+    return sharp(data, { raw }).resize(side, side, { fit: 'cover', position: 'centre' });
+  }
+
+  // Drop a thin rim first: some photos have a dark line baked into the edge
+  let left = Math.round(w * 0.006);
+  let top = Math.round(h * 0.006);
+  w -= left * 2;
+  h -= top * 2;
+  if (w / h < MIN_ASPECT) {
+    const cropped = Math.round(w / MIN_ASPECT);
+    top += Math.round((h - cropped) / 2);
+    h = cropped;
+  }
+  const wide = w >= h;
+  const fitW = wide ? side : Math.round((side * w) / h);
+  const fitH = wide ? Math.round((side * h) / w) : side;
+  const photo = await sharp(data, { raw })
+    .extract({ left, top, width: w, height: h })
+    .resize(fitW, fitH, { fit: 'fill' })
+    .png({ compressionLevel: 1 })
+    .toBuffer();
+  const padA = Math.floor((side - (wide ? fitH : fitW)) / 2);
+  const padB = side - (wide ? fitH : fitW) - padA;
+  if (padA + padB === 0) return sharp(photo);
+
+  // Continue the edge rows/columns outwards, softened so that details do not turn into stripes
+  const band = async (atStart: boolean, pad: number) => {
+    const strip = await sharp(photo)
+      .extract(
+        wide
+          ? { left: 0, top: atStart ? 0 : fitH - 2, width: fitW, height: 2 }
+          : { left: atStart ? 0 : fitW - 2, top: 0, width: 2, height: fitH }
+      )
+      .resize(wide ? 24 : 1, wide ? 1 : 24, { fit: 'fill' })
+      .png()
+      .toBuffer();
+    return sharp(strip)
+      .resize(wide ? side : pad, wide ? pad : side, { fit: 'fill', kernel: 'cubic' })
+      .png({ compressionLevel: 1 })
+      .toBuffer();
+  };
+  const layers: OverlayOptions[] = [
+    { input: photo, left: wide ? 0 : padA, top: wide ? padA : 0 },
+  ];
+  if (padA > 0) layers.push({ input: await band(true, padA), left: 0, top: 0 });
+  if (padB > 0) {
+    layers.push({
+      input: await band(false, padB),
+      left: wide ? 0 : side - padB,
+      top: wide ? side - padB : 0,
+    });
+  }
+  return sharp({ create: { width: side, height: side, channels: 3, background: '#ffffff' } }).composite(layers);
+}
+
+function cacheFile(id: string): string {
+  return path.join(CACHE_DIR, `${crypto.createHash('sha1').update(id).digest('hex')}.webp`);
+}
+
+async function getOptimizedImage(
+  url: string,
+  width: number,
+  quality: number,
+  square: boolean
+): Promise<Buffer> {
+  const plainId = `${url}|${width}|${quality}`;
+  const key = square ? `${plainId}|${SQUARE_VERSION}` : plainId;
+  const cachePath = cacheFile(key);
 
   try {
     if (fs.existsSync(cachePath)) {
@@ -92,11 +175,10 @@ async function getOptimizedImage(url: string, width: number, quality: number): P
     const rawBuf = await fetchWithRetry(url);
     let outBuf: Buffer;
     try {
-      outBuf = await sharp(rawBuf)
-        .rotate()
-        .resize({ width, withoutEnlargement: true })
-        .webp({ quality })
-        .toBuffer();
+      const pipeline = square
+        ? await toSquare(rawBuf, width)
+        : sharp(rawBuf).rotate().resize({ width, withoutEnlargement: true });
+      outBuf = await pipeline.webp({ quality }).toBuffer();
     } catch {
       // Fallback to original buffer if sharp cannot decode an exotic format
       return rawBuf;
@@ -107,6 +189,8 @@ async function getOptimizedImage(url: string, width: number, quality: number): P
       const tmpPath = `${cachePath}.${process.pid}.${Date.now()}.tmp`;
       await fs.promises.writeFile(tmpPath, outBuf);
       await fs.promises.rename(tmpPath, cachePath);
+      // The square version replaces the old uncropped one: free its disk space
+      if (square) await fs.promises.rm(cacheFile(plainId), { force: true });
     } catch {
       // Cache write failure should not block serving the image
     }
@@ -140,10 +224,11 @@ export async function GET(req: NextRequest) {
   }
 
   const width = snapWidth(rawWidth);
+  const square = searchParams.get('sq') === '1';
   const quality = Math.max(50, Math.min(90, Math.round(rawQuality || 80)));
 
   try {
-    const buf = await getOptimizedImage(parsed.toString(), width, quality);
+    const buf = await getOptimizedImage(parsed.toString(), width, quality, square);
     return new NextResponse(new Uint8Array(buf), {
       status: 200,
       headers: {

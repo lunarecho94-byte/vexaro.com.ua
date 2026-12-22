@@ -23,7 +23,10 @@ export default function imageLoader({
     return src;
   }
 
+  // Frames are square, so photos are requested as squares; `<url>#full` asks for the whole photo
+  const full = src.endsWith('#full');
+  const url = full ? src.slice(0, -'#full'.length) : src;
   const w = snapWidth(width);
   const q = quality || 80;
-  return `/api/img?url=${encodeURIComponent(src)}&w=${w}&q=${q}`;
+  return `/api/img?url=${encodeURIComponent(url)}&w=${w}&q=${q}${full ? '' : '&sq=1'}`;
 }
