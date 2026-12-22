@@ -6,6 +6,7 @@ import { Footer } from '@/components/Footer';
 import { CartDrawer } from '@/components/CartDrawer';
 import { FavoritesDrawer } from '@/components/FavoritesDrawer';
 import { MetaPixel } from '@/components/MetaPixel';
+import { TrafficSourceTracker } from '@/components/TrafficSourceTracker';
 import { ScrollRestorer } from '@/components/ScrollRestorer';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { WinterSnowfall } from '@/components/WinterAtmosphere';
@@ -60,6 +61,8 @@ export default function RootLayout({
         <Suspense fallback={null}>
           <MetaPixel />
         </Suspense>
+
+        <TrafficSourceTracker />
 
         <Suspense fallback={<div className="h-16 border-b border-border bg-background" />}>
           <Header />

@@ -7,6 +7,7 @@ import Link from 'next/link';
 import { useCartStore } from '@/lib/cart-store';
 import { Truck, ShieldCheck, ShoppingBag, Loader2, ArrowLeft } from 'lucide-react';
 import { NovaPoshtaDeliverySelect } from '@/components/NovaPoshtaDeliverySelect';
+import { readTrafficSource } from '@/components/TrafficSourceTracker';
 import {
   extractPhoneDigits,
   extractNationalDigits,
@@ -118,6 +119,7 @@ export function CheckoutForm() {
           slug: i.product.slug,
         })),
         totalAmount: getTotalAmount(),
+        trafficSource: readTrafficSource(),
       };
 
       const res = await fetch('/api/orders', {

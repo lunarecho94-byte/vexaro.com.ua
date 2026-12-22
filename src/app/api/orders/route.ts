@@ -4,6 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import { SITE_URL } from '@/lib/config';
 import { validateUkrainianPhone } from '@/lib/phone';
+import { describeTrafficSource, detectApp, sanitizeTrafficSource } from '@/lib/traffic-source';
 
 const orderSchema = z.object({
   customerName: z.string().min(2, 'Вкажіть ваше імʼя та прізвище'),
@@ -43,6 +44,8 @@ const orderSchema = z.object({
     })
   ).min(1, 'Кошик порожній'),
   totalAmount: z.number().positive(),
+  // Where the buyer came from (see src/lib/traffic-source.ts); never blocks an order.
+  trafficSource: z.unknown().optional(),
 });
 
 const ORDERS_FILE = process.env.ORDERS_FILE_PATH || path.join(process.cwd(), 'src', 'data', 'orders.json');
@@ -108,6 +111,7 @@ async function sendTelegramNotification(order: any) {
     `📍 <b>Місто:</b> ${esc(order.city)}\n` +
     `📦 <b>Нова Пошта:</b> ${esc(order.warehouse)}\n` +
     (order.comment ? `💬 <b>Коментар:</b> <i>${esc(order.comment)}</i>\n` : '') +
+    `📈 <b>Джерело:</b> ${esc(order.trafficSourceText || 'Прямий захід або не визначено')}\n` +
     `\n🛒 <b>Товари (${order.items.length}):</b>\n${itemsList}\n\n` +
     `💰 <b>РАЗОМ ДО СПЛАТИ:</b> <b>${order.totalAmount.toLocaleString('uk-UA')} ₴</b>\n` +
     `💳 <b>Спосіб оплати:</b> Накладений платіж (при отриманні)\n` +
@@ -142,9 +146,18 @@ export async function POST(req: NextRequest) {
     const validatedData = orderSchema.parse(body);
 
     const orderId = `VX-${Date.now().toString().slice(-6)}`;
+    const { trafficSource: rawTrafficSource, ...orderData } = validatedData;
+    // Fallback when the browser remembered nothing: an in-app browser at checkout still tells us the app.
+    const checkoutApp = detectApp(req.headers.get('user-agent'));
+    const trafficSource =
+      sanitizeTrafficSource(rawTrafficSource) ?? (checkoutApp ? { last: { app: checkoutApp } } : undefined);
+    const sourceInfo = describeTrafficSource(trafficSource);
     const orderRecord = {
       id: orderId,
-      ...validatedData,
+      ...orderData,
+      trafficSource,
+      trafficSourceLabel: sourceInfo.label,
+      trafficSourceText: sourceInfo.text,
       status: 'new',
       createdAt: new Date().toISOString(),
     };

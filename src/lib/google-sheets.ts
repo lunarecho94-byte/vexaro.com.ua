@@ -21,6 +21,7 @@ export interface SheetOrderPayload {
   items: OrderItemInput[];
   totalAmount: number;
   createdAt: string;
+  trafficSourceLabel?: string;
 }
 
 /**
@@ -75,6 +76,7 @@ export async function sendOrderToGoogleSheets(order: SheetOrderPayload): Promise
           id: order.id,
           createdAt: order.createdAt,
           source: 'Сайт (VEXARO)',
+          trafficSource: order.trafficSourceLabel || '',
           customerName: order.customerName,
           phone: order.phone,
           city: order.city,
