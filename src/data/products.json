@@ -1,5 +1,102 @@
 [
   {
+    "id": "265129",
+    "slug": "adidas-sl-72-rs-utility-yellow-bright-royal-core-white-1704tp",
+    "name": "Adidas SL 72 RS Utility Yellow / Bright Royal / Core White",
+    "brand": "Adidas",
+    "brandSlug": "adidas",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2680,
+    "oldPrice": 4467,
+    "costPrice": 2180,
+    "sku": "1704TP",
+    "material": "замш+шкіра",
+    "country": "Китай",
+    "sizes": [
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/2416532d-0f22-40e9-a75e-f1a6e6efc68e.jpg",
+      "https://easydrop.one/media/uploads/images/base/d61e9a42-9f87-4857-a7ef-dfb82f2e5b14.jpg",
+      "https://easydrop.one/media/uploads/images/base/90cb5970-1a34-4b4d-9713-094c69c5c10a.jpg",
+      "https://easydrop.one/media/uploads/images/base/c578648c-3a68-4fea-9b03-ad731ad87cac.jpg"
+    ],
+    "description": "Модель: Adidas SL 72 RS Utility Yellow / Bright Royal / Core White. Артикул: 1704TP. Матеріал: замш+шкіра. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Adidas SL 72 RS Utility Yellow / Bright Royal / Core White (арт. 1704TP) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Adidas SL 72 RS Utility Yellow / Bright Royal / Core White (арт. 1704TP) за 2680 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1797975993
+  },
+  {
     "id": "265123",
     "slug": "new-balance-9060-brown-ice-1703tp",
     "name": "New Balance 9060 Brown Ice",
@@ -1248,98 +1345,6 @@
     "seo": {
       "title": "Кросівки Nike P-6000 M TERMO Smoke Grey Black (арт. KS 2893) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Кросівки Nike P-6000 M TERMO Smoke Grey Black (арт. KS 2893) за 2850 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797945597
-  },
-  {
-    "id": "263468",
-    "slug": "new-balance-9060-termo-nb529",
-    "name": "New Balance 9060 (термо)",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2900,
-    "oldPrice": 4833,
-    "costPrice": 2400,
-    "sku": "NB529",
-    "material": "Шкіра, замша, вологостійкий текстиль, термоутеплювач, гума, піна, прошиті",
-    "country": "В'єтнам",
-    "sizes": [
-      "42",
-      "44",
-      "46"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": true
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/5e2d12ad-bcf2-4ee7-a6e7-fce6933870f3.jpeg"
-    ],
-    "description": "Модель: New Balance 9060 (термо). Артикул: NB529. Матеріал: Шкіра, замша, вологостійкий текстиль, термоутеплювач, гума, піна, прошиті. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 9060 (термо) (арт. NB529) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 9060 (термо) (арт. NB529) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797945597
   },
@@ -3068,7 +3073,6 @@
       "41",
       "42",
       "43",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -3115,7 +3119,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -9716,7 +9720,6 @@
       "37",
       "41",
       "42",
-      "43",
       "45"
     ],
     "sizeChart": [
@@ -9758,7 +9761,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -11342,7 +11345,6 @@
     "material": "Gore-Tex, шкіра",
     "country": "Китай",
     "sizes": [
-      "40",
       "41",
       "43",
       "44"
@@ -11371,7 +11373,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
@@ -31014,98 +31016,6 @@
     "seo": {
       "title": "Кросівки Nike ACG Mountain Fly 2 Low White (білі) (арт. KS 2413) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Кросівки Nike ACG Mountain Fly 2 Low White (білі) (арт. KS 2413) за 2750 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796741832
-  },
-  {
-    "id": "117188",
-    "slug": "nike-air-humara-36-1598",
-    "name": "Nike Air Humara",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 1500,
-    "oldPrice": 2500,
-    "costPrice": 1000,
-    "sku": "1598",
-    "material": "Текстиль / комбінований",
-    "country": "-",
-    "sizes": [
-      "40",
-      "41",
-      "42"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/b1e338c8-783e-45ef-babc-2701ba4757b4.jpg"
-    ],
-    "description": "Модель: Nike Air Humara. Артикул: 1598. Матеріал: Текстиль / комбінований. Сезон: Демісезон. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike Air Humara (арт. 1598) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Air Humara (арт. 1598) за 1500 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796741832
   },
@@ -77341,7 +77251,6 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
-      "42",
       "43",
       "44",
       "45"
@@ -77380,7 +77289,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -144090,9 +143999,9 @@
     "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2900,
-    "oldPrice": 4833,
-    "costPrice": 2400,
+    "price": 2700,
+    "oldPrice": 4500,
+    "costPrice": 2200,
     "sku": "2949",
     "material": "Текстиль, шкіра",
     "country": "В'єтнам",
@@ -144169,7 +144078,7 @@
     "description": "Модель: Nike SB Dunk Low \"Valentine’s Day\". Артикул: 2949. Матеріал: Текстиль, шкіра. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Nike SB Dunk Low \"Valentine’s Day\" (арт. 2949) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike SB Dunk Low \"Valentine’s Day\" (арт. 2949) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Nike SB Dunk Low \"Valentine’s Day\" (арт. 2949) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -243386,8 +243295,7 @@
       "41",
       "42",
       "43",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -243438,7 +243346,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
