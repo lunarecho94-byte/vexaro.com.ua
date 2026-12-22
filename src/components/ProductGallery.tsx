@@ -95,6 +95,18 @@ export function ProductGallery({ images, productName }: ProductGalleryProps) {
         onTouchStart={onTouchStart}
         onTouchEnd={onTouchEnd}
       >
+        {/* Blurred backdrop: fills the empty bands when the photo is not square
+            (same URL as the main image, so the browser loads it only once) */}
+        <Image
+          key={`bg-${currentImage}`}
+          src={currentImage}
+          alt=""
+          aria-hidden
+          fill
+          sizes="(max-width: 768px) 100vw, 50vw"
+          className="pointer-events-none scale-110 object-cover object-center blur-2xl opacity-60"
+        />
+        {/* Main photo: always shown whole and centred, never cropped */}
         <Image
           key={currentImage}
           src={currentImage}
@@ -102,7 +114,7 @@ export function ProductGallery({ images, productName }: ProductGalleryProps) {
           fill
           priority
           sizes="(max-width: 768px) 100vw, 50vw"
-          className="object-cover object-center cursor-zoom-in transition-transform duration-300 group-hover:scale-[1.02]"
+          className="object-contain object-center cursor-zoom-in transition-transform duration-300 group-hover:scale-[1.02]"
           onClick={() => setIsLightboxOpen(true)}
           onError={() => handleImageError(currentImage)}
         />
