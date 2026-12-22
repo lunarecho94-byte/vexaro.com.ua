@@ -23,6 +23,9 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from collections import defaultdict, Counter
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import supplier_index  # noqa: E402
+
 PROJECT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC_DATA_DIR = os.path.join(PROJECT_DIR, 'src', 'data')
 LOCAL_FEED_DIR = os.path.join(PROJECT_DIR, 'data')
@@ -51,6 +54,12 @@ EXPORT_URL = EXPORT_URLS[0] if EXPORT_URLS else ''
 # catalog is intentionally NOT added to the store (owner decision 2026-12-16).
 CURATED_STOCK_FEED_URL = "https://easydrop.one/prom-export?key=02227787063390&pid=86764974149158"
 CURATED_STOCK_FILE = os.path.join(LOCAL_FEED_DIR, 'easydrop_curated_stock.xml')
+# Everest|Drop key of CURATED_STOCK_FEED_URL and the category its curated products sit in
+# (EasyDrop page /catalog-view/33339/18586/).
+CURATED_SUPPLIER_KEY = "02227787063390"
+CURATED_SUPPLIER_CATEGORY = "18586"
+# Which supplier + category each product comes from (for the "open in EasyDrop" order link).
+SUPPLIER_INDEX_FILE = os.path.join(SRC_DATA_DIR, 'supplier-index.json')
 EASYDROP_SIZE_CM = {'36': '22.5', '37': '23.5', '38': '24.0', '39': '25.0', '40': '25.5', '41': '26.0',
                     '42': '26.5', '43': '27.5', '44': '28.0', '45': '29.0', '46': '29.5'}
 
@@ -553,6 +562,74 @@ def refresh_curated_from_stock_feed():
             for s in run
         ]
         print(f"Curated {cp['sku']}: sizes {avail}, price {cp.get('price')}")
+
+def refresh_supplier_index(groups, allow_download):
+    """Record supplier key + category for every product (src/data/supplier-index.json).
+
+    Per-supplier feeds are downloaded only when some product of the combined feed has no
+    known supplier yet (new arrivals), so most runs download nothing extra. Failures only
+    leave those products without a supplier (the order link then falls back to a search).
+    """
+    try:
+        index = supplier_index.load_index(SUPPLIER_INDEX_FILE)
+        current = {}
+        for gid, items in groups.items():
+            if gid:
+                current[str(gid)] = (items[0].findtext('categoryId') or '').strip()
+        for cp in CURATED_PRODUCTS:
+            current.setdefault(str(cp['id']), '')
+
+        key_scans = {}
+        curated_scan = {}
+        if os.path.exists(CURATED_STOCK_FILE):
+            try:
+                curated_scan = supplier_index.scan_feed(CURATED_STOCK_FILE)
+            except Exception as e:
+                print(f"Supplier index: curated feed unreadable: {e}")
+        key_scans[CURATED_SUPPLIER_KEY] = {
+            str(cp['id']): curated_scan.get(str(cp['id'])) or CURATED_SUPPLIER_CATEGORY
+            for cp in CURATED_PRODUCTS
+        }
+
+        combined_gids = [g for g in current if g not in key_scans[CURATED_SUPPLIER_KEY]]
+        missing = supplier_index.missing_gids(index, combined_gids)
+        # Products that no supplier feed listed last time are not worth 10 downloads every run.
+        unresolved = set(index.get('unresolved', []))
+        new_missing = [g for g in missing if g not in unresolved]
+        print(f"Supplier index: {len(combined_gids) - len(missing)} known, {len(missing)} without supplier "
+              f"({len(new_missing)} new)")
+        scanned_all = False
+        if new_missing and allow_download and EXPORT_URLS:
+            scanned_all = True
+            os.makedirs(LOCAL_FEED_DIR, exist_ok=True)
+            for key in supplier_index.feed_keys(EXPORT_URLS[0]):
+                path = os.path.join(LOCAL_FEED_DIR, f'easydrop_key_{key}.xml')
+                try:
+                    supplier_index.download(supplier_index.single_key_url(EXPORT_URLS[0], key), path)
+                    scan = supplier_index.scan_feed(path)
+                    key_scans[key] = scan
+                    sample = next(iter(scan), '')
+                    print(f"Supplier index: key {key}: {len(scan)} products, "
+                          f"feed '{supplier_index.feed_header(path)}', sample id {sample}")
+                except Exception as e:
+                    scanned_all = False
+                    print(f"Supplier index: key {key} failed: {e}")
+                finally:
+                    if os.path.exists(path):
+                        os.remove(path)
+
+        supplier_index.update_index(index, current, key_scans)
+        still = supplier_index.missing_gids(index, combined_gids)
+        if scanned_all:
+            index['unresolved'] = sorted(still)
+        else:
+            index['unresolved'] = sorted(g for g in unresolved if g in set(still))
+        os.makedirs(SRC_DATA_DIR, exist_ok=True)
+        supplier_index.save_index(SUPPLIER_INDEX_FILE, index)
+        print(f"Supplier index saved: {len(index['products'])} products, {len(still)} without supplier")
+    except Exception as e:
+        print(f"WARNING: supplier index not updated: {e}")
+
 
 def download_export_feed():
     os.makedirs(LOCAL_FEED_DIR, exist_ok=True)
@@ -1177,6 +1254,7 @@ def main():
                 raise RuntimeError(f"Critical failure: primary feed file {feed_file} could not be parsed: {e}")
 
     print(f"Total raw groups: {len(groups)}")
+    refresh_supplier_index(groups, '--download' in sys.argv)
 
     products = []
     brand_map = {}

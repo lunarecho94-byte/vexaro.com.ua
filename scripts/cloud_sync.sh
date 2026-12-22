@@ -38,6 +38,7 @@ python3 -u scripts/sync_catalog.py --download
 if [ -n "$(git status --porcelain src/data/)" ]; then
     echo "Catalog changed, publishing to main (triggers Railway redeploy)..."
     git add src/data/products.json src/data/meta.json
+    if [ -f src/data/supplier-index.json ]; then git add src/data/supplier-index.json; fi
     git commit -m "Auto-sync footwear catalog [$TS]"
     push_with_retry "$PROJECT_DIR" main
 else

@@ -1,0 +1,8 @@
+{
+  "_comment": "EasyDrop supplier id for each prom-export key (supplier id = first number in /catalog-view/<id>/<category>/). Used for the 'open in EasyDrop' link in order notifications.",
+  "suppliers": {
+    "30816448450308": { "id": 876, "name": "КРОСИ.UA" },
+    "11341144510008": { "id": 2967, "name": "MARVEL" },
+    "02227787063390": { "id": 33339, "name": "Everest|Drop" }
+  }
+}

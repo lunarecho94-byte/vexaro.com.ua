@@ -4,6 +4,7 @@ import fs from 'fs';
 import path from 'path';
 import { SITE_URL } from '@/lib/config';
 import { validateUkrainianPhone } from '@/lib/phone';
+import { easydropProductUrl } from '@/lib/easydrop-link';
 import { describeTrafficSource, detectApp, sanitizeTrafficSource } from '@/lib/traffic-source';
 
 const orderSchema = z.object({
@@ -94,8 +95,7 @@ async function sendTelegramNotification(order: any) {
     .map((i: any) => {
       const productUrl = i.slug ? `${SITE_URL}/product/${encodeURIComponent(i.slug)}` : null;
       const title = productUrl ? `<a href="${productUrl}">${esc(i.name)}</a>` : `<b>${esc(i.name)}</b>`;
-      const art = encodeURIComponent(i.sku.trim());
-      const supplierUrl = `https://easydrop.one/catalog-view/923/10734/?search=${art}&item-text=${art}&tags=`;
+      const supplierUrl = easydropProductUrl(i.id, i.sku);
       return `• ${title}\n  Розмір: <b>${esc(i.size)}</b> | Арт: <code>${esc(i.sku)}</code> | К-сть: ${i.quantity} шт. | <b>${i.price.toLocaleString('uk-UA')} ₴</b>\n  🏷 Постачальник: <a href="${esc(supplierUrl)}">відкрити в EasyDrop</a>`;
     })
     .join('\n\n');
