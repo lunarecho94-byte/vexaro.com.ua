@@ -154,6 +154,39 @@ def product_url(prod):
     q = urllib.parse.urlencode({'utm_source': 'telegram', 'utm_medium': 'channel', 'utm_campaign': 'autopost'})
     return f"{SITE_URL}/product/{urllib.parse.quote(slug)}?{q}"
 
+# A catalog push redeploys the site on Railway, which takes a minute or more.
+# Until the new version is live, a new product's page is a 404, so a post made
+# right after the push sends buyers to a missing page. Wait until it is live.
+LIVE_WAIT_SECONDS = int(os.environ.get("LIVE_WAIT_SECONDS", "600"))
+LIVE_POLL_SECONDS = 20
+
+def is_live_on_site(prod):
+    """True when the product's own page on the live site opens and shows this product."""
+    slug = prod.get('slug', '')
+    if not slug:
+        return False
+    url = f"{SITE_URL}/product/{urllib.parse.quote(slug)}?live_check={int(time.time())}"
+    try:
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (VEXARO autopost check)', 'Cache-Control': 'no-cache'})
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            if resp.status != 200:
+                return False
+            html = resp.read().decode('utf-8', errors='ignore')
+    except Exception:
+        return False
+    sku = str(prod.get('sku') or '').strip()
+    return (sku and sku in html) or slug in html
+
+def wait_until_live(prod, deadline):
+    """Polls the live product page until it opens or the shared deadline passes."""
+    while True:
+        if is_live_on_site(prod):
+            return True
+        if time.time() >= deadline:
+            return False
+        log(f"  … {prod.get('name')} is not on the live site yet (redeploy in progress?), checking again in {LIVE_POLL_SECONDS}s")
+        time.sleep(LIVE_POLL_SECONDS)
+
 def check_recent_channel_for_product(prod):
     """Verifies whether product was posted in the latest channel messages."""
     url = f"https://t.me/s/{CHANNEL_ID.lstrip('@')}"
@@ -276,12 +309,17 @@ def sync_new_products(limit=3):
     log(f"Publishing {len(to_post)} strictly unique products (limit={limit})...")
     
     success = 0
+    deadline = time.time() + LIVE_WAIT_SECONDS
     for idx, p in enumerate(to_post, 1):
         sku = p.get('sku')
         name = p.get('name')
         if check_recent_channel_for_product(p):
             log(f"[{idx}/{len(to_post)}] Skipping {name} (art. {sku}): already present in recent channel posts!")
             record_posted(p, history)
+            continue
+        if not wait_until_live(p, deadline):
+            # Not recorded as posted, so the next run tries it again
+            log(f"[{idx}/{len(to_post)}] Postponing {name} (art. {sku}): its page is not on the live site yet")
             continue
         log(f"[{idx}/{len(to_post)}] Publishing {name} (art. {sku})...")
         ok = send_product(p)
