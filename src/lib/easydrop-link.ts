@@ -9,7 +9,7 @@ import path from 'path';
  * (the product id is EasyDrop's group id, the same as our product id).
  * The catalog sync records supplier key + category per product in src/data/supplier-index.json;
  * supplier ids per key are kept in src/data/easydrop-suppliers.json.
- * When either is unknown, fall back to EasyDrop's search across all suppliers by article.
+ * When either is unknown, fall back to EasyDrop's catalog search across all suppliers by article.
  */
 
 export interface SupplierIndex {
@@ -22,6 +22,19 @@ export interface SupplierIds {
 
 const EASYDROP = 'https://easydrop.one';
 
+// The Prom export writes category ids as this account's prefix + the EasyDrop category id
+// (feed 1740596410804 = page category 10804, checked on easydrop.one 2026-12-22).
+const FEED_CATEGORY_PREFIX = '17405964';
+
+export function easydropCategory(feedCategory: string | undefined): string | undefined {
+  const c = String(feedCategory || '').trim();
+  if (!/^\d+$/.test(c)) return undefined;
+  if (c.startsWith(FEED_CATEGORY_PREFIX) && c.length > FEED_CATEGORY_PREFIX.length) {
+    return c.slice(FEED_CATEGORY_PREFIX.length);
+  }
+  return c;
+}
+
 export function buildEasydropUrl(
   productId: string | undefined,
   sku: string | undefined,
@@ -31,12 +44,13 @@ export function buildEasydropUrl(
   const pid = String(productId || '').trim();
   const entry = pid ? index?.products?.[pid] : undefined;
   const supplierId = entry?.k ? ids?.suppliers?.[entry.k]?.id : undefined;
-  const category = entry?.c;
-  if (pid && supplierId && category && /^\d+$/.test(String(supplierId)) && /^\d+$/.test(category)) {
+  const category = easydropCategory(entry?.c);
+  if (pid && supplierId && category && /^\d+$/.test(String(supplierId))) {
     return `${EASYDROP}/catalog-view/${supplierId}/${category}/?search=${encodeURIComponent(pid)}`;
   }
+  // Catalog search across all suppliers; finds products by article and shows whose they are.
   const query = String(sku || '').trim() || pid;
-  return `${EASYDROP}/catalog-search?page=1&search=${encodeURIComponent(query)}`;
+  return `${EASYDROP}/catalog/0/?item-text=${encodeURIComponent(query)}&tags=`;
 }
 
 function readJson<T>(file: string): T | null {

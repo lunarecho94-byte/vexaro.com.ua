@@ -1,8 +1,16 @@
 {
-  "_comment": "EasyDrop supplier id for each prom-export key (supplier id = first number in /catalog-view/<id>/<category>/). Used for the 'open in EasyDrop' link in order notifications.",
+  "_comment": "EasyDrop supplier id for each prom-export key (supplier id = first number in /catalog-view/<id>/<category>/). Checked in the EasyDrop cabinet 2026-12-22. Used for the 'open in EasyDrop' link in order notifications. Add a line when a new supplier key is added to scripts/sync_catalog.py.",
   "suppliers": {
     "30816448450308": { "id": 876, "name": "КРОСИ.UA" },
+    "12333849528094": { "id": 923, "name": "Bearka Drop" },
+    "70419283037987": { "id": 1052, "name": "INTER DROP" },
     "11341144510008": { "id": 2967, "name": "MARVEL" },
+    "64017479183198": { "id": 4393, "name": "Dobronravov Drop" },
+    "05766417715725": { "id": 7844, "name": "DropBox_Ua" },
+    "33422967305889": { "id": 20036, "name": "Gepard Drop" },
+    "20169905339896": { "id": 15608, "name": "Drop24.UA" },
+    "42147462915546": { "id": 40642, "name": "FAVs DROP" },
+    "44303097809616": { "id": 24440, "name": "BOUNTY DROP" },
     "02227787063390": { "id": 33339, "name": "Everest|Drop" }
   }
 }
