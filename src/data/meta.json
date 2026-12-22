@@ -1,15 +1,15 @@
 {
-  "total": 3222,
+  "total": 3225,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1186
+      "count": 1188
     },
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 743
+      "count": 744
     },
     {
       "name": "Adidas",
@@ -24,7 +24,7 @@
     {
       "name": "Salomon",
       "slug": "salomon",
-      "count": 69
+      "count": 70
     },
     {
       "name": "Інші бренди",
@@ -54,7 +54,7 @@
     {
       "name": "Air Jordan",
       "slug": "jordan",
-      "count": 44
+      "count": 43
     },
     {
       "name": "Off-White",
@@ -186,14 +186,14 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3222
+      "count": 3225
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1642
+      "count": 1645
     },
     {
       "name": "Жіночі",
@@ -210,7 +210,7 @@
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 3007
+      "count": 3010
     },
     {
       "name": "Зима",
