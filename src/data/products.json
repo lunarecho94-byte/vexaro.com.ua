@@ -22649,9 +22649,7 @@
       "36",
       "37",
       "38",
-      "39",
-      "40",
-      "42"
+      "39"
     ],
     "sizeChart": [
       {
@@ -22677,17 +22675,12 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
         "cm": "26.0",
         "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
       }
     ],
     "inStock": true,
