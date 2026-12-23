@@ -1723,7 +1723,6 @@
       "38",
       "39",
       "40",
-      "41",
       "42",
       "43",
       "44",
@@ -1758,7 +1757,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -2571,98 +2570,6 @@
     "addedAt": 1797945597
   },
   {
-    "id": "261701",
-    "slug": "the-north-face-glenclyffe-low-black-gore-tex-dtnf01",
-    "name": "The North Face Glenclyffe Low Black Gore-Tex",
-    "brand": "The North Face",
-    "brandSlug": "tnf",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3600,
-    "oldPrice": 6000,
-    "costPrice": 3100,
-    "sku": "#DTNF01",
-    "material": "Текстиль, мембрана, гума",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "43",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/fd4fa917-cf29-4719-beee-59519fa1e581.jpeg"
-    ],
-    "description": "Модель: The North Face Glenclyffe Low Black Gore-Tex. Артикул: #DTNF01. Матеріал: Текстиль, мембрана, гума. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "The North Face Glenclyffe Low Black Gore-Tex (арт. #DTNF01) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте The North Face Glenclyffe Low Black Gore-Tex (арт. #DTNF01) за 3600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797945597
-  },
-  {
     "id": "260894",
     "slug": "new-balance-574-grey-gore-tex-khutro-1137",
     "name": "New Balance 574 Grey Gore Tex, хутро",
@@ -3419,98 +3326,6 @@
     "seo": {
       "title": "Adidas Spezial Grey (арт. 0841) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Adidas Spezial Grey (арт. 0841) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797939505
-  },
-  {
-    "id": "210825",
-    "slug": "asics-gel-pickax-2865",
-    "name": "Asics Gel-Pickax",
-    "brand": "Asics",
-    "brandSlug": "asics",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3100,
-    "oldPrice": 5167,
-    "costPrice": 2600,
-    "sku": "2865",
-    "material": "Текстиль, замша",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "42"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/1045190f-43e6-40cb-9e92-9608772cf391.jpg"
-    ],
-    "description": "Модель: Asics Gel-Pickax. Артикул: 2865. Матеріал: Текстиль, замша. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Asics Gel-Pickax (арт. 2865) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Asics Gel-Pickax (арт. 2865) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797939505
   },
@@ -4952,7 +4767,6 @@
       "41",
       "42",
       "43",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -4999,7 +4813,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -10656,7 +10470,6 @@
     "sizes": [
       "37",
       "41",
-      "42",
       "45"
     ],
     "sizeChart": [
@@ -10693,7 +10506,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -13775,8 +13588,7 @@
     "sizes": [
       "41",
       "42",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -13827,7 +13639,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -61422,7 +61234,8 @@
       "42",
       "43",
       "44",
-      "45"
+      "45",
+      "46"
     ],
     "sizeChart": [
       {
@@ -61478,7 +61291,7 @@
       {
         "size": "46",
         "cm": "29.5",
-        "available": false
+        "available": true
       }
     ],
     "inStock": true,
@@ -149932,7 +149745,6 @@
       "38",
       "39",
       "40",
-      "41",
       "42"
     ],
     "sizeChart": [
@@ -149964,7 +149776,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -229063,7 +228875,6 @@
     "sizes": [
       "36",
       "37",
-      "43",
       "44"
     ],
     "sizeChart": [
@@ -229105,7 +228916,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -246556,7 +246367,6 @@
     "country": "В'єтнам",
     "sizes": [
       "36",
-      "39",
       "41",
       "42"
     ],
@@ -246579,7 +246389,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
@@ -267941,8 +267751,7 @@
       "40",
       "41",
       "42",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -267993,7 +267802,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
