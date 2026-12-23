@@ -1,10 +1,10 @@
 {
-  "total": 3225,
+  "total": 3224,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1189
+      "count": 1191
     },
     {
       "name": "New Balance",
@@ -44,7 +44,7 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 54
+      "count": 52
     },
     {
       "name": "Balenciaga",
@@ -92,13 +92,13 @@
       "count": 13
     },
     {
-      "name": "The North Face",
-      "slug": "tnf",
-      "count": 13
-    },
-    {
       "name": "Reebok",
       "slug": "reebok",
+      "count": 12
+    },
+    {
+      "name": "The North Face",
+      "slug": "tnf",
       "count": 12
     },
     {
@@ -186,7 +186,7 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3225
+      "count": 3224
     }
   ],
   "genders": [
@@ -198,7 +198,7 @@
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 980
+      "count": 979
     },
     {
       "name": "Унісекс",
@@ -210,12 +210,12 @@
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 3012
+      "count": 3013
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 213
+      "count": 211
     }
   ],
   "sizes": [
