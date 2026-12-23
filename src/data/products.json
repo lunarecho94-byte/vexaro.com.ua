@@ -40927,98 +40927,6 @@
     "addedAt": 1796221990
   },
   {
-    "id": "150504",
-    "slug": "nike-air-max-tn-x-cordura-36-2018",
-    "name": "Nike Air Max Tn x Cordura",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2750,
-    "oldPrice": 4583,
-    "costPrice": 2250,
-    "sku": "2018",
-    "material": "Текстиль , Кожа",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "42",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/ca2932a4-2b69-4ba5-b2b6-8dedbb1f0ec1.jpeg"
-    ],
-    "description": "Модель: Nike Air Max Tn x Cordura. Артикул: 2018. Матеріал: Текстиль , Кожа. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike Air Max Tn x Cordura (арт. 2018) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Air Max Tn x Cordura (арт. 2018) за 2750 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1796221990
-  },
-  {
     "id": "57539",
     "slug": "adidas-niteball-fioletovi-36-ks1728",
     "name": "Adidas Niteball (фіолетові)",
@@ -68921,7 +68829,6 @@
     "material": "Натуральна замша, натуральне хутро",
     "country": "В'єтнам",
     "sizes": [
-      "36",
       "37",
       "38",
       "39",
@@ -68931,11 +68838,6 @@
       "45"
     ],
     "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": true
-      },
       {
         "size": "37",
         "cm": "23.5",
@@ -68998,7 +68900,6 @@
         "oldPrice": 7833,
         "costPrice": 4200,
         "sizes": [
-          "36",
           "37",
           "38",
           "39",
@@ -69009,7 +68910,7 @@
           {
             "size": "36",
             "cm": "22.5",
-            "available": true
+            "available": false
           },
           {
             "size": "37",
@@ -77248,6 +77149,7 @@
     "material": "Кожа , Текстиль",
     "country": "В'єтнам",
     "sizes": [
+      "40",
       "41",
       "43",
       "44",
@@ -77277,7 +77179,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": false
+        "available": true
       },
       {
         "size": "41",
@@ -304340,103 +304242,6 @@
     "seo": {
       "title": "UGG Classic Short Black (арт. UG046) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте UGG Classic Short Black (арт. UG046) за 1400 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "10401",
-    "slug": "ugg-classic-tall-ii-boot-dark-brown-35-ug043",
-    "name": "UGG Classic Tall II Boot Dark Brown",
-    "brand": "UGG",
-    "brandSlug": "ugg",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "women",
-    "genderName": "Жіночі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 1400,
-    "oldPrice": 2333,
-    "costPrice": 900,
-    "sku": "UG043",
-    "material": "Замша/ Штучне хутро",
-    "country": "Австралия",
-    "sizes": [
-      "36",
-      "37",
-      "41"
-    ],
-    "sizeChart": [
-      {
-        "size": "35",
-        "cm": "22.0",
-        "available": false
-      },
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": true
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": true
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/item_876/4be83782-e25b-4767-8573-361c88886778.webp"
-    ],
-    "description": "Модель: UGG Classic Tall II Boot Dark Brown. Артикул: UG043. Матеріал: Замша/ Штучне хутро. Сезон: Зима. Виробництво: Австралия. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "UGG Classic Tall II Boot Dark Brown (арт. UG043) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте UGG Classic Tall II Boot Dark Brown (арт. UG043) за 1400 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
