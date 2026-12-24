@@ -227,9 +227,9 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
         {/* Content Info */}
         <div className="flex flex-col p-3.5 flex-1 justify-between">
           <div>
-            <div className="flex items-center justify-between text-xs text-muted mb-1">
-              <span className="font-semibold uppercase tracking-wider">{product.brand}</span>
-              <span className="font-mono text-[11px]">арт. {currentSku}</span>
+            <div className="flex flex-col gap-0.5 md:flex-row md:items-center md:justify-between md:gap-2 text-xs text-muted mb-1 min-w-0">
+              <span className="font-semibold uppercase tracking-wider truncate min-w-0">{product.brand}</span>
+              <span className="font-mono text-[11px] whitespace-nowrap shrink-0">арт. {currentSku}</span>
             </div>
 
             <h3 className="line-clamp-2 text-sm font-semibold text-foreground group-hover:text-primary transition-colors leading-snug">
