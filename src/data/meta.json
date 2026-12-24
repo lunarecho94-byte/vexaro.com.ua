@@ -1,5 +1,5 @@
 {
-  "total": 3233,
+  "total": 3234,
   "brands": [
     {
       "name": "Nike",
@@ -69,7 +69,7 @@
     {
       "name": "Puma",
       "slug": "puma",
-      "count": 21
+      "count": 22
     },
     {
       "name": "Vans",
@@ -186,19 +186,19 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3233
+      "count": 3234
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1653
+      "count": 1652
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 982
+      "count": 984
     },
     {
       "name": "Унісекс",
@@ -210,7 +210,7 @@
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 3017
+      "count": 3018
     },
     {
       "name": "Зима",
