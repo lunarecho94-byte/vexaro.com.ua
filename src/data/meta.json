@@ -1,10 +1,10 @@
 {
-  "total": 3214,
+  "total": 3226,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1187
+      "count": 1192
     },
     {
       "name": "New Balance",
@@ -24,7 +24,7 @@
     {
       "name": "Salomon",
       "slug": "salomon",
-      "count": 70
+      "count": 73
     },
     {
       "name": "Інші бренди",
@@ -77,14 +77,14 @@
       "count": 21
     },
     {
-      "name": "Dior",
-      "slug": "dior",
-      "count": 17
-    },
-    {
       "name": "Lacoste",
       "slug": "lacoste",
-      "count": 17
+      "count": 20
+    },
+    {
+      "name": "Dior",
+      "slug": "dior",
+      "count": 18
     },
     {
       "name": "Loro Piana",
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3214
+      "count": 3226
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1636
+      "count": 1647
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 978
+      "count": 980
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 600
+      "count": 599
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 3007
+      "count": 3015
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 207
+      "count": 211
     }
   ],
   "sizes": [
