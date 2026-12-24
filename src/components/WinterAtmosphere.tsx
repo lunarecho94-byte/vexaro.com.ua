@@ -1,279 +1,110 @@
 'use client';
 
-import React, { useEffect, useRef } from 'react';
+import React from 'react';
 
-interface Flake {
-  x: number;
-  y: number;
-  r: number;
-  vy: number;
-  vx: number;
-  swayAmp: number;
-  swayFreq: number;
-  phase: number;
-  rot: number;
-  rotSpeed: number;
-  alpha: number;
-  kind: 'dot' | 'crystal' | 'sparkle';
-  tint: string;
-}
+/*
+ * Snowfall is pure CSS: small composited elements that fall over the page.
+ * A full-screen <canvas> redrawn every frame was used before, and iOS Safari
+ * smeared its pixels into long blue/orange streaks across the header and the
+ * catalog (Dec 2026). Small CSS layers do not have that problem.
+ */
+type FlakeKind = 'crystal' | 'star' | 'dot' | 'sparkle';
 
-const SPARKLE_TINTS = [
-  'rgba(245, 158, 11, ', // rich New Year gold
-  'rgba(16, 185, 129, ', // VEXARO emerald
-  'rgba(14, 165, 233, ', // frosty sky blue
-  'rgba(244, 63, 94, ',  // holiday ruby
-];
-
-// Hardware-accelerated CSS fallback crystals so animations remain crisp on every phone & WebView
-const CSS_FLAKES: Array<{
+interface CssFlake {
   left: string;
   size: number;
   dur: string;
   delay: string;
   drift: string;
+  kind: FlakeKind;
   color: string;
-  glyph: string;
-}> = [
-  { left: '6%', size: 13, dur: '10s', delay: '-2s', drift: '18px', color: '#0ea5e9', glyph: '❄' },
-  { left: '16%', size: 10, dur: '12.5s', delay: '-6s', drift: '-16px', color: '#f59e0b', glyph: '✦' },
-  { left: '27%', size: 15, dur: '11.5s', delay: '-4s', drift: '22px', color: '#38bdf8', glyph: '❄' },
-  { left: '39%', size: 11, dur: '9.5s', delay: '-7s', drift: '-20px', color: '#10b981', glyph: '✦' },
-  { left: '51%', size: 14, dur: '13s', delay: '-1s', drift: '16px', color: '#0284c7', glyph: '❅' },
-  { left: '63%', size: 10, dur: '10.5s', delay: '-5s', drift: '-18px', color: '#f43f5e', glyph: '✦' },
-  { left: '74%', size: 15, dur: '12s', delay: '-8.5s', drift: '24px', color: '#0ea5e9', glyph: '❄' },
-  { left: '85%', size: 11, dur: '11s', delay: '-3s', drift: '-22px', color: '#f59e0b', glyph: '✦' },
-  { left: '93%', size: 13, dur: '10.2s', delay: '-6.5s', drift: '14px', color: '#38bdf8', glyph: '❅' },
+  /** Shown on phones too; the rest appear from the sm breakpoint up. */
+  mobile: boolean;
+}
+
+const FLAKES: CssFlake[] = [
+  { left: '4%', size: 13, dur: '10s', delay: '-2s', drift: '18px', kind: 'crystal', color: '#0ea5e9', mobile: true },
+  { left: '9%', size: 5, dur: '9s', delay: '-5.5s', drift: '-12px', kind: 'dot', color: '#38bdf8', mobile: true },
+  { left: '14%', size: 10, dur: '12.5s', delay: '-6s', drift: '-16px', kind: 'star', color: '#f59e0b', mobile: true },
+  { left: '19%', size: 4, dur: '8.5s', delay: '-1.5s', drift: '14px', kind: 'dot', color: '#38bdf8', mobile: false },
+  { left: '24%', size: 15, dur: '11.5s', delay: '-4s', drift: '22px', kind: 'crystal', color: '#38bdf8', mobile: true },
+  { left: '30%', size: 4, dur: '10.5s', delay: '-8s', drift: '-10px', kind: 'sparkle', color: '#f43f5e', mobile: true },
+  { left: '35%', size: 6, dur: '9.8s', delay: '-3.2s', drift: '16px', kind: 'dot', color: '#38bdf8', mobile: true },
+  { left: '40%', size: 11, dur: '9.5s', delay: '-7s', drift: '-20px', kind: 'star', color: '#10b981', mobile: false },
+  { left: '46%', size: 5, dur: '11s', delay: '-9.5s', drift: '12px', kind: 'dot', color: '#38bdf8', mobile: true },
+  { left: '51%', size: 14, dur: '13s', delay: '-1s', drift: '16px', kind: 'crystal', color: '#0284c7', mobile: true },
+  { left: '57%', size: 4, dur: '8.8s', delay: '-4.4s', drift: '-14px', kind: 'sparkle', color: '#f59e0b', mobile: false },
+  { left: '62%', size: 10, dur: '10.5s', delay: '-5s', drift: '-18px', kind: 'star', color: '#f43f5e', mobile: true },
+  { left: '67%', size: 5, dur: '9.2s', delay: '-7.7s', drift: '10px', kind: 'dot', color: '#38bdf8', mobile: true },
+  { left: '72%', size: 15, dur: '12s', delay: '-8.5s', drift: '24px', kind: 'crystal', color: '#0ea5e9', mobile: false },
+  { left: '77%', size: 4, dur: '10.8s', delay: '-2.6s', drift: '-12px', kind: 'sparkle', color: '#10b981', mobile: true },
+  { left: '82%', size: 6, dur: '9.6s', delay: '-6.8s', drift: '14px', kind: 'dot', color: '#38bdf8', mobile: true },
+  { left: '86%', size: 11, dur: '11s', delay: '-3s', drift: '-22px', kind: 'star', color: '#f59e0b', mobile: true },
+  { left: '91%', size: 4, dur: '8.6s', delay: '-9s', drift: '-10px', kind: 'dot', color: '#38bdf8', mobile: false },
+  { left: '95%', size: 13, dur: '10.2s', delay: '-6.5s', drift: '14px', kind: 'crystal', color: '#38bdf8', mobile: true },
 ];
 
-function createFlake(width: number, height: number, randomY: boolean): Flake {
-  const roll = Math.random();
-  const kind: Flake['kind'] =
-    roll < 0.22 ? 'crystal' : roll < 0.34 ? 'sparkle' : 'dot';
+const GLYPHS: Record<'crystal' | 'star', string> = { crystal: '❄', star: '✦' };
 
-  const depth = 0.45 + Math.random() * 0.55;
-  const r =
-    kind === 'crystal'
-      ? 4.8 + Math.random() * 4.4
-      : kind === 'sparkle'
-      ? 2.2 + Math.random() * 2.2
-      : 1.8 + depth * 3.0;
+function flakeStyle(flake: CssFlake): React.CSSProperties {
+  const base = {
+    left: flake.left,
+    '--snow-dur': flake.dur,
+    '--snow-delay': flake.delay,
+    '--snow-drift': flake.drift,
+  } as React.CSSProperties;
 
+  if (flake.kind === 'crystal' || flake.kind === 'star') {
+    return {
+      ...base,
+      fontSize: `${flake.size}px`,
+      lineHeight: 1,
+      color: flake.color,
+      textShadow: '0 0 6px rgba(14, 165, 233, 0.35)',
+    };
+  }
+
+  if (flake.kind === 'sparkle') {
+    return {
+      ...base,
+      width: `${flake.size}px`,
+      height: `${flake.size}px`,
+      borderRadius: '9999px',
+      background: flake.color,
+      boxShadow: `0 0 6px ${flake.color}`,
+    };
+  }
+
+  // Snow dot: bright white centre with an icy blue ring so it stays visible on white cards
   return {
-    x: Math.random() * width,
-    y: randomY ? Math.random() * height : -16 - Math.random() * 24,
-    r,
-    vy: (0.55 + depth * 0.95) * (kind === 'crystal' ? 0.85 : 1),
-    vx: (Math.random() - 0.5) * 0.28,
-    swayAmp: 0.25 + Math.random() * 0.65,
-    swayFreq: 0.008 + Math.random() * 0.012,
-    phase: Math.random() * Math.PI * 2,
-    rot: Math.random() * Math.PI * 2,
-    rotSpeed: (Math.random() - 0.5) * 0.02,
-    alpha: kind === 'sparkle' ? 0.65 + Math.random() * 0.3 : 0.55 + depth * 0.35,
-    kind,
-    tint: SPARKLE_TINTS[Math.floor(Math.random() * SPARKLE_TINTS.length)],
+    ...base,
+    width: `${flake.size}px`,
+    height: `${flake.size}px`,
+    borderRadius: '9999px',
+    background: 'rgba(255, 255, 255, 0.95)',
+    boxShadow: '0 0 0 1px rgba(56, 189, 248, 0.45), 0 0 4px rgba(56, 189, 248, 0.4)',
   };
 }
 
-function drawCrystal(ctx: CanvasRenderingContext2D, flake: Flake) {
-  ctx.save();
-  ctx.translate(flake.x, flake.y);
-  ctx.rotate(flake.rot);
-  ctx.strokeStyle = `rgba(2, 132, 199, ${Math.min(0.88, flake.alpha * 0.85)})`;
-  ctx.fillStyle = `rgba(255, 255, 255, ${Math.min(1, flake.alpha + 0.15)})`;
-  ctx.lineWidth = 1.3;
-  ctx.lineCap = 'round';
-
-  const r = flake.r;
-  for (let i = 0; i < 6; i++) {
-    ctx.rotate(Math.PI / 3);
-    ctx.beginPath();
-    ctx.moveTo(0, 0);
-    ctx.lineTo(0, -r);
-    ctx.stroke();
-
-    ctx.beginPath();
-    ctx.moveTo(0, -r * 0.56);
-    ctx.lineTo(-r * 0.28, -r * 0.8);
-    ctx.moveTo(0, -r * 0.56);
-    ctx.lineTo(r * 0.28, -r * 0.8);
-    ctx.stroke();
-  }
-
-  ctx.beginPath();
-  ctx.arc(0, 0, r * 0.24, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.restore();
-}
-
 /**
- * Full-viewport winter snowfall & festive bokeh overlay.
- * Combines a DPR-aware canvas with hardware-composited CSS flakes so every mobile
- * device and in-app WebView displays smooth snowfall over light and dark surfaces.
+ * Full-viewport winter snowfall overlay (decorative, never blocks taps).
  */
 export function WinterSnowfall() {
-  const canvasRef = useRef<HTMLCanvasElement | null>(null);
-
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    if (!canvas || typeof window === 'undefined') return;
-
-    const ctx = canvas.getContext('2d');
-    if (!ctx) return;
-
-    let rafId = 0;
-    let width = Math.max(window.innerWidth || 0, document.documentElement.clientWidth || 0);
-    let height = Math.max(window.innerHeight || 0, document.documentElement.clientHeight || 0);
-    let dpr = Math.min(window.devicePixelRatio || 1, 2);
-    let flakes: Flake[] = [];
-    let tick = 0;
-
-    const computeCount = (w: number) => {
-      if (w < 640) return 38;
-      if (w < 1024) return 48;
-      return 64;
-    };
-
-    const resize = () => {
-      width = Math.max(window.innerWidth || 0, document.documentElement.clientWidth || 0);
-      height = Math.max(window.innerHeight || 0, document.documentElement.clientHeight || 0);
-      if (width <= 0 || height <= 0) return;
-
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
-      canvas.width = Math.floor(width * dpr);
-      canvas.height = Math.floor(height * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-      const targetCount = computeCount(width);
-      if (flakes.length === 0) {
-        flakes = Array.from({ length: targetCount }, () => createFlake(width, height, true));
-      } else if (flakes.length < targetCount) {
-        while (flakes.length < targetCount) {
-          flakes.push(createFlake(width, height, true));
-        }
-      } else if (flakes.length > targetCount) {
-        flakes.length = targetCount;
-      }
-    };
-
-    const render = () => {
-      if (document.hidden) {
-        rafId = 0;
-        return;
-      }
-
-      if (width <= 0 || height <= 0) {
-        resize();
-      }
-
-      tick += 1;
-      ctx.clearRect(0, 0, width, height);
-
-      for (let i = 0; i < flakes.length; i++) {
-        const f = flakes[i];
-        f.y += f.vy;
-        f.x += f.vx + Math.sin(tick * f.swayFreq + f.phase) * f.swayAmp;
-        f.rot += f.rotSpeed;
-
-        if (f.y > height + 18) {
-          flakes[i] = createFlake(width, height, false);
-          continue;
-        }
-        if (f.x > width + 18) f.x = -14;
-        if (f.x < -18) f.x = width + 14;
-
-        if (f.kind === 'crystal') {
-          drawCrystal(ctx, f);
-        } else if (f.kind === 'sparkle') {
-          const pulse = 0.45 + 0.55 * Math.sin(tick * 0.055 + f.phase);
-          const a = f.alpha * pulse;
-          ctx.beginPath();
-          ctx.arc(f.x, f.y, f.r * (0.9 + pulse * 0.28), 0, Math.PI * 2);
-          ctx.fillStyle = `${f.tint}${a.toFixed(2)})`;
-          ctx.fill();
-        } else {
-          // Icy sky-blue halo + bright white center so snowflakes stay visible on white cards
-          ctx.beginPath();
-          ctx.arc(f.x, f.y, f.r + 1.1, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(56, 189, 248, ${(f.alpha * 0.46).toFixed(2)})`;
-          ctx.fill();
-
-          ctx.beginPath();
-          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(255, 255, 255, ${Math.min(0.96, f.alpha + 0.14).toFixed(2)})`;
-          ctx.fill();
-        }
-      }
-
-      rafId = window.requestAnimationFrame(render);
-    };
-
-    const ensureRunning = () => {
-      if (document.hidden) {
-        if (rafId) {
-          window.cancelAnimationFrame(rafId);
-          rafId = 0;
-        }
-        return;
-      }
-      resize();
-      if (!rafId) {
-        rafId = window.requestAnimationFrame(render);
-      }
-    };
-
-    resize();
-    ensureRunning();
-    const mountTimer = window.setTimeout(resize, 180);
-
-    window.addEventListener('resize', resize, { passive: true });
-    window.addEventListener('orientationchange', resize, { passive: true });
-    window.addEventListener('pageshow', ensureRunning);
-    document.addEventListener('visibilitychange', ensureRunning);
-
-    return () => {
-      window.clearTimeout(mountTimer);
-      if (rafId) window.cancelAnimationFrame(rafId);
-      window.removeEventListener('resize', resize);
-      window.removeEventListener('orientationchange', resize);
-      window.removeEventListener('pageshow', ensureRunning);
-      document.removeEventListener('visibilitychange', ensureRunning);
-    };
-  }, []);
-
   return (
-    <>
-      <div
-        aria-hidden="true"
-        className="pointer-events-none fixed inset-0 z-[45] overflow-hidden select-none"
-      >
-        {CSS_FLAKES.map((flake, idx) => (
-          <span
-            key={idx}
-            className="css-snow-flake"
-            style={
-              {
-                left: flake.left,
-                fontSize: `${flake.size}px`,
-                color: flake.color,
-                textShadow: '0 0 6px rgba(14, 165, 233, 0.35)',
-                '--snow-dur': flake.dur,
-                '--snow-delay': flake.delay,
-                '--snow-drift': flake.drift,
-              } as React.CSSProperties
-            }
-          >
-            {flake.glyph}
-          </span>
-        ))}
-      </div>
-      <canvas
-        ref={canvasRef}
-        aria-hidden="true"
-        className="pointer-events-none fixed inset-0 z-[45] h-full w-full"
-      />
-    </>
+    <div
+      aria-hidden="true"
+      className="pointer-events-none fixed inset-0 z-[45] overflow-hidden select-none"
+    >
+      {FLAKES.map((flake, idx) => (
+        <span
+          key={idx}
+          className={`css-snow-flake${flake.mobile ? '' : ' hidden sm:block'}`}
+          style={flakeStyle(flake)}
+        >
+          {flake.kind === 'crystal' || flake.kind === 'star' ? GLYPHS[flake.kind] : null}
+        </span>
+      ))}
+    </div>
   );
 }
 
