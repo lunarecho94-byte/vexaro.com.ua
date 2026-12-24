@@ -284,7 +284,7 @@
     "inStock": true,
     "isHit": false,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/7afb0f1f-48db-466c-9692-f4d1fd5fb6ef.jpeg"
+      "https://easydrop.one/media/uploads/images/base/c40251c1-5161-47d9-bb00-18f80508010a.jpeg"
     ],
     "description": "Модель: Asics Gel Nyc Black Blue. Артикул: 1185. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
@@ -379,7 +379,7 @@
     "inStock": true,
     "isHit": false,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/028bb8bf-2b0b-4028-92a6-09ca9d55eecc.jpeg"
+      "https://easydrop.one/media/uploads/images/base/ebe1f85c-07e4-4ddd-8371-cd222dadc790.jpeg"
     ],
     "description": "Модель: Adidas Superstar Black Smile. Артикул: 1184. Матеріал: Шкіра. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
@@ -474,7 +474,7 @@
     "inStock": true,
     "isHit": false,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/c4f026d0-c9b5-441a-8476-ab49950938be.jpeg"
+      "https://easydrop.one/media/uploads/images/base/46768b9f-5af2-4cb9-8688-f9058613b814.jpeg"
     ],
     "description": "Модель: Dc. Артикул: 1183. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
@@ -2584,7 +2584,7 @@
     "inStock": true,
     "isHit": false,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/ac00ef27-511f-4ceb-b11d-c48e9feca261.jpeg"
+      "https://easydrop.one/media/uploads/images/base/eeb005eb-720b-4461-90f0-e41049418f12.jpeg"
     ],
     "description": "Модель: Puma Suede Xl Black White Pink. Артикул: 0619. Матеріал: Замш. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
@@ -2613,7 +2613,6 @@
     "country": "В'єтнам",
     "sizes": [
       "36",
-      "38",
       "42",
       "43",
       "44",
@@ -2634,7 +2633,7 @@
       {
         "size": "38",
         "cm": "24.0",
-        "available": true
+        "available": false
       },
       {
         "size": "39",
@@ -19035,101 +19034,6 @@
     "addedAt": 1797692513
   },
   {
-    "id": "264685",
-    "slug": "krosivky-nike-p-6000-gore-tex-termo-black-ks2886",
-    "name": "Кросівки Nike P-6000 Gore-Tex (термо)Black",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2750,
-    "oldPrice": 4583,
-    "costPrice": 2250,
-    "sku": "KS 2886",
-    "material": "Шкіра, текстиль",
-    "country": "Китай",
-    "sizes": [
-      "41",
-      "43",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/6776befd-16c0-4714-bb3f-c2a5c04b4911.jpg",
-      "https://easydrop.one/media/uploads/images/base/73801d08-0572-44ec-b033-a3808f89fb24.jpg",
-      "https://easydrop.one/media/uploads/images/base/e6d04789-52f7-4b34-8dd7-049cb6948212.jpg",
-      "https://easydrop.one/media/uploads/images/base/90b747c9-bec7-4578-bd28-d1b6030c1845.jpg"
-    ],
-    "description": "Модель: Кросівки Nike P-6000 Gore-Tex (термо)Black. Артикул: KS 2886. Матеріал: Шкіра, текстиль. Сезон: Зима. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Кросівки Nike P-6000 Gore-Tex (термо)Black (арт. KS 2886) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Кросівки Nike P-6000 Gore-Tex (термо)Black (арт. KS 2886) за 2750 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797686435
-  },
-  {
     "id": "256794",
     "slug": "nike-p-6000-black-gore-tex-termo-1671tp",
     "name": "Nike P-6000 Black Gore-Tex (термо)",
@@ -22176,7 +22080,6 @@
       "39",
       "40",
       "42",
-      "43",
       "45"
     ],
     "sizeChart": [
@@ -22218,7 +22121,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -28069,6 +27972,7 @@
     "material": "Шкіра",
     "country": "В'єтнам",
     "sizes": [
+      "36",
       "37",
       "38",
       "39",
@@ -28079,7 +27983,7 @@
       {
         "size": "36",
         "cm": "22.5",
-        "available": false
+        "available": true
       },
       {
         "size": "37",
@@ -29728,98 +29632,6 @@
     "seo": {
       "title": "Nike V5 RNR Black Gore-tex (термо) (арт. 1134) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Nike V5 RNR Black Gore-tex (термо) (арт. 1134) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797346869
-  },
-  {
-    "id": "260614",
-    "slug": "adidas-terrex-black-gore-tex-termo-1132",
-    "name": "Adidas Terrex Black Gore Tex, (термо)",
-    "brand": "Adidas",
-    "brandSlug": "adidas",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2700,
-    "oldPrice": 4500,
-    "costPrice": 2200,
-    "sku": "1132",
-    "material": "Термо, gore Tex",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "42",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/966c3dc7-01a1-44e0-b535-b8872995354f.jpg"
-    ],
-    "description": "Модель: Adidas Terrex Black Gore Tex, (термо). Артикул: 1132. Матеріал: Термо, gore Tex. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Adidas Terrex Black Gore Tex, (термо) (арт. 1132) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Adidas Terrex Black Gore Tex, (термо) (арт. 1132) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797346869
   },
@@ -31511,98 +31323,6 @@
       "description": "Замовляйте New Balance 740 (арт. 1353) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797086405
-  },
-  {
-    "id": "244876",
-    "slug": "new-balance-1906r-cordura-termo-36-nb495",
-    "name": "New Balance 1906R CORDURA (термо)",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2900,
-    "oldPrice": 4833,
-    "costPrice": 2400,
-    "sku": "NB495",
-    "material": "Шкіра, вологостійкий текстиль, термоутеплювач, гума, піна, прошиті",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "43",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/5cd683da-3ebb-4678-bd32-0807b46598e8.jpg"
-    ],
-    "description": "Модель: New Balance 1906R CORDURA (термо). Артикул: NB495. Матеріал: Шкіра, вологостійкий текстиль, термоутеплювач, гума, піна, прошиті. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 1906R CORDURA (термо) (арт. NB495) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 1906R CORDURA (термо) (арт. NB495) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797069326
   },
   {
     "id": "263696",
@@ -78003,98 +77723,6 @@
     "seo": {
       "title": "Adidas Samba Linen Gum (арт. 3183) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Adidas Samba Linen Gum (арт. 3183) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "251139",
-    "slug": "asics-gel-nyc-gore-tex-termo-36-3181",
-    "name": "Asics Gel-NYC | Gore-Tex | (термо)",
-    "brand": "Asics",
-    "brandSlug": "asics",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2800,
-    "oldPrice": 4667,
-    "costPrice": 2300,
-    "sku": "3181",
-    "material": "Текстиль, замша",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "43",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/843e34eb-3945-47c8-92ef-53a59bd86577.jpg"
-    ],
-    "description": "Модель: Asics Gel-NYC | Gore-Tex | (термо). Артикул: 3181. Матеріал: Текстиль, замша. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Asics Gel-NYC | Gore-Tex | (термо) (арт. 3181) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Asics Gel-NYC | Gore-Tex | (термо) (арт. 3181) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -143542,7 +143170,6 @@
     "sizes": [
       "41",
       "42",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -143589,7 +143216,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -166629,7 +166256,6 @@
       "40",
       "41",
       "42",
-      "43",
       "44"
     ],
     "sizeChart": [
@@ -166671,7 +166297,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -168797,7 +168423,6 @@
     "material": "Текстиль",
     "country": "В'єтнам",
     "sizes": [
-      "37",
       "38",
       "39",
       "40",
@@ -168813,7 +168438,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": true
+        "available": false
       },
       {
         "size": "38",
@@ -178900,7 +178525,6 @@
       "37",
       "39",
       "40",
-      "41",
       "42",
       "43",
       "45"
@@ -178934,7 +178558,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -265779,6 +265403,7 @@
       "36",
       "37",
       "38",
+      "39",
       "40"
     ],
     "sizeChart": [
@@ -265800,7 +265425,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": false
+        "available": true
       },
       {
         "size": "40",
