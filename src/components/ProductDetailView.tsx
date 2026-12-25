@@ -12,6 +12,7 @@ import { FootSizeSlider } from './FootSizeSlider';
 import { ShoppingBag, Ruler, Check, Zap, Truck, ShieldCheck, RefreshCw } from 'lucide-react';
 import { isHitProduct } from '@/lib/product-badges';
 import { TelegramChannelCTA } from '@/components/TelegramChannelCTA';
+import { cleanMaterial } from '@/lib/seo';
 
 interface ProductDetailViewProps {
   product: Product;
@@ -324,7 +325,7 @@ export function ProductDetailView({ product }: ProductDetailViewProps) {
             </div>
             <div className="flex justify-between py-2">
               <span className="text-muted">Матеріал верху:</span>
-              <span className="font-semibold text-foreground">{product.material}</span>
+              <span className="font-semibold text-foreground">{cleanMaterial(product.material)}</span>
             </div>
             <div className="flex justify-between py-2">
               <span className="text-muted">Країна-виробник:</span>

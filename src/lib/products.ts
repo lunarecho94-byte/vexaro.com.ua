@@ -352,6 +352,12 @@ export async function getProductBySlug(slug: string): Promise<Product | null> {
   return productBySlug.get(slug) || null;
 }
 
+/** Every product the shop shows (same set the catalog lists). */
+export async function getAllProducts(): Promise<Product[]> {
+  ensureLoaded();
+  return allProducts!;
+}
+
 export async function getProductById(id: string): Promise<Product | null> {
   ensureLoaded();
   return productById.get(id) || null;

@@ -7,7 +7,19 @@ import { Truck, ShieldCheck, RefreshCw, Mail } from 'lucide-react';
 import { VexaroLogo } from '@/components/VexaroLogo';
 import { TelegramChannelFooterLink } from '@/components/TelegramChannelCTA';
 
-export function Footer() {
+interface FooterProps {
+  brands?: { slug: string; name: string }[];
+}
+
+const CATEGORY_LINKS = [
+  { href: '/category/men', label: 'Чоловіче взуття' },
+  { href: '/category/women', label: 'Жіноче взуття' },
+  { href: '/category/sneakers', label: 'Кросівки' },
+  { href: '/category/winter', label: 'Зимове взуття' },
+  { href: '/category/kedy', label: 'Кеди' },
+];
+
+export function Footer({ brands = [] }: FooterProps) {
   const pathname = usePathname();
   const isProductPage = pathname?.startsWith('/product/');
 
@@ -140,6 +152,48 @@ export function Footer() {
             </ul>
           </div>
         </div>
+
+        <nav
+          aria-label="Розділи каталогу"
+          className="mt-8 grid grid-cols-1 gap-6 border-t border-border pt-6 md:grid-cols-4 text-xs"
+        >
+          <div>
+            <h4 className="text-xs font-bold uppercase tracking-wider text-foreground">Каталог</h4>
+            <ul className="mt-3 space-y-2">
+              {CATEGORY_LINKS.map((c) => (
+                <li key={c.href}>
+                  <Link href={c.href} className="hover:text-foreground transition-colors">
+                    {c.label}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link href="/dostavka-i-oplata" className="hover:text-foreground transition-colors">
+                  Доставка, оплата та повернення
+                </Link>
+              </li>
+            </ul>
+          </div>
+          {brands.length > 0 && (
+            <div className="md:col-span-3">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-foreground">Бренди</h4>
+              <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+                {brands.map((b) => (
+                  <li key={b.slug}>
+                    <Link href={`/brand/${b.slug}`} className="hover:text-foreground transition-colors">
+                      {b.name}
+                    </Link>
+                  </li>
+                ))}
+                <li>
+                  <Link href="/brands" className="font-semibold text-primary hover:underline">
+                    Усі бренди →
+                  </Link>
+                </li>
+              </ul>
+            </div>
+          )}
+        </nav>
 
         <div className="mt-8 border-t border-border pt-6 flex flex-col items-center gap-1.5 text-center text-xs text-muted">
           <span className="inline-flex items-center gap-1.5 rounded-full border border-sky-200/80 bg-sky-50/70 px-3 py-0.5 text-[11px] font-medium text-sky-700">

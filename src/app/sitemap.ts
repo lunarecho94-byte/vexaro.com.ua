@@ -1,43 +1,47 @@
 import { MetadataRoute } from 'next';
-import fs from 'fs';
-import path from 'path';
-import { Product } from '@/types/product';
-import { getCatalogMeta } from '@/lib/products';
+import { getCatalogMeta, getAllProducts } from '@/lib/products';
 import { SITE_URL } from '@/lib/config';
 
+export const dynamic = 'force-dynamic';
+export const revalidate = 0;
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const dataDir = path.join(process.cwd(), 'src', 'data');
-  const products = JSON.parse(fs.readFileSync(path.join(dataDir, 'products.json'), 'utf-8')) as Product[];
+  const products = (await getAllProducts()).filter((p) => p.inStock);
   const meta = await getCatalogMeta();
   const baseUrl = SITE_URL;
+  const now = new Date();
 
-  // In-stock products URLs
-  const inStockProducts = products.filter((p) => p.inStock);
-
-  const productUrls = inStockProducts.map((p) => ({
+  const productUrls: MetadataRoute.Sitemap = products.map((p) => ({
     url: `${baseUrl}/product/${p.slug}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly' as const,
-    priority: 0.8,
+    lastModified: p.addedAt ? new Date(p.addedAt * 1000) : now,
+    changeFrequency: 'weekly',
+    priority: 0.7,
   }));
 
   const categorySlugs = new Set(['shoes', ...meta.categories.map((c) => c.slug)]);
-
-  const categoryUrls = Array.from(categorySlugs).map((slug) => ({
+  const categoryUrls: MetadataRoute.Sitemap = Array.from(categorySlugs).map((slug) => ({
     url: `${baseUrl}/category/${slug}`,
-    lastModified: new Date(),
-    changeFrequency: 'daily' as const,
+    lastModified: now,
+    changeFrequency: 'daily',
     priority: 0.9,
   }));
 
-  return [
-    {
-      url: baseUrl,
-      lastModified: new Date(),
+  const brandSlugs = new Set(products.map((p) => p.brandSlug));
+  const brandUrls: MetadataRoute.Sitemap = meta.brands
+    .filter((b) => b.slug !== 'other' && brandSlugs.has(b.slug))
+    .map((b) => ({
+      url: `${baseUrl}/brand/${b.slug}`,
+      lastModified: now,
       changeFrequency: 'daily',
-      priority: 1.0,
-    },
+      priority: 0.85,
+    }));
+
+  return [
+    { url: baseUrl, lastModified: now, changeFrequency: 'daily', priority: 1.0 },
+    { url: `${baseUrl}/brands`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/dostavka-i-oplata`, changeFrequency: 'monthly', priority: 0.5 },
     ...categoryUrls,
+    ...brandUrls,
     ...productUrls,
   ];
 }

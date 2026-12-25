@@ -12,6 +12,8 @@ import { ScrollToTop } from '@/components/ScrollToTop';
 import { WinterSnowfall } from '@/components/WinterAtmosphere';
 
 import { SITE_URL, SITE_NAME } from '@/lib/config';
+import { getCatalogMeta } from '@/lib/products';
+import { organizationJsonLd, websiteJsonLd, jsonLdString } from '@/lib/seo';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -41,11 +43,17 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const meta = await getCatalogMeta();
+  const footerBrands = meta.brands
+    .filter((b) => b.slug !== 'other' && b.count > 0)
+    .slice(0, 14)
+    .map((b) => ({ slug: b.slug, name: b.name }));
+
   return (
     <html lang="uk" className="dark">
       <head>
@@ -54,6 +62,10 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="https://easydrop.one" />
       </head>
       <body className="min-h-screen flex flex-col bg-background text-foreground antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: jsonLdString([organizationJsonLd(), websiteJsonLd()]) }}
+        />
         <Suspense fallback={null}>
           <ScrollRestorer />
         </Suspense>
@@ -74,7 +86,7 @@ export default function RootLayout({
 
         <CartDrawer />
         <FavoritesDrawer />
-        <Footer />
+        <Footer brands={footerBrands} />
         <Suspense fallback={null}>
           <ScrollToTop />
         </Suspense>

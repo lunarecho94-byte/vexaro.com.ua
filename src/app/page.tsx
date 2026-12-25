@@ -8,6 +8,9 @@ import { CatalogFilters } from '@/components/CatalogFilters';
 import { Pagination } from '@/components/Pagination';
 import { EmptyState } from '@/components/EmptyState';
 import { SITE_URL } from '@/lib/config';
+import { FaqSection } from '@/components/seo/FaqSection';
+import { LinkCloud } from '@/components/seo/LinkCloud';
+import { GENERAL_FAQ, STORE, formatUah, jsonLdString } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
@@ -35,7 +38,9 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
   const brand = searchParams.brand;
   const search = searchParams.search;
 
-  let title = 'Каталог оригінального взуття та кросівок';
+  let title: string | { absolute: string } = {
+    absolute: 'VEXARO — інтернет-магазин кросівок і взуття з доставкою по Україні',
+  };
   let description = 'Великий вибір оригінальних кросівок і взуття з доставкою по Україні за 1–2 дні. Оплата після примірки (накладений платіж).';
 
   if (category && category !== 'all') {
@@ -49,7 +54,10 @@ export async function generateMetadata({ searchParams }: PageProps): Promise<Met
   }
 
   if (pageNum > 1) {
-    title += ` — Сторінка ${pageNum}`;
+    title =
+      typeof title === 'string'
+        ? `${title} — Сторінка ${pageNum}`
+        : `Каталог кросівок і взуття — Сторінка ${pageNum}`;
   }
 
   // Canonical rule:
@@ -89,6 +97,17 @@ export default async function CatalogPage({ searchParams }: PageProps) {
     getCatalogMeta(),
   ]);
 
+  const isPlainHome =
+    queryParams.page === 1 &&
+    !searchParams.category && !searchParams.brand && !searchParams.gender && !searchParams.season &&
+    !searchParams.size && !searchParams.minPrice && !searchParams.maxPrice && !searchParams.search &&
+    !searchParams.bestseller;
+  const topBrandNames = meta.brands
+    .filter((b) => b.slug !== 'other')
+    .slice(0, 5)
+    .map((b) => b.name)
+    .join(', ');
+
   // Schema.org ItemList for products
   const schemaItemList = {
     '@context': 'https://schema.org',
@@ -105,7 +124,7 @@ export default async function CatalogPage({ searchParams }: PageProps) {
     <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaItemList) }}
+        dangerouslySetInnerHTML={{ __html: jsonLdString(schemaItemList) }}
       />
 
       {/* Page Title & Count */}
@@ -153,6 +172,34 @@ export default async function CatalogPage({ searchParams }: PageProps) {
             />
           </Suspense>
         </>
+      )}
+
+      {isPlainHome && (
+        <section className="mt-12 border-t border-border pt-8" aria-labelledby="about-store">
+          <h2 id="about-store" className="text-base font-black uppercase tracking-tight text-foreground sm:text-lg">
+            VEXARO — кросівки та взуття з доставкою по Україні
+          </h2>
+          <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted">
+            {STORE.about} Зараз у каталозі {meta.total.toLocaleString('uk-UA')} моделей {topBrandNames} та інших брендів
+            за цінами від {formatUah(meta.minPrice)}. Замовлення без передоплати: ви приміряєте пару у відділенні Нової
+            Пошти й оплачуєте тільки якщо все підходить.
+          </p>
+          <LinkCloud
+            title="Розділи"
+            links={meta.categories.map((c) => ({ href: `/category/${c.slug}`, label: c.name, count: c.count }))}
+          />
+          <LinkCloud
+            title="Бренди"
+            links={[
+              ...meta.brands
+                .filter((b) => b.slug !== 'other')
+                .slice(0, 20)
+                .map((b) => ({ href: `/brand/${b.slug}`, label: b.name, count: b.count })),
+              { href: '/brands', label: 'Усі бренди →' },
+            ]}
+          />
+          <FaqSection items={GENERAL_FAQ} />
+        </section>
       )}
     </div>
   );

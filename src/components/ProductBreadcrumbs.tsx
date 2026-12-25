@@ -9,12 +9,16 @@ interface ProductBreadcrumbsProps {
   category: string;
   categorySlug: string;
   productName: string;
+  brandName?: string;
+  brandHref?: string | null;
 }
 
 export function ProductBreadcrumbs({
   category,
   categorySlug,
   productName,
+  brandName,
+  brandHref,
 }: ProductBreadcrumbsProps) {
   const router = useRouter();
   const defaultFallback = categorySlug ? `/category/${categorySlug}` : '/';
@@ -95,6 +99,14 @@ export function ProductBreadcrumbs({
           {category}
         </Link>
         <ChevronRight className="h-3 w-3 shrink-0 opacity-50" />
+        {brandName && brandHref && (
+          <>
+            <Link href={brandHref} className="hover:text-foreground transition-colors">
+              {brandName}
+            </Link>
+            <ChevronRight className="h-3 w-3 shrink-0 opacity-50" />
+          </>
+        )}
         <span className="text-foreground font-medium truncate max-w-[160px] sm:max-w-md">
           {productName}
         </span>
