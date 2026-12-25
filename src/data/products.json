@@ -1,5 +1,99 @@
 [
   {
+    "id": "54391",
+    "slug": "adidas-zx-500-rm-black-white-354tp",
+    "name": "Adidas ZX 500 RM Black/White",
+    "brand": "Adidas",
+    "brandSlug": "adidas",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2390,
+    "oldPrice": 3983,
+    "costPrice": 1890,
+    "sku": "354TP",
+    "material": "замш+текстиль",
+    "country": "Китай",
+    "sizes": [
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/a3cf4861-bee8-40ff-8c0b-abaa989148e3.jpg"
+    ],
+    "description": "Модель: Adidas ZX 500 RM Black/White. Артикул: 354TP. Матеріал: замш+текстиль. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Adidas ZX 500 RM Black/White (арт. 354TP) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Adidas ZX 500 RM Black/White (арт. 354TP) за 2390 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1798237307
+  },
+  {
     "id": "121791",
     "slug": "new-balance-1906r-cordura-gore-tex-termo-2392",
     "name": "New Balance 1906R | Cordura | Gore-Tex | (термо)",
@@ -16024,7 +16118,8 @@
     "sizes": [
       "37",
       "38",
-      "39"
+      "39",
+      "40"
     ],
     "sizeChart": [
       {
@@ -16050,7 +16145,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": false
+        "available": true
       },
       {
         "size": "41",
@@ -298350,7 +298445,9 @@
     "country": "Китай",
     "sizes": [
       "41",
+      "42",
       "43",
+      "44",
       "45"
     ],
     "sizeChart": [
@@ -298387,7 +298484,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": false
+        "available": true
       },
       {
         "size": "43",
@@ -298397,7 +298494,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": false
+        "available": true
       },
       {
         "size": "45",
@@ -298442,7 +298539,9 @@
     "country": "Китай",
     "sizes": [
       "41",
+      "42",
       "43",
+      "44",
       "45"
     ],
     "sizeChart": [
@@ -298479,7 +298578,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": false
+        "available": true
       },
       {
         "size": "43",
@@ -298489,7 +298588,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": false
+        "available": true
       },
       {
         "size": "45",
