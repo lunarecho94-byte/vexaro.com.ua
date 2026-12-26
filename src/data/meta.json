@@ -1,5 +1,5 @@
 {
-  "total": 3253,
+  "total": 3251,
   "brands": [
     {
       "name": "Nike",
@@ -9,7 +9,7 @@
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 749
+      "count": 748
     },
     {
       "name": "Adidas",
@@ -132,11 +132,6 @@
       "count": 7
     },
     {
-      "name": "Miu Miu",
-      "slug": "miumiu",
-      "count": 6
-    },
-    {
       "name": "Bottega Veneta",
       "slug": "bottega",
       "count": 5
@@ -144,6 +139,11 @@
     {
       "name": "Gucci",
       "slug": "gucci",
+      "count": 5
+    },
+    {
+      "name": "Miu Miu",
+      "slug": "miumiu",
       "count": 5
     },
     {
@@ -186,19 +186,19 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3253
+      "count": 3251
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1661
+      "count": 1660
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 991
+      "count": 990
     },
     {
       "name": "Унісекс",
@@ -210,12 +210,12 @@
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 3038
+      "count": 3037
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 215
+      "count": 214
     }
   ],
   "sizes": [
