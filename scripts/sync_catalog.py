@@ -19,6 +19,7 @@ import json
 import math
 import time
 import shutil
+import hashlib
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import defaultdict, Counter
@@ -680,6 +681,18 @@ def download_export_feed():
                     shutil.copyfile(FALLBACK_FEED, EXPORT_FILE)
                 else:
                     raise RuntimeError(f"Primary feed download failed and no cached feed available: {e}")
+
+
+FLOATING_DISCOUNT_PERCENTS = [25, 27, 28, 30, 32, 33, 35, 37, 38, 40, 42, 43, 45, 47, 48, 50]
+
+
+def compute_old_price(price, key):
+    """Compute a deterministic floating oldPrice (25%-50% discount) per product key."""
+    if not price or price <= 0:
+        return 0
+    digest = hashlib.md5(str(key).encode('utf-8')).digest()
+    pct = FLOATING_DISCOUNT_PERCENTS[digest[0] % len(FLOATING_DISCOUNT_PERCENTS)]
+    return int(round(price / (1.0 - pct / 100.0)))
 
 
 def clean_text(s):
@@ -1390,8 +1403,8 @@ def main():
         # Pricing markup: flat 500 UAH markup on all products per store owner request (or fixed SKU price)
         price = CUSTOM_PRICE_BY_SKU.get(clean_sku.upper(), int(raw_price + 500))
 
-        # Old crossed-out price (40% discount badge, whole hryvnias)
-        old_price = int(round(price / 0.60))
+        # Old crossed-out price (deterministic floating discount 25%-50%, whole hryvnias)
+        old_price = compute_old_price(price, str(gid))
 
         if price < min_price:
             min_price = price
@@ -3724,26 +3737,24 @@ def main():
                 vc = v.get('costPrice')
                 if v_sku in CUSTOM_PRICE_BY_SKU:
                     v['price'] = CUSTOM_PRICE_BY_SKU[v_sku]
-                    v['oldPrice'] = int(round(v['price'] / 0.60))
                 elif vc and vc > 0:
                     v['price'] = int(vc + MARKUP_UAH)
-                    v['oldPrice'] = int(round(v['price'] / 0.60))
+                v['oldPrice'] = compute_old_price(v['price'], str(v.get('id') or v_sku or p.get('id')))
             v_costs = [v['costPrice'] for v in vars_list if v.get('costPrice') and v['costPrice'] > 0]
             if v_costs:
                 p['costPrice'] = min(v_costs)
             p['minPrice'] = min(v['price'] for v in vars_list)
             p['maxPrice'] = max(v['price'] for v in vars_list)
             p['price'] = p['minPrice']
-            p['oldPrice'] = max(v.get('oldPrice') or int(round(v['price'] / 0.60)) for v in vars_list)
+            p['oldPrice'] = compute_old_price(p['price'], str(p.get('id') or p.get('sku')))
         else:
             p_sku = str(p.get('sku', '')).strip().upper()
             pc = p.get('costPrice')
             if p_sku in CUSTOM_PRICE_BY_SKU:
                 p['price'] = CUSTOM_PRICE_BY_SKU[p_sku]
-                p['oldPrice'] = int(round(p['price'] / 0.60))
             elif pc and pc > 0:
                 p['price'] = int(pc + MARKUP_UAH)
-                p['oldPrice'] = int(round(p['price'] / 0.60))
+            p['oldPrice'] = compute_old_price(p['price'], str(p.get('id') or p_sku))
 
     min_price = min((p['price'] for p in products), default=0)
     max_price = max((p['price'] for p in products), default=0)
