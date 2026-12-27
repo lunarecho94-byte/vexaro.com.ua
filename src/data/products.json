@@ -392,6 +392,100 @@
     "addedAt": 1798115790
   },
   {
+    "id": "265580",
+    "slug": "nike-sb-dunk-low-gore-tex-brown-grey-sb62",
+    "name": "Nike SB Dunk Low Gore-Tex Brown Grey",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3300,
+    "oldPrice": 4583,
+    "costPrice": 2800,
+    "sku": "SB62",
+    "material": "шкіра/gore-tex",
+    "country": "Китай",
+    "sizes": [
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": true
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": true
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/f9a2289b-cf43-41e8-a412-28f982ba62a7.jpeg"
+    ],
+    "description": "Модель: Nike SB Dunk Low Gore-Tex Brown Grey. Артикул: SB62. Матеріал: шкіра/gore-tex. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike SB Dunk Low Gore-Tex Brown Grey (арт. SB62) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike SB Dunk Low Gore-Tex Brown Grey (арт. SB62) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1798383043
+  },
+  {
     "id": "265569",
     "slug": "off-white-be-right-back-pink-white-black-1195",
     "name": "Off-White be right back Pink White Black",
@@ -3515,9 +3609,9 @@
     "genderName": "Жіночі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 4300,
-    "oldPrice": 7544,
-    "costPrice": 3800,
+    "price": 4000,
+    "oldPrice": 7018,
+    "costPrice": 3500,
     "sku": "1124",
     "material": "Хутро",
     "country": "В'єтнам",
@@ -3591,7 +3685,7 @@
     "description": "Модель: UGG Lo Lowmel Sneaker Chestnut. Артикул: 1124. Матеріал: Хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "UGG Lo Lowmel Sneaker Chestnut (арт. 1124) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте UGG Lo Lowmel Sneaker Chestnut (арт. 1124) за 4300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте UGG Lo Lowmel Sneaker Chestnut (арт. 1124) за 4000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1798291943
   },
@@ -3874,98 +3968,6 @@
     "addedAt": 1798285850
   },
   {
-    "id": "263468",
-    "slug": "new-balance-9060-termo-nb529",
-    "name": "New Balance 9060 (термо)",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2900,
-    "oldPrice": 4028,
-    "costPrice": 2400,
-    "sku": "NB529",
-    "material": "Шкіра, замша, вологостійкий текстиль, термоутеплювач, гума, піна, прошиті",
-    "country": "В'єтнам",
-    "sizes": [
-      "43",
-      "44",
-      "46"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": true
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/5e2d12ad-bcf2-4ee7-a6e7-fce6933870f3.jpeg"
-    ],
-    "description": "Модель: New Balance 9060 (термо). Артикул: NB529. Матеріал: Шкіра, замша, вологостійкий текстиль, термоутеплювач, гума, піна, прошиті. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 9060 (термо) (арт. NB529) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 9060 (термо) (арт. NB529) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1798279791
-  },
-  {
     "id": "54391",
     "slug": "adidas-zx-500-rm-black-white-354tp",
     "name": "Adidas ZX 500 RM Black/White",
@@ -4163,9 +4165,9 @@
     "genderName": "Жіночі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 3200,
-    "oldPrice": 4571,
-    "costPrice": 2700,
+    "price": 2990,
+    "oldPrice": 4271,
+    "costPrice": 2490,
     "sku": "1102",
     "material": "хутро",
     "country": "В'єтнам",
@@ -4239,7 +4241,7 @@
     "description": "Модель: UGG Lo Lowmel Sneaker White Brown. Артикул: 1102. Матеріал: хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "UGG Lo Lowmel Sneaker White Brown (арт. 1102) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте UGG Lo Lowmel Sneaker White Brown (арт. 1102) за 3200 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте UGG Lo Lowmel Sneaker White Brown (арт. 1102) за 2990 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1798206929
   },
@@ -6451,9 +6453,9 @@
     "genderName": "Чоловічі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 3100,
-    "oldPrice": 5000,
-    "costPrice": 2600,
+    "price": 3200,
+    "oldPrice": 5161,
+    "costPrice": 2700,
     "sku": "0796",
     "material": "Текстиль",
     "country": "В'єтнам",
@@ -6533,7 +6535,7 @@
     "description": "Модель: Salomon XT-6 Grey. Артикул: 0796. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Salomon XT-6 Grey (арт. 0796) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Salomon XT-6 Grey (арт. 0796) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Salomon XT-6 Grey (арт. 0796) за 3200 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1798127938
   },
@@ -7805,9 +7807,9 @@
     "genderName": "Чоловічі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 3300,
-    "oldPrice": 5077,
-    "costPrice": 2800,
+    "price": 3400,
+    "oldPrice": 5231,
+    "costPrice": 2900,
     "sku": "0355",
     "material": "Gore-tex",
     "country": "В'єтнам",
@@ -7885,7 +7887,7 @@
     "description": "Модель: Salomon XT-6 Gore-tex All Black. Артикул: 0355. Матеріал: Gore-tex. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Salomon XT-6 Gore-tex All Black (арт. 0355) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Salomon XT-6 Gore-tex All Black (арт. 0355) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Salomon XT-6 Gore-tex All Black (арт. 0355) за 3400 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1798127938
   },
@@ -14348,98 +14350,6 @@
     "seo": {
       "title": "Nike ACG Zegama HIKE Grey Termo (арт. 3064) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Nike ACG Zegama HIKE Grey Termo (арт. 3064) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797933411
-  },
-  {
-    "id": "257096",
-    "slug": "salomon-x-ultra-5-black-gray-logo-gore-tex-fur-sl014",
-    "name": "Salomon x Ultra 5 Black/Gray Logo Gore-Tex Fur",
-    "brand": "Salomon",
-    "brandSlug": "salomon",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3300,
-    "oldPrice": 5077,
-    "costPrice": 2800,
-    "sku": "SL014",
-    "material": "Текстиль / комбінований",
-    "country": "-",
-    "sizes": [
-      "41",
-      "43",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/4344590c-80b9-454c-8c59-4b425afb1e6c.jpeg"
-    ],
-    "description": "Модель: Salomon x Ultra 5 Black/Gray Logo Gore-Tex Fur. Артикул: SL014. Матеріал: Текстиль / комбінований. Сезон: Демісезон. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Salomon x Ultra 5 Black/Gray Logo Gore-Tex Fur (арт. SL014) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Salomon x Ultra 5 Black/Gray Logo Gore-Tex Fur (арт. SL014) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797933411
   },
@@ -23847,9 +23757,9 @@
     "genderName": "Жіночі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 3100,
-    "oldPrice": 5636,
-    "costPrice": 2600,
+    "price": 2900,
+    "oldPrice": 5273,
+    "costPrice": 2400,
     "sku": "1154",
     "material": "Хутро",
     "country": "В'єтнам",
@@ -23924,7 +23834,7 @@
     "description": "Модель: UGG. Артикул: 1154. Матеріал: Хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "UGG (арт. 1154) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте UGG (арт. 1154) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте UGG (арт. 1154) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797605007
   },
@@ -24032,9 +23942,9 @@
     "genderName": "Жіночі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 3200,
-    "oldPrice": 4923,
-    "costPrice": 2700,
+    "price": 2990,
+    "oldPrice": 4600,
+    "costPrice": 2490,
     "sku": "1104",
     "material": "хутро",
     "country": "В'єтнам",
@@ -24108,7 +24018,7 @@
     "description": "Модель: UGG Lo Lowmel Sneaker Dark Brown. Артикул: 1104. Матеріал: хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "UGG Lo Lowmel Sneaker Dark Brown (арт. 1104) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте UGG Lo Lowmel Sneaker Dark Brown (арт. 1104) за 3200 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте UGG Lo Lowmel Sneaker Dark Brown (арт. 1104) за 2990 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797605007
   },
@@ -50800,7 +50710,10 @@
     "inStock": true,
     "isHit": true,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/76773a81-8e1d-41d2-aaaf-dc0caa282c90.jpeg"
+      "https://easydrop.one/media/uploads/images/base/ae7cf11f-3c2b-4c9e-8531-63a7d2ce8828.jpeg",
+      "https://easydrop.one/media/uploads/images/base/b5ed30ff-73c2-41d7-8741-be26a8994b11.jpeg",
+      "https://easydrop.one/media/uploads/images/base/00dc52db-21f6-4d23-bf1f-a3fdec73f273.jpeg",
+      "https://easydrop.one/media/uploads/images/base/fc5460c8-603e-433a-8cf0-b8f690475274.jpeg"
     ],
     "description": "Модель: New balance 1906D total black v2. Артикул: #DNB40114. Матеріал: Натуральна шкіра,текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
@@ -50821,9 +50734,9 @@
     "genderName": "Чоловічі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 2700,
-    "oldPrice": 3857,
-    "costPrice": 2200,
+    "price": 2500,
+    "oldPrice": 3571,
+    "costPrice": 2000,
     "sku": "1141",
     "material": "Термо, Gore Tex",
     "country": "В'єтнам",
@@ -50898,7 +50811,7 @@
     "description": "Модель: Salomon Odyssey Black Gore Tex, (термо). Артикул: 1141. Матеріал: Термо, Gore Tex. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Salomon Odyssey Black Gore Tex, (термо) (арт. 1141) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Salomon Odyssey Black Gore Tex, (термо) (арт. 1141) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Salomon Odyssey Black Gore Tex, (термо) (арт. 1141) за 2500 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796043102
   },
@@ -54147,9 +54060,9 @@
     "genderName": "Жіночі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 4300,
-    "oldPrice": 8269,
-    "costPrice": 3800,
+    "price": 4000,
+    "oldPrice": 7692,
+    "costPrice": 3500,
     "sku": "1136",
     "material": "Хутро",
     "country": "В'єтнам",
@@ -54223,7 +54136,7 @@
     "description": "Модель: UGG Lo Lowmel Sneaker Pink. Артикул: 1136. Матеріал: Хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "UGG Lo Lowmel Sneaker Pink (арт. 1136) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте UGG Lo Lowmel Sneaker Pink (арт. 1136) за 4300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте UGG Lo Lowmel Sneaker Pink (арт. 1136) за 4000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -59803,7 +59716,10 @@
     "inStock": true,
     "isHit": false,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/d5880742-5d84-43e6-a668-16f199203476.jpeg"
+      "https://easydrop.one/media/uploads/images/base/a6a4e845-f9c0-4af6-9930-edf030f9096a.jpeg",
+      "https://easydrop.one/media/uploads/images/base/f4cb5038-39d8-45f9-940f-882ab442add4.jpeg",
+      "https://easydrop.one/media/uploads/images/base/103b3eb1-b7eb-4a95-95aa-fb3119d6b359.jpeg",
+      "https://easydrop.one/media/uploads/images/base/57c8d3e3-67a3-4c6c-954c-152e67d525d0.jpeg"
     ],
     "description": "Модель: Nike sb Dunk low pink grey white. Артикул: #DNK2161. Матеріал: Шкіра. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
@@ -64472,7 +64388,10 @@
     "inStock": true,
     "isHit": true,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/7c8b71cf-3116-43ab-b83a-35daa9cc78e4.jpeg"
+      "https://easydrop.one/media/uploads/images/base/639dbbda-d226-4d61-80f4-de604badeaf4.jpeg",
+      "https://easydrop.one/media/uploads/images/base/e10787d1-84b2-4c24-aecb-6eb1ab0a1332.jpeg",
+      "https://easydrop.one/media/uploads/images/base/df0c3111-4b65-4256-957e-ca784b73b821.jpeg",
+      "https://easydrop.one/media/uploads/images/base/d75ce7eb-2728-47aa-84ca-7f300bd9b3f1.jpeg"
     ],
     "description": "Модель: NEW BALANCE 1906R Cordura Olive. Артикул: #DNB2212. Матеріал: Натуральна шкіра,текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
@@ -69942,8 +69861,7 @@
       "41",
       "42",
       "43",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -69994,7 +69912,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -84578,7 +84496,6 @@
     "sizes": [
       "36",
       "39",
-      "42",
       "44",
       "45"
     ],
@@ -84616,7 +84533,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -89058,7 +88975,6 @@
       "37",
       "38",
       "39",
-      "40",
       "41",
       "42"
     ],
@@ -89086,7 +89002,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
@@ -94743,101 +94659,6 @@
     "addedAt": 0
   },
   {
-    "id": "246989",
-    "slug": "nike-v5-rnr-cave-stone-36-dnb016618",
-    "name": "Nike V5 RNR Cave Stone",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2800,
-    "oldPrice": 3836,
-    "costPrice": 2300,
-    "sku": "#DNB016618",
-    "material": "Текстиль/піна",
-    "country": "В'єтнам",
-    "sizes": [
-      "39",
-      "43",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": true
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/3a83b73a-be5f-4e45-96cc-4296743eb943.jpeg",
-      "https://easydrop.one/media/uploads/images/base/335cac24-e3b4-4a38-81c6-a63d501be714.jpeg",
-      "https://easydrop.one/media/uploads/images/base/69e2c4f4-fbaa-4ac6-b945-c67802df16f6.png",
-      "https://easydrop.one/media/uploads/images/base/d9a04f76-b4d1-4312-b73b-69c7337a0f64.jpeg"
-    ],
-    "description": "Модель: Nike V5 RNR Cave Stone. Артикул: #DNB016618. Матеріал: Текстиль/піна. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike V5 RNR Cave Stone (арт. #DNB016618) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike V5 RNR Cave Stone (арт. #DNB016618) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
     "id": "246988",
     "slug": "nike-air-force-low-white-pink-36-dnk1424",
     "name": "Nike Air Force Low White Pink",
@@ -100167,9 +99988,9 @@
     "genderName": "Унісекс",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2700,
-    "oldPrice": 4737,
-    "costPrice": 2200,
+    "price": 3250,
+    "oldPrice": 5702,
+    "costPrice": 2750,
     "sku": "0968",
     "material": "Шкіра",
     "country": "В'єтнам",
@@ -100246,7 +100067,7 @@
     "description": "Модель: Nike SB Dunk White Black. Артикул: 0968. Матеріал: Шкіра. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Nike SB Dunk White Black (арт. 0968) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike SB Dunk White Black (арт. 0968) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Nike SB Dunk White Black (арт. 0968) за 3250 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -101855,98 +101676,6 @@
     "seo": {
       "title": "Кросівки New Balance 740 Thinsulate (термо)Gore-Tex Grey (сірі) (арт. KS 2780) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Кросівки New Balance 740 Thinsulate (термо)Gore-Tex Grey (сірі) (арт. KS 2780) за 2680 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "244297",
-    "slug": "new-balance-725-termo-36-nb488",
-    "name": "New Balance 725 (термо)",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2600,
-    "oldPrice": 3467,
-    "costPrice": 2100,
-    "sku": "NB488",
-    "material": "Шкіра, вологостійкий текстиль, термоутеплювач, гума, піна, прошиті",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "44",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/b6a74e39-de2c-4101-98f5-ee604ded15ba.jpg"
-    ],
-    "description": "Модель: New Balance 725 (термо). Артикул: NB488. Матеріал: Шкіра, вологостійкий текстиль, термоутеплювач, гума, піна, прошиті. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 725 (термо) (арт. NB488) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 725 (термо) (арт. NB488) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -168219,8 +167948,7 @@
     "sizes": [
       "40",
       "41",
-      "42",
-      "44"
+      "42"
     ],
     "sizeChart": [
       {
@@ -168266,7 +167994,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -168693,7 +168421,6 @@
     "material": "Шкіра",
     "country": "В'єтнам",
     "sizes": [
-      "36",
       "38",
       "39",
       "40",
@@ -168704,7 +168431,7 @@
       {
         "size": "36",
         "cm": "22.5",
-        "available": true
+        "available": false
       },
       {
         "size": "37",
@@ -186594,98 +186321,6 @@
     "addedAt": 0
   },
   {
-    "id": "198906",
-    "slug": "new-balance-2000-36-2668",
-    "name": "New Balance 2000",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2750,
-    "oldPrice": 4104,
-    "costPrice": 2250,
-    "sku": "2668",
-    "material": "Текстиль, шкіра",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "42",
-      "43"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/11982538-a510-474a-98bd-5f49f6d22a25.jpg"
-    ],
-    "description": "Модель: New Balance 2000. Артикул: 2668. Матеріал: Текстиль, шкіра. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 2000 (арт. 2668) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 2000 (арт. 2668) за 2750 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
     "id": "198903",
     "slug": "new-balance-530-36-2665",
     "name": "New Balance 530",
@@ -188856,7 +188491,7 @@
     "price": 3900,
     "oldPrice": 6000,
     "minPrice": 3900,
-    "maxPrice": 4300,
+    "maxPrice": 4000,
     "costPrice": 3400,
     "sku": "UG129",
     "material": "Натуральна замша, натуральне хутро",
@@ -189023,9 +188658,9 @@
         "sku": "1779",
         "color": "Mustard Seed FUR",
         "colorSlug": "mustard-seed-fur",
-        "price": 4300,
-        "oldPrice": 5890,
-        "costPrice": 3800,
+        "price": 4000,
+        "oldPrice": 5479,
+        "costPrice": 3500,
         "sizes": [
           "37",
           "38",
@@ -194714,98 +194349,6 @@
     "addedAt": 0
   },
   {
-    "id": "191734",
-    "slug": "moncler-trailgrip-gore-tex-black-36-2378",
-    "name": "Moncler Trailgrip Gore-Tex Black",
-    "brand": "Інші бренди",
-    "brandSlug": "other",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 4000,
-    "oldPrice": 6667,
-    "costPrice": 3500,
-    "sku": "2378",
-    "material": "Кожа , Текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "42"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/eb056199-eff8-41ac-9052-a5ef571c2a1c.jpeg"
-    ],
-    "description": "Модель: Moncler Trailgrip Gore-Tex Black. Артикул: 2378. Матеріал: Кожа , Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Moncler Trailgrip Gore-Tex Black (арт. 2378) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Moncler Trailgrip Gore-Tex Black (арт. 2378) за 4000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
     "id": "191272",
     "slug": "krosivky-new-balance-1906r-cordura-dark-green-36-ks2652",
     "name": "Кросівки New Balance 1906R Cordura Dark Green",
@@ -198117,7 +197660,10 @@
     "inStock": true,
     "isHit": false,
     "images": [
-      "https://easydrop.one/media/uploads/images/base/6764e697-4d94-403d-995a-d401578050a2.jpeg"
+      "https://easydrop.one/media/uploads/images/base/8b0ff90a-d785-4ddf-9d8f-11370c3a8b2e.jpeg",
+      "https://easydrop.one/media/uploads/images/base/1316c7e7-8873-4bb8-8d0d-a33fbf5079e1.jpeg",
+      "https://easydrop.one/media/uploads/images/base/ca8e63b3-f0d1-4e5d-8b52-c3eeae75fb81.jpeg",
+      "https://easydrop.one/media/uploads/images/base/48cf64a5-25c7-4064-a4e4-6c0b3c2660ec.jpeg"
     ],
     "description": "Модель: Nike blazer low. Артикул: #DNK1147. Матеріал: Натуральна шкіра,текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
@@ -249761,9 +249307,9 @@
     "genderName": "Унісекс",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2800,
-    "oldPrice": 3733,
-    "costPrice": 2300,
+    "price": 2900,
+    "oldPrice": 3867,
+    "costPrice": 2400,
     "sku": "0348",
     "material": "Текстиль",
     "country": "В'єтнам",
@@ -249839,7 +249385,7 @@
     "description": "Модель: Nike Air Max DN Black/Purple. Артикул: 0348. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Nike Air Max DN Black/Purple (арт. 0348) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Air Max DN Black/Purple (арт. 0348) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Nike Air Max DN Black/Purple (арт. 0348) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -250896,9 +250442,9 @@
     "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2600,
-    "oldPrice": 4483,
-    "costPrice": 2100,
+    "price": 3000,
+    "oldPrice": 5172,
+    "costPrice": 2500,
     "sku": "0342",
     "material": "Замш",
     "country": "В'єтнам",
@@ -250972,7 +250518,7 @@
     "description": "Модель: New Balance 1906D Grey Beige. Артикул: 0342. Матеріал: Замш. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "New Balance 1906D Grey Beige (арт. 0342) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 1906D Grey Beige (арт. 0342) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте New Balance 1906D Grey Beige (арт. 0342) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -252497,9 +252043,9 @@
     "genderName": "Чоловічі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 2600,
-    "oldPrice": 3881,
-    "costPrice": 2100,
+    "price": 2590,
+    "oldPrice": 3866,
+    "costPrice": 2090,
     "sku": "0315",
     "material": "Gore Tex",
     "country": "В'єтнам",
@@ -252573,7 +252119,7 @@
     "description": "Модель: Asics Gel-NYC Total Black (Gore-Tex) (термо). Артикул: 0315. Матеріал: Gore Tex. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Asics Gel-NYC Total Black (Gore-Tex) (термо) (арт. 0315) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Asics Gel-NYC Total Black (Gore-Tex) (термо) (арт. 0315) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Asics Gel-NYC Total Black (Gore-Tex) (термо) (арт. 0315) за 2590 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -254022,7 +253568,6 @@
       "40",
       "41",
       "42",
-      "43",
       "44",
       "45"
     ],
@@ -254065,7 +253610,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -279307,7 +278852,6 @@
       "41",
       "42",
       "43",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -279354,7 +278898,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -288611,8 +288155,7 @@
       "41",
       "42",
       "43",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -288663,7 +288206,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
