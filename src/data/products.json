@@ -16265,7 +16265,6 @@
       "38",
       "41",
       "42",
-      "43",
       "44",
       "45"
     ],
@@ -16308,7 +16307,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -19414,7 +19413,6 @@
       "37",
       "38",
       "39",
-      "40",
       "41"
     ],
     "sizeChart": [
@@ -19441,7 +19439,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
@@ -21513,7 +21511,6 @@
       "37",
       "38",
       "39",
-      "40",
       "41",
       "43",
       "44"
@@ -21542,7 +21539,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
@@ -28620,8 +28617,7 @@
       "40",
       "41",
       "42",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -28672,7 +28668,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -29581,7 +29577,6 @@
       "40",
       "41",
       "42",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -29628,7 +29623,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -41613,7 +41608,6 @@
       "38",
       "39",
       "40",
-      "41",
       "42",
       "43",
       "44",
@@ -41649,7 +41643,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -101702,8 +101696,7 @@
       "40",
       "41",
       "42",
-      "43",
-      "44"
+      "43"
     ],
     "sizeChart": [
       {
@@ -101749,7 +101742,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -105410,7 +105403,6 @@
     "sizes": [
       "37",
       "41",
-      "43",
       "44"
     ],
     "sizeChart": [
@@ -105452,7 +105444,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -185841,98 +185833,6 @@
     "seo": {
       "title": "Adidas Handball Spezial x C.P. Company (арт. 0734) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Adidas Handball Spezial x C.P. Company (арт. 0734) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "199062",
-    "slug": "new-balance-574-x-stone-island-legacy-steel-blue-36-0732",
-    "name": "New Balance 574 x Stone Island Legacy Steel Blue",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2800,
-    "oldPrice": 4516,
-    "costPrice": 2300,
-    "sku": "0732",
-    "material": "Замш",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "43",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/e1d7e8c6-923f-49c1-b14a-e0a800d456d4.jpeg"
-    ],
-    "description": "Модель: New Balance 574 x Stone Island Legacy Steel Blue. Артикул: 0732. Матеріал: Замш. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 574 x Stone Island Legacy Steel Blue (арт. 0732) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 574 x Stone Island Legacy Steel Blue (арт. 0732) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
