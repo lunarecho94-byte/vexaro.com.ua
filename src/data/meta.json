@@ -1,5 +1,5 @@
 {
-  "total": 3279,
+  "total": 3278,
   "brands": [
     {
       "name": "Nike",
@@ -39,7 +39,7 @@
     {
       "name": "Premiata",
       "slug": "premiata",
-      "count": 56
+      "count": 55
     },
     {
       "name": "UGG",
@@ -186,14 +186,14 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3279
+      "count": 3278
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1691
+      "count": 1690
     },
     {
       "name": "Жіночі",
@@ -210,7 +210,7 @@
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 3057
+      "count": 3056
     },
     {
       "name": "Зима",

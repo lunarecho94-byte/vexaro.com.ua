@@ -9674,9 +9674,9 @@
     "genderName": "Чоловічі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2900,
-    "oldPrice": 5273,
-    "costPrice": 2400,
+    "price": 3000,
+    "oldPrice": 5455,
+    "costPrice": 2500,
     "sku": "0340",
     "material": "Шкіра",
     "country": "В'єтнам",
@@ -9753,7 +9753,7 @@
     "description": "Модель: New Balance 1906D Protection Pack Black Leather. Артикул: 0340. Матеріал: Шкіра. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "New Balance 1906D Protection Pack Black Leather (арт. 0340) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 1906D Protection Pack Black Leather (арт. 0340) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте New Balance 1906D Protection Pack Black Leather (арт. 0340) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1798127938
   },
@@ -61441,7 +61441,6 @@
     "sizes": [
       "43",
       "44",
-      "45",
       "46"
     ],
     "sizeChart": [
@@ -61493,7 +61492,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -132131,98 +132130,6 @@
     "addedAt": 0
   },
   {
-    "id": "229318",
-    "slug": "premiata-triple-black-2672",
-    "name": "Premiata Triple Black",
-    "brand": "Premiata",
-    "brandSlug": "premiata",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2950,
-    "oldPrice": 4097,
-    "costPrice": 2450,
-    "sku": "2672",
-    "material": "Кожа , Текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "42"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/a6f6ad0a-0f45-42e5-9b23-dc23b72bc510.jpeg"
-    ],
-    "description": "Модель: Premiata Triple Black. Артикул: 2672. Матеріал: Кожа , Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Premiata Triple Black (арт. 2672) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Premiata Triple Black (арт. 2672) за 2950 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
     "id": "229089",
     "slug": "krosivky-nike-shox-tl-black-chorni-36-ks2726",
     "name": "Кросівки Nike Shox TL Black (чорні)",
@@ -141945,9 +141852,9 @@
     "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2700,
-    "oldPrice": 4286,
-    "costPrice": 2200,
+    "price": 2800,
+    "oldPrice": 4444,
+    "costPrice": 2300,
     "sku": "0864",
     "material": "Текстиль",
     "country": "В'єтнам",
@@ -142022,7 +141929,7 @@
     "description": "Модель: Nike SB Dunk Low WMNS Lace Pack Regal Beige. Артикул: 0864. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Nike SB Dunk Low WMNS Lace Pack Regal Beige (арт. 0864) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike SB Dunk Low WMNS Lace Pack Regal Beige (арт. 0864) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Nike SB Dunk Low WMNS Lace Pack Regal Beige (арт. 0864) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -151122,9 +151029,9 @@
     "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2550,
-    "oldPrice": 3400,
-    "costPrice": 2050,
+    "price": 2600,
+    "oldPrice": 3467,
+    "costPrice": 2100,
     "sku": "0858",
     "material": "Текстиль",
     "country": "В'єтнам",
@@ -151199,7 +151106,7 @@
     "description": "Модель: Nike V2K Runtekk Flowers. Артикул: 0858. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Nike V2K Runtekk Flowers (арт. 0858) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike V2K Runtekk Flowers (арт. 0858) за 2550 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Nike V2K Runtekk Flowers (арт. 0858) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -275222,9 +275129,9 @@
     "genderName": "Унісекс",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2500,
-    "oldPrice": 3676,
-    "costPrice": 2000,
+    "price": 2700,
+    "oldPrice": 3971,
+    "costPrice": 2200,
     "sku": "0217",
     "material": "Замш",
     "country": "В'єтнам",
@@ -275301,7 +275208,7 @@
     "description": "Модель: New Balance 1906D Protection Pack Black Grey. Артикул: 0217. Матеріал: Замш. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "New Balance 1906D Protection Pack Black Grey (арт. 0217) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 1906D Protection Pack Black Grey (арт. 0217) за 2500 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте New Balance 1906D Protection Pack Black Grey (арт. 0217) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
