@@ -1,5 +1,5 @@
 {
-  "total": 3273,
+  "total": 3281,
   "brands": [
     {
       "name": "Nike",
@@ -9,7 +9,7 @@
     {
       "name": "New Balance",
       "slug": "newbalance",
-      "count": 760
+      "count": 765
     },
     {
       "name": "Adidas",
@@ -34,7 +34,7 @@
     {
       "name": "On Cloud",
       "slug": "oncloud",
-      "count": 65
+      "count": 64
     },
     {
       "name": "Premiata",
@@ -44,7 +44,7 @@
     {
       "name": "UGG",
       "slug": "ugg",
-      "count": 55
+      "count": 56
     },
     {
       "name": "Balenciaga",
@@ -59,7 +59,7 @@
     {
       "name": "Off-White",
       "slug": "offwhite",
-      "count": 37
+      "count": 38
     },
     {
       "name": "Golden Goose",
@@ -72,14 +72,14 @@
       "count": 23
     },
     {
-      "name": "Vans",
-      "slug": "vans",
+      "name": "Lacoste",
+      "slug": "lacoste",
       "count": 22
     },
     {
-      "name": "Lacoste",
-      "slug": "lacoste",
-      "count": 20
+      "name": "Vans",
+      "slug": "vans",
+      "count": 22
     },
     {
       "name": "Dior",
@@ -186,36 +186,36 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3273
+      "count": 3281
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1684
+      "count": 1691
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 994
+      "count": 996
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 595
+      "count": 594
     }
   ],
   "seasons": [
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 3050
+      "count": 3056
     },
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 223
+      "count": 225
     }
   ],
   "sizes": [
