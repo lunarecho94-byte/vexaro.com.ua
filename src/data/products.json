@@ -4994,101 +4994,6 @@
     "addedAt": 1798364801
   },
   {
-    "id": "244293",
-    "slug": "new-balance-9060-black-termo-1635tp",
-    "name": "New Balance 9060 Black (термо)",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 2860,
-    "oldPrice": 5500,
-    "costPrice": 2360,
-    "sku": "1635TP",
-    "material": "замш+Gore-tex+термо Omni-Tech",
-    "country": "В'єтнам",
-    "sizes": [
-      "42",
-      "43",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/96b4aea8-e07a-4274-908d-2cc8fb880160.jpg",
-      "https://easydrop.one/media/uploads/images/base/0f6110ab-0b17-4285-b55a-6ead0f892a8f.jpg",
-      "https://easydrop.one/media/uploads/images/base/1b79a16f-b4a3-4b76-b318-c0c55197703c.jpg",
-      "https://easydrop.one/media/uploads/images/base/ddff37c3-184b-4def-9710-adb0a226a86a.jpg"
-    ],
-    "description": "Модель: New Balance 9060 Black (термо). Артикул: 1635TP. Матеріал: замш+Gore-tex+термо Omni-Tech. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 9060 Black (термо) (арт. 1635TP) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 9060 Black (термо) (арт. 1635TP) за 2860 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1798364801
-  },
-  {
     "id": "241000",
     "slug": "nike-air-more-uptempo-low-black-1623tp",
     "name": "Nike Air More Uptempo Low Black",
@@ -13302,8 +13207,7 @@
     "sizes": [
       "38",
       "39",
-      "40",
-      "41"
+      "40"
     ],
     "sizeChart": [
       {
@@ -13334,7 +13238,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -18321,8 +18225,8 @@
     "brandSlug": "nike",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
+    "gender": "men",
+    "genderName": "Чоловічі",
     "season": "winter",
     "seasonName": "Зима",
     "price": 3100,
@@ -18332,7 +18236,6 @@
     "material": "Замшма , Мех",
     "country": "В'єтнам",
     "sizes": [
-      "38",
       "41",
       "42",
       "44",
@@ -18352,7 +18255,7 @@
       {
         "size": "38",
         "cm": "24.0",
-        "available": true
+        "available": false
       },
       {
         "size": "39",
@@ -28015,7 +27918,6 @@
     "material": "Текстиль, шкіра",
     "country": "В'єтнам",
     "sizes": [
-      "40",
       "41",
       "42",
       "43",
@@ -28046,7 +27948,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
@@ -54913,8 +54815,7 @@
       "39",
       "40",
       "42",
-      "43",
-      "44"
+      "43"
     ],
     "sizeChart": [
       {
@@ -54960,7 +54861,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -116555,9 +116456,9 @@
     "genderName": "Чоловічі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2800,
-    "oldPrice": 4000,
-    "costPrice": 2300,
+    "price": 3000,
+    "oldPrice": 4286,
+    "costPrice": 2500,
     "sku": "0909",
     "material": "Текстиль",
     "country": "В'єтнам",
@@ -116631,7 +116532,7 @@
     "description": "Модель: Nike Air Max Dn Orange. Артикул: 0909. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Nike Air Max Dn Orange (арт. 0909) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Air Max Dn Orange (арт. 0909) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Nike Air Max Dn Orange (арт. 0909) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -133198,7 +133099,6 @@
     "material": "Шкіра\\Сітка",
     "country": "-",
     "sizes": [
-      "36",
       "38",
       "39",
       "40",
@@ -133212,7 +133112,7 @@
       {
         "size": "36",
         "cm": "22.5",
-        "available": true
+        "available": false
       },
       {
         "size": "37",
@@ -244501,7 +244401,6 @@
     "sizes": [
       "40",
       "41",
-      "42",
       "43",
       "44",
       "45"
@@ -244540,7 +244439,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -250242,9 +250141,9 @@
     "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2400,
-    "oldPrice": 3871,
-    "costPrice": 1900,
+    "price": 2600,
+    "oldPrice": 4194,
+    "costPrice": 2100,
     "sku": "0352",
     "material": "Текстиль",
     "country": "В'єтнам",
@@ -250319,7 +250218,7 @@
     "description": "Модель: Asics Gel Kahana 8 Light Pink. Артикул: 0352. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Asics Gel Kahana 8 Light Pink (арт. 0352) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Asics Gel Kahana 8 Light Pink (арт. 0352) за 2400 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Asics Gel Kahana 8 Light Pink (арт. 0352) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
