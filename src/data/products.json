@@ -4994,101 +4994,6 @@
     "addedAt": 1798364801
   },
   {
-    "id": "241000",
-    "slug": "nike-air-more-uptempo-low-black-1623tp",
-    "name": "Nike Air More Uptempo Low Black",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2880,
-    "oldPrice": 4431,
-    "costPrice": 2380,
-    "sku": "1623TP",
-    "material": "текстиль+нубук",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "43",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/5a025141-d1ff-482d-b1a7-7a73a709ea97.jpg",
-      "https://easydrop.one/media/uploads/images/base/5ffd674b-0c76-474f-b231-2747fc551b57.jpg",
-      "https://easydrop.one/media/uploads/images/base/c07b11a2-9b5c-4bf7-9297-09526043f7f1.jpg",
-      "https://easydrop.one/media/uploads/images/base/4506080b-a9f7-4a2e-bad2-f736344e6f89.jpg"
-    ],
-    "description": "Модель: Nike Air More Uptempo Low Black. Артикул: 1623TP. Матеріал: текстиль+нубук. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike Air More Uptempo Low Black (арт. 1623TP) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Air More Uptempo Low Black (арт. 1623TP) за 2880 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1798364801
-  },
-  {
     "id": "130684",
     "slug": "nike-air-jordan-1-retro-low-og-sp-travis-scott-736tp",
     "name": "Nike Air Jordan 1 Retro Low OG SP 'Travis Scott",
@@ -131099,9 +131004,9 @@
     "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2500,
-    "oldPrice": 4032,
-    "costPrice": 2000,
+    "price": 3600,
+    "oldPrice": 5806,
+    "costPrice": 3100,
     "sku": "3006",
     "material": "Шкіра, текстиль",
     "country": "В'єтнам",
@@ -131178,7 +131083,7 @@
     "description": "Модель: New Balance 530 x Miu Miu. Артикул: 3006. Матеріал: Шкіра, текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "New Balance 530 x Miu Miu (арт. 3006) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 530 x Miu Miu (арт. 3006) за 2500 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте New Balance 530 x Miu Miu (арт. 3006) за 3600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -152643,7 +152548,6 @@
       "38",
       "39",
       "40",
-      "41",
       "44"
     ],
     "sizeChart": [
@@ -152675,7 +152579,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
