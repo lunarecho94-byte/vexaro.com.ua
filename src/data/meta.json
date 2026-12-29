@@ -1,10 +1,10 @@
 {
-  "total": 3275,
+  "total": 3273,
   "brands": [
     {
       "name": "Nike",
       "slug": "nike",
-      "count": 1191
+      "count": 1190
     },
     {
       "name": "New Balance",
@@ -19,7 +19,7 @@
     {
       "name": "Asics",
       "slug": "asics",
-      "count": 310
+      "count": 311
     },
     {
       "name": "Salomon",
@@ -104,7 +104,7 @@
     {
       "name": "The North Face",
       "slug": "tnf",
-      "count": 11
+      "count": 10
     },
     {
       "name": "Under Armour",
@@ -124,7 +124,7 @@
     {
       "name": "Converse",
       "slug": "converse",
-      "count": 8
+      "count": 7
     },
     {
       "name": "Louis Vuitton",
@@ -186,24 +186,24 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3275
+      "count": 3273
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1690
+      "count": 1689
     },
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 996
+      "count": 994
     },
     {
       "name": "Унісекс",
       "slug": "unisex",
-      "count": 589
+      "count": 590
     }
   ],
   "seasons": [
@@ -215,7 +215,7 @@
     {
       "name": "Зима",
       "slug": "winter",
-      "count": 220
+      "count": 218
     }
   ],
   "sizes": [
