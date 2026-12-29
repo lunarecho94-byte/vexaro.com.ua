@@ -1,5 +1,5 @@
 {
-  "total": 3273,
+  "total": 3274,
   "brands": [
     {
       "name": "Nike",
@@ -54,7 +54,7 @@
     {
       "name": "Air Jordan",
       "slug": "jordan",
-      "count": 43
+      "count": 44
     },
     {
       "name": "Off-White",
@@ -186,7 +186,7 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3273
+      "count": 3274
     }
   ],
   "genders": [
@@ -198,7 +198,7 @@
     {
       "name": "Жіночі",
       "slug": "women",
-      "count": 994
+      "count": 995
     },
     {
       "name": "Унісекс",
@@ -210,7 +210,7 @@
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 3055
+      "count": 3056
     },
     {
       "name": "Зима",
