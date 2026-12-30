@@ -15776,99 +15776,6 @@
     "addedAt": 1798109680
   },
   {
-    "id": "227810",
-    "slug": "salomon-xt-mm6-x-maison-margiela-black-red-2654",
-    "name": "Salomon XT-MM6 x Maison Margiela Black Red",
-    "brand": "Salomon",
-    "brandSlug": "salomon",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3800,
-    "oldPrice": 6129,
-    "costPrice": 3300,
-    "sku": "2654",
-    "material": "Текстиь",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "43"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/3c96fca5-389e-4b54-be33-873699d25c23.jpeg",
-      "https://easydrop.one/media/uploads/images/base/a3488edd-e250-4cfe-a0b2-084c138f0d79.jpg"
-    ],
-    "description": "Модель: Salomon XT-MM6 x Maison Margiela Black Red. Артикул: 2654. Матеріал: Текстиь. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Salomon XT-MM6 x Maison Margiela Black Red (арт. 2654) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Salomon XT-MM6 x Maison Margiela Black Red (арт. 2654) за 3800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1798109680
-  },
-  {
     "id": "207611",
     "slug": "salomon-xt-6-white-pink-0792",
     "name": "Salomon XT-6 White Pink",
@@ -31833,7 +31740,6 @@
       "40",
       "41",
       "42",
-      "43",
       "44"
     ],
     "sizeChart": [
@@ -31875,7 +31781,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -81712,7 +81618,6 @@
     "sizes": [
       "38",
       "39",
-      "40",
       "41",
       "42",
       "43",
@@ -81743,7 +81648,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
