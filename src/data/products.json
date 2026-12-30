@@ -12428,7 +12428,6 @@
     "country": "В'єтнам",
     "sizes": [
       "36",
-      "38",
       "42",
       "45",
       "46"
@@ -12447,7 +12446,7 @@
       {
         "size": "38",
         "cm": "24.0",
-        "available": true
+        "available": false
       },
       {
         "size": "39",
@@ -13978,8 +13977,7 @@
     "sizes": [
       "42",
       "43",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -14030,7 +14028,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -20052,9 +20050,9 @@
     "genderName": "Чоловічі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2700,
-    "oldPrice": 4030,
-    "costPrice": 2200,
+    "price": 2800,
+    "oldPrice": 4179,
+    "costPrice": 2300,
     "sku": "0583",
     "material": "Сітка",
     "country": "В'єтнам",
@@ -20131,7 +20129,7 @@
     "description": "Модель: Nike Shox Ride 2 SP х Supreme. Артикул: 0583. Матеріал: Сітка. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Nike Shox Ride 2 SP х Supreme (арт. 0583) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Shox Ride 2 SP х Supreme (арт. 0583) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Nike Shox Ride 2 SP х Supreme (арт. 0583) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797933411
   },
@@ -20990,8 +20988,8 @@
     "brandSlug": "nike",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
+    "gender": "men",
+    "genderName": "Чоловічі",
     "season": "winter",
     "seasonName": "Зима",
     "price": 3100,
@@ -21001,7 +20999,6 @@
     "material": "Замшма , Мех",
     "country": "В'єтнам",
     "sizes": [
-      "37",
       "41",
       "42",
       "44",
@@ -21016,7 +21013,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": true
+        "available": false
       },
       {
         "size": "38",
@@ -33937,6 +33934,7 @@
       "40",
       "41",
       "42",
+      "43",
       "45"
     ],
     "sizeChart": [
@@ -33978,7 +33976,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -67180,6 +67178,7 @@
       "40",
       "41",
       "42",
+      "43",
       "44",
       "45"
     ],
@@ -67222,7 +67221,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -71755,101 +71754,6 @@
     "seo": {
       "title": "Кросівки Nike Cortez x Union L.A Gray/Black (сірі) (арт. KS 2853) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Кросівки Nike Cortez x Union L.A Gray/Black (сірі) (арт. KS 2853) за 2580 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "255911",
-    "slug": "krosivky-nike-air-max-90-total-black-chorni-36-ks2851",
-    "name": "Кросівки Nike Air Max 90 Total Black (чорні)",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2690,
-    "oldPrice": 3956,
-    "costPrice": 2190,
-    "sku": "KS 2851",
-    "material": "Шкіра, текстиль",
-    "country": "Китай",
-    "sizes": [
-      "41",
-      "43",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/d6d69957-0004-4258-ab9b-10a4e4616416.jpg",
-      "https://easydrop.one/media/uploads/images/base/0b547445-20b5-4cf2-9c50-c538d6086183.jpg",
-      "https://easydrop.one/media/uploads/images/base/decbc18b-5f0c-41f2-8253-3b59ad1549ad.jpg",
-      "https://easydrop.one/media/uploads/images/base/e80ef89b-ca52-44a0-b154-57fb53f6ac3a.jpg"
-    ],
-    "description": "Модель: Кросівки Nike Air Max 90 Total Black (чорні). Артикул: KS 2851. Матеріал: Шкіра, текстиль. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Кросівки Nike Air Max 90 Total Black (чорні) (арт. KS 2851) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Кросівки Nike Air Max 90 Total Black (чорні) (арт. KS 2851) за 2690 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -97623,8 +97527,7 @@
       "39",
       "42",
       "43",
-      "44",
-      "45"
+      "44"
     ],
     "sizeChart": [
       {
@@ -97675,7 +97578,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": true
+        "available": false
       },
       {
         "size": "46",
@@ -137689,7 +137592,6 @@
       "36",
       "37",
       "38",
-      "39",
       "40"
     ],
     "sizeChart": [
@@ -137711,7 +137613,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
@@ -176598,6 +176500,7 @@
     "sizes": [
       "40",
       "41",
+      "42",
       "43",
       "44"
     ],
@@ -176635,7 +176538,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": false
+        "available": true
       },
       {
         "size": "43",
@@ -188511,7 +188414,6 @@
     "sizes": [
       "40",
       "41",
-      "43",
       "44"
     ],
     "sizeChart": [
@@ -188553,7 +188455,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -202493,98 +202395,6 @@
     "seo": {
       "title": "Asics Gel-NYC (арт. 2477) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Asics Gel-NYC (арт. 2477) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "184885",
-    "slug": "new-balance-9060-36-2475",
-    "name": "New Balance 9060",
-    "brand": "New Balance",
-    "brandSlug": "newbalance",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2900,
-    "oldPrice": 4028,
-    "costPrice": 2400,
-    "sku": "2475",
-    "material": "Текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "42",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "23.0",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": true,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/87f9e6df-7d46-46a8-9bc3-687ed7e36c4a.jpg"
-    ],
-    "description": "Модель: New Balance 9060. Артикул: 2475. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "New Balance 9060 (арт. 2475) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 9060 (арт. 2475) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -251101,9 +250911,9 @@
     "genderName": "Чоловічі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2790,
-    "oldPrice": 5580,
-    "costPrice": 2290,
+    "price": 2880,
+    "oldPrice": 5760,
+    "costPrice": 2380,
     "sku": "1409TP",
     "material": "текстиль Cordura +замш",
     "country": "Китай",
@@ -251179,7 +250989,7 @@
     "description": "Модель: New Balance 1906R Cordura Black. Артикул: 1409TP. Матеріал: текстиль Cordura +замш. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "New Balance 1906R Cordura Black (арт. 1409TP) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 1906R Cordura Black (арт. 1409TP) за 2790 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте New Balance 1906R Cordura Black (арт. 1409TP) за 2880 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -288056,7 +287866,6 @@
     "material": "Водонепроникний текстиль",
     "country": "Китай",
     "sizes": [
-      "41",
       "42",
       "44",
       "45"
@@ -288090,7 +287899,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
