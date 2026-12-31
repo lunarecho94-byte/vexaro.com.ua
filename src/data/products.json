@@ -6249,8 +6249,8 @@
     "brandSlug": "newbalance",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
+    "gender": "women",
+    "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
     "price": 3100,
@@ -6263,8 +6263,7 @@
       "37",
       "38",
       "39",
-      "41",
-      "42"
+      "41"
     ],
     "sizeChart": [
       {
@@ -6300,7 +6299,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -43216,9 +43215,9 @@
     "genderName": "Жіночі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 3100,
-    "oldPrice": 4627,
-    "costPrice": 2600,
+    "price": 2500,
+    "oldPrice": 3731,
+    "costPrice": 2000,
     "sku": "1152",
     "material": "Хутро",
     "country": "В'єтнам",
@@ -43294,7 +43293,7 @@
     "description": "Модель: UGG Ultra Mini Platform Beige. Артикул: 1152. Матеріал: Хутро. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "UGG Ultra Mini Platform Beige (арт. 1152) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте UGG Ultra Mini Platform Beige (арт. 1152) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте UGG Ultra Mini Platform Beige (арт. 1152) за 2500 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1796741832
   },
@@ -221777,7 +221776,6 @@
     "country": "В'єтнам",
     "sizes": [
       "36",
-      "37",
       "38",
       "39",
       "40",
@@ -221796,7 +221794,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": true
+        "available": false
       },
       {
         "size": "38",
@@ -249042,7 +249040,6 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
-      "43",
       "44",
       "45"
     ],
@@ -249085,7 +249082,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -269651,7 +269648,6 @@
     "material": "Кожа , Замша , Текстиль",
     "country": "В'єтнам",
     "sizes": [
-      "36",
       "37",
       "38",
       "40",
@@ -269661,7 +269657,7 @@
       {
         "size": "36",
         "cm": "22.5",
-        "available": true
+        "available": false
       },
       {
         "size": "37",
