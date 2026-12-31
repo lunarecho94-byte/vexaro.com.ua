@@ -258,7 +258,8 @@ COLOR_WORDS = {
 
 # Explicitly excluded items per store owner request
 EXCLUDED_SKUS = {'2688', '253863', 'NK163', '226824', 'NN31', 'NB132',
-                 '241791'}  # 241791 = KS 2768 Nike Ja 3 Scratch 3.0 Turbo Green (бірюзові), removed 2026-12-31
+                 '241791',  # 241791 = KS 2768 Nike Ja 3 Scratch 3.0 Turbo Green (бірюзові), removed 2026-12-31
+                 'NK162', '226827'}  # 226827 = NK162 Nike Mind 001 Light Smoke Grey, removed 2026-12-31
 
 # Pinned products permanently pinned at top by store owner request (supports 'id:...' or SKU)
 PINNED_FILE = os.path.join(SRC_DATA_DIR, 'pinned.json')
