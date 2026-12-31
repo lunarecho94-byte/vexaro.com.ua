@@ -1,5 +1,5 @@
 {
-  "total": 3285,
+  "total": 3284,
   "brands": [
     {
       "name": "Nike",
@@ -14,7 +14,7 @@
     {
       "name": "Adidas",
       "slug": "adidas",
-      "count": 334
+      "count": 333
     },
     {
       "name": "Asics",
@@ -186,14 +186,14 @@
     {
       "name": "Взуття",
       "slug": "shoes",
-      "count": 3285
+      "count": 3284
     }
   ],
   "genders": [
     {
       "name": "Чоловічі",
       "slug": "men",
-      "count": 1700
+      "count": 1699
     },
     {
       "name": "Жіночі",
@@ -210,7 +210,7 @@
     {
       "name": "Демісезон",
       "slug": "demi",
-      "count": 3067
+      "count": 3066
     },
     {
       "name": "Зима",

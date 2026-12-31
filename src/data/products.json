@@ -3624,8 +3624,7 @@
       "42",
       "43",
       "44",
-      "45",
-      "46"
+      "45"
     ],
     "sizeChart": [
       {
@@ -3681,7 +3680,7 @@
       {
         "size": "46",
         "cm": "29.5",
-        "available": true
+        "available": false
       }
     ],
     "inStock": true,
@@ -35056,98 +35055,6 @@
     "seo": {
       "title": "Nike Air Max DN (арт. 1501) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Nike Air Max DN (арт. 1501) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797510276
-  },
-  {
-    "id": "77410",
-    "slug": "adidas-ultrabust-termo-930tp",
-    "name": "Adidas Ultrabust TERMO",
-    "brand": "Adidas",
-    "brandSlug": "adidas",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 1290,
-    "oldPrice": 2224,
-    "costPrice": 790,
-    "sku": "930TP",
-    "material": "еко шкіра",
-    "country": "Туреччина",
-    "sizes": [
-      "40",
-      "41",
-      "43"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/52f5f096-8a4d-4272-8c68-19a7420978c4.jpg"
-    ],
-    "description": "Модель: Adidas Ultrabust TERMO. Артикул: 930TP. Матеріал: еко шкіра. Сезон: Демісезон. Виробництво: Туреччина. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Adidas Ultrabust TERMO (арт. 930TP) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Adidas Ultrabust TERMO (арт. 930TP) за 1290 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797510276
   },
@@ -310972,8 +310879,7 @@
     "sizes": [
       "36",
       "39",
-      "40",
-      "41"
+      "40"
     ],
     "sizeChart": [
       {
@@ -311009,7 +310915,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
