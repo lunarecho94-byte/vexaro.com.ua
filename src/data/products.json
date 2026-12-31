@@ -3624,7 +3624,8 @@
       "42",
       "43",
       "44",
-      "45"
+      "45",
+      "46"
     ],
     "sizeChart": [
       {
@@ -3680,7 +3681,7 @@
       {
         "size": "46",
         "cm": "29.5",
-        "available": false
+        "available": true
       }
     ],
     "inStock": true,
@@ -10869,9 +10870,9 @@
     "genderName": "Чоловічі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 3100,
-    "oldPrice": 5636,
-    "costPrice": 2600,
+    "price": 3200,
+    "oldPrice": 5818,
+    "costPrice": 2700,
     "sku": "1186",
     "material": "Текстиль",
     "country": "В'єтнам",
@@ -10951,7 +10952,7 @@
     "description": "Модель: Salomon XT-6 Brown. Артикул: 1186. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Salomon XT-6 Brown (арт. 1186) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Salomon XT-6 Brown (арт. 1186) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Salomon XT-6 Brown (арт. 1186) за 3200 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1798127938
   },
@@ -16824,8 +16825,7 @@
       "42",
       "43",
       "44",
-      "45",
-      "46"
+      "45"
     ],
     "sizeChart": [
       {
@@ -16881,7 +16881,7 @@
       {
         "size": "46",
         "cm": "29.5",
-        "available": true
+        "available": false
       }
     ],
     "inStock": true,
@@ -39413,8 +39413,7 @@
       "37",
       "38",
       "39",
-      "40",
-      "41"
+      "40"
     ],
     "sizeChart": [
       {
@@ -39445,7 +39444,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": true
+        "available": false
       },
       {
         "size": "42",
@@ -71370,101 +71369,6 @@
     "seo": {
       "title": "Nike Air Max 90 black blue (арт. #DAIR05) — купити в інтернет-магазині VEXARO",
       "description": "Замовляйте Nike Air Max 90 black blue (арт. #DAIR05) за 2950 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
-    "id": "255928",
-    "slug": "nike-sb-dunk-white-brown-gore-tex-36-dnk213",
-    "name": "Nike sb Dunk white brown Gore-Tex",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 3100,
-    "oldPrice": 5000,
-    "costPrice": 2600,
-    "sku": "#DNK213",
-    "material": "Шкіра",
-    "country": "В'єтнам",
-    "sizes": [
-      "37",
-      "38",
-      "44"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": true
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": true
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": false
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": true
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/8a97ef5c-40a7-4b96-8d3f-3893b3e323e0.jpeg",
-      "https://easydrop.one/media/uploads/images/base/f410a1ec-38ee-43ce-8f19-eb9b0bd42fdb.jpeg",
-      "https://easydrop.one/media/uploads/images/base/8688670c-eddd-40ae-8c98-53a46f0e8ee7.jpeg",
-      "https://easydrop.one/media/uploads/images/base/943fd00b-0417-409e-a043-e3944c19d875.jpeg"
-    ],
-    "description": "Модель: Nike sb Dunk white brown Gore-Tex. Артикул: #DNK213. Матеріал: Шкіра. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike sb Dunk white brown Gore-Tex (арт. #DNK213) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike sb Dunk white brown Gore-Tex (арт. #DNK213) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -174439,9 +174343,9 @@
     "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2700,
-    "oldPrice": 3699,
-    "costPrice": 2200,
+    "price": 2800,
+    "oldPrice": 3836,
+    "costPrice": 2300,
     "sku": "0799",
     "material": "Текстиль",
     "country": "В'єтнам",
@@ -174517,7 +174421,7 @@
     "description": "Модель: Asics Gel-1130 Pink Silver. Артикул: 0799. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Asics Gel-1130 Pink Silver (арт. 0799) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Asics Gel-1130 Pink Silver (арт. 0799) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Asics Gel-1130 Pink Silver (арт. 0799) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -186332,7 +186236,6 @@
     "material": "Кожа , замша",
     "country": "В'єтнам",
     "sizes": [
-      "38",
       "39",
       "41",
       "42",
@@ -186353,7 +186256,7 @@
       {
         "size": "38",
         "cm": "24.0",
-        "available": true
+        "available": false
       },
       {
         "size": "39",
@@ -201182,9 +201085,9 @@
     "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2700,
-    "oldPrice": 5192,
-    "costPrice": 2200,
+    "price": 2800,
+    "oldPrice": 5385,
+    "costPrice": 2300,
     "sku": "0661",
     "material": "Замш",
     "country": "В'єтнам",
@@ -201260,7 +201163,7 @@
     "description": "Модель: Asics Gel Nyc Cream Mineral Beige Pink. Артикул: 0661. Матеріал: Замш. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Asics Gel Nyc Cream Mineral Beige Pink (арт. 0661) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Asics Gel Nyc Cream Mineral Beige Pink (арт. 0661) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Asics Gel Nyc Cream Mineral Beige Pink (арт. 0661) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
