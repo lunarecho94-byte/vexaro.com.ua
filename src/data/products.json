@@ -1,5 +1,97 @@
 [
   {
+    "id": "201210",
+    "slug": "nike-air-more-uptempo-white-pink-2432",
+    "name": "Nike Air More Uptempo White Pink",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "women",
+    "genderName": "Жіночі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2600,
+    "oldPrice": 3714,
+    "costPrice": 2100,
+    "sku": "2432",
+    "material": "Кожа",
+    "country": "В'єтнам",
+    "sizes": [
+      "37",
+      "38",
+      "40"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": true
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": true
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": true
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": false
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/e0ee473d-6b5f-456e-8d3a-db30f33dfe55.jpeg"
+    ],
+    "description": "Модель: Nike Air More Uptempo White Pink. Артикул: 2432. Матеріал: Кожа. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike Air More Uptempo White Pink (арт. 2432) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike Air More Uptempo White Pink (арт. 2432) за 2600 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1798712242
+  },
+  {
     "id": "258887",
     "slug": "salomon-xt-6-gore-tex-black-silver-1675tp",
     "name": "Salomon XT-6 GORE-TEX Black / Silver",
@@ -11933,9 +12025,9 @@
     "genderName": "Унісекс",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 3000,
-    "oldPrice": 4167,
-    "costPrice": 2500,
+    "price": 3150,
+    "oldPrice": 4375,
+    "costPrice": 2650,
     "sku": "0804",
     "material": "Текстиль",
     "country": "В'єтнам",
@@ -12014,7 +12106,7 @@
     "description": "Модель: Asics Gel Nyc Grey Black. Артикул: 0804. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Asics Gel Nyc Grey Black (арт. 0804) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Asics Gel Nyc Grey Black (арт. 0804) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Asics Gel Nyc Grey Black (арт. 0804) за 3150 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1798127938
   },
@@ -20065,6 +20157,7 @@
     "country": "В'єтнам",
     "sizes": [
       "40",
+      "41",
       "42",
       "43",
       "44",
@@ -20099,7 +20192,7 @@
       {
         "size": "41",
         "cm": "26.0",
-        "available": false
+        "available": true
       },
       {
         "size": "42",
@@ -21574,6 +21667,7 @@
     "sizes": [
       "41",
       "42",
+      "43",
       "44",
       "45"
     ],
@@ -21616,7 +21710,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -25672,7 +25766,6 @@
     "country": "В'єтнам",
     "sizes": [
       "41",
-      "42",
       "43",
       "44",
       "45",
@@ -25712,7 +25805,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
@@ -36003,98 +36096,6 @@
     "addedAt": 1797446118
   },
   {
-    "id": "213128",
-    "slug": "lacoste-spinor-2884",
-    "name": "Lacoste Spinor",
-    "brand": "Lacoste",
-    "brandSlug": "lacoste",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2300,
-    "oldPrice": 4340,
-    "costPrice": 1800,
-    "sku": "2884",
-    "material": "Шкіра, текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "41",
-      "42",
-      "45"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": false
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": true
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/3b64d696-f5ab-4039-a144-a980e51c9585.jpg"
-    ],
-    "description": "Модель: Lacoste Spinor. Артикул: 2884. Матеріал: Шкіра, текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Lacoste Spinor (арт. 2884) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Lacoste Spinor (арт. 2884) за 2300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797434013
-  },
-  {
     "id": "199981",
     "slug": "asics-gel-nimbus-10-1-2697",
     "name": "Asics Gel-Nimbus 10.1",
@@ -38730,9 +38731,9 @@
     "genderName": "Чоловічі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 3300,
-    "oldPrice": 6346,
-    "costPrice": 2800,
+    "price": 3700,
+    "oldPrice": 7115,
+    "costPrice": 3200,
     "sku": "11002",
     "material": "Шкіра",
     "country": "В'єтнам",
@@ -38811,7 +38812,7 @@
     "description": "Модель: Jordan 13 Retro Altitude Total Black. Артикул: 11002. Матеріал: Шкіра. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Jordan 13 Retro Altitude Total Black (арт. 11002) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Jordan 13 Retro Altitude Total Black (арт. 11002) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Jordan 13 Retro Altitude Total Black (арт. 11002) за 3700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1797111040
   },
@@ -40352,8 +40353,8 @@
     "brandSlug": "ugg",
     "category": "Взуття",
     "categorySlug": "shoes",
-    "gender": "unisex",
-    "genderName": "Унісекс",
+    "gender": "women",
+    "genderName": "Жіночі",
     "season": "winter",
     "seasonName": "Зима",
     "price": 1600,
@@ -40365,8 +40366,7 @@
     "sizes": [
       "36",
       "38",
-      "39",
-      "43"
+      "39"
     ],
     "sizeChart": [
       {
@@ -40407,7 +40407,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -58850,6 +58850,7 @@
       "40",
       "41",
       "42",
+      "43",
       "44",
       "45"
     ],
@@ -58892,7 +58893,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
@@ -65451,9 +65452,9 @@
     "genderName": "Чоловічі",
     "season": "winter",
     "seasonName": "Зима",
-    "price": 2900,
-    "oldPrice": 4143,
-    "costPrice": 2400,
+    "price": 3200,
+    "oldPrice": 4571,
+    "costPrice": 2700,
     "sku": "4004",
     "material": "GORE-TEX, шкіра, текстиль",
     "country": "В'єтнам",
@@ -65528,7 +65529,7 @@
     "description": "Модель: Asics Gel-Kahana 8 Black Grey Gore-Tex. Артикул: 4004. Матеріал: GORE-TEX, шкіра, текстиль. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Asics Gel-Kahana 8 Black Grey Gore-Tex (арт. 4004) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Asics Gel-Kahana 8 Black Grey Gore-Tex (арт. 4004) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Asics Gel-Kahana 8 Black Grey Gore-Tex (арт. 4004) за 3200 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -68227,9 +68228,9 @@
     "genderName": "Чоловічі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 3100,
-    "oldPrice": 5849,
-    "costPrice": 2600,
+    "price": 3290,
+    "oldPrice": 6208,
+    "costPrice": 2790,
     "sku": "12001",
     "material": "Текстиль, гума",
     "country": "В'єтнам",
@@ -68306,7 +68307,7 @@
     "description": "Модель: Salomon XT-6 Beige Black Gore-Tex. Артикул: 12001. Матеріал: Текстиль, гума. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Salomon XT-6 Beige Black Gore-Tex (арт. 12001) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Salomon XT-6 Beige Black Gore-Tex (арт. 12001) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Salomon XT-6 Beige Black Gore-Tex (арт. 12001) за 3290 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -94965,7 +94966,6 @@
     "sizes": [
       "40",
       "42",
-      "43",
       "44",
       "45"
     ],
@@ -95008,7 +95008,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -112502,9 +112502,9 @@
     "genderName": "Унісекс",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 3100,
-    "oldPrice": 5167,
-    "costPrice": 2600,
+    "price": 3500,
+    "oldPrice": 5833,
+    "costPrice": 3000,
     "sku": "7002",
     "material": "Шкіра,текстиль",
     "country": "В'єтнам",
@@ -112584,7 +112584,7 @@
     "description": "Модель: OFF-WHITE Be Right Back Grey Black. Артикул: 7002. Матеріал: Шкіра,текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "OFF-WHITE Be Right Back Grey Black (арт. 7002) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте OFF-WHITE Be Right Back Grey Black (арт. 7002) за 3100 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте OFF-WHITE Be Right Back Grey Black (арт. 7002) за 3500 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -112692,9 +112692,9 @@
     "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2700,
-    "oldPrice": 5192,
-    "costPrice": 2200,
+    "price": 2800,
+    "oldPrice": 5385,
+    "costPrice": 2300,
     "sku": "2001",
     "material": "Шкіра,замша",
     "country": "В'єтнам",
@@ -112769,7 +112769,7 @@
     "description": "Модель: Adidas Spezial Brown Beige White Cow. Артикул: 2001. Матеріал: Шкіра,замша. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "Adidas Spezial Brown Beige White Cow (арт. 2001) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Adidas Spezial Brown Beige White Cow (арт. 2001) за 2700 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте Adidas Spezial Brown Beige White Cow (арт. 2001) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -177824,6 +177824,7 @@
     "material": "Кожа , замша",
     "country": "В'єтнам",
     "sizes": [
+      "37",
       "38",
       "39",
       "41"
@@ -177837,7 +177838,7 @@
       {
         "size": "37",
         "cm": "23.5",
-        "available": false
+        "available": true
       },
       {
         "size": "38",
@@ -191969,7 +191970,6 @@
         "oldPrice": 5479,
         "costPrice": 3500,
         "sizes": [
-          "37",
           "38",
           "39",
           "40"
@@ -191983,7 +191983,7 @@
           {
             "size": "37",
             "cm": "23.5",
-            "available": true
+            "available": false
           },
           {
             "size": "38",
@@ -227174,7 +227174,6 @@
       "40",
       "41",
       "42",
-      "43",
       "44",
       "45"
     ],
@@ -227217,7 +227216,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -239573,9 +239572,9 @@
     "genderName": "Унісекс",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 3000,
-    "oldPrice": 4615,
-    "costPrice": 2500,
+    "price": 3190,
+    "oldPrice": 4908,
+    "costPrice": 2690,
     "sku": "0451",
     "material": "Замш",
     "country": "В'єтнам",
@@ -239654,7 +239653,7 @@
     "description": "Модель: New Balance 9060 Grey. Артикул: 0451. Матеріал: Замш. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "New Balance 9060 Grey (арт. 0451) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 9060 Grey (арт. 0451) за 3000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте New Balance 9060 Grey (арт. 0451) за 3190 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
@@ -260560,7 +260559,6 @@
     "sizes": [
       "41",
       "42",
-      "44",
       "45"
     ],
     "sizeChart": [
@@ -260607,7 +260605,7 @@
       {
         "size": "44",
         "cm": "28.0",
-        "available": true
+        "available": false
       },
       {
         "size": "45",
@@ -263669,9 +263667,9 @@
     "genderName": "Жіночі",
     "season": "demi",
     "seasonName": "Демісезон",
-    "price": 2800,
-    "oldPrice": 4000,
-    "costPrice": 2300,
+    "price": 3050,
+    "oldPrice": 4357,
+    "costPrice": 2550,
     "sku": "0186",
     "material": "Замш",
     "country": "В'єтнам",
@@ -263745,7 +263743,7 @@
     "description": "Модель: New Balance 9060 Pink Grey. Артикул: 0186. Матеріал: Замш. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
       "title": "New Balance 9060 Pink Grey (арт. 0186) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте New Balance 9060 Pink Grey (арт. 0186) за 2800 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "description": "Замовляйте New Balance 9060 Pink Grey (арт. 0186) за 3050 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 0
   },
