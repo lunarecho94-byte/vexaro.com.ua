@@ -98775,7 +98775,6 @@
     "material": "Кожа ,Замша , сетка",
     "country": "В'єтнам",
     "sizes": [
-      "36",
       "38",
       "39",
       "40"
@@ -98784,7 +98783,7 @@
       {
         "size": "36",
         "cm": "22.5",
-        "available": true
+        "available": false
       },
       {
         "size": "37",
@@ -221382,101 +221381,6 @@
     "addedAt": 0
   },
   {
-    "id": "165491",
-    "slug": "nike-air-max-270-full-black-premium-36-dnb393",
-    "name": "Nike Air Max 270 full black premium",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "women",
-    "genderName": "Жіночі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2000,
-    "oldPrice": 3333,
-    "costPrice": 1500,
-    "sku": "#DNB393",
-    "material": "Текстиль,резина,піна",
-    "country": "В'єтнам",
-    "sizes": [
-      "38",
-      "40",
-      "41"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": true
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/71403f65-eb0b-4413-87e1-b6e2d51b7737.jpeg",
-      "https://easydrop.one/media/uploads/images/base/ec53e10a-880d-48e7-a201-40f7db30f79a.jpeg",
-      "https://easydrop.one/media/uploads/images/base/b10b7ffc-445d-489b-bd93-4ddb12492016.jpeg",
-      "https://easydrop.one/media/uploads/images/base/d1e8cab0-7472-446d-9f2d-d89bfe7b8eb6.jpeg"
-    ],
-    "description": "Модель: Nike Air Max 270 full black premium. Артикул: #DNB393. Матеріал: Текстиль,резина,піна. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike Air Max 270 full black premium (арт. #DNB393) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike Air Max 270 full black premium (арт. #DNB393) за 2000 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 0
-  },
-  {
     "id": "164824",
     "slug": "new-balance-530-grey-silver-36-dnb1001",
     "name": "New Balance 530 grey silver",
@@ -300791,7 +300695,6 @@
       "39",
       "40",
       "41",
-      "42",
       "43",
       "44",
       "45"
@@ -300835,7 +300738,7 @@
       {
         "size": "42",
         "cm": "26.5",
-        "available": true
+        "available": false
       },
       {
         "size": "43",
