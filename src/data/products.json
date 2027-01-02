@@ -1,5 +1,195 @@
 [
   {
+    "id": "241001",
+    "slug": "nike-air-more-uptempo-low-grey-1624tp",
+    "name": "Nike Air More Uptempo Low Grey",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 2880,
+    "oldPrice": 4235,
+    "costPrice": 2380,
+    "sku": "1624TP",
+    "material": "текстиль+нубук",
+    "country": "В'єтнам",
+    "sizes": [
+      "41",
+      "42",
+      "44"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": true
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": false
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": true
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": false
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/61eb9377-c459-43be-add6-c17e3099c255.jpg",
+      "https://easydrop.one/media/uploads/images/base/0ba1772f-2575-4620-91bd-e359523b03cc.jpg",
+      "https://easydrop.one/media/uploads/images/base/928e1b3c-7a03-4e12-a80e-4f3e560b2da9.jpg",
+      "https://easydrop.one/media/uploads/images/base/e786c1e0-835b-4e8b-970f-9c60b0b0b43a.jpg"
+    ],
+    "description": "Модель: Nike Air More Uptempo Low Grey. Артикул: 1624TP. Матеріал: текстиль+нубук. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Nike Air More Uptempo Low Grey (арт. 1624TP) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Nike Air More Uptempo Low Grey (арт. 1624TP) за 2880 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1798881811
+  },
+  {
+    "id": "211935",
+    "slug": "air-jordan-13-retro-black-flint-1560tp",
+    "name": "Air Jordan 13 Retro Black Flint",
+    "brand": "Air Jordan",
+    "brandSlug": "jordan",
+    "category": "Взуття",
+    "categorySlug": "shoes",
+    "gender": "men",
+    "genderName": "Чоловічі",
+    "season": "demi",
+    "seasonName": "Демісезон",
+    "price": 3040,
+    "oldPrice": 4677,
+    "costPrice": 2540,
+    "sku": "1560TP",
+    "material": "натур. шкіра+текстиль",
+    "country": "Китай",
+    "sizes": [
+      "42",
+      "43",
+      "45"
+    ],
+    "sizeChart": [
+      {
+        "size": "36",
+        "cm": "22.5",
+        "available": false
+      },
+      {
+        "size": "37",
+        "cm": "23.5",
+        "available": false
+      },
+      {
+        "size": "38",
+        "cm": "24.0",
+        "available": false
+      },
+      {
+        "size": "39",
+        "cm": "25.0",
+        "available": false
+      },
+      {
+        "size": "40",
+        "cm": "25.5",
+        "available": false
+      },
+      {
+        "size": "41",
+        "cm": "26.0",
+        "available": false
+      },
+      {
+        "size": "42",
+        "cm": "26.5",
+        "available": true
+      },
+      {
+        "size": "43",
+        "cm": "27.5",
+        "available": true
+      },
+      {
+        "size": "44",
+        "cm": "28.0",
+        "available": false
+      },
+      {
+        "size": "45",
+        "cm": "29.0",
+        "available": true
+      },
+      {
+        "size": "46",
+        "cm": "29.5",
+        "available": false
+      }
+    ],
+    "inStock": true,
+    "isHit": false,
+    "images": [
+      "https://easydrop.one/media/uploads/images/base/3347b750-75cc-4ba9-b4f9-663d028acd94.jpg",
+      "https://easydrop.one/media/uploads/images/base/d99e15b0-29ea-4d3b-aa94-86543fe6cd2e.jpg",
+      "https://easydrop.one/media/uploads/images/base/4bcb63a3-8148-43a8-82fc-a5377610b704.jpg",
+      "https://easydrop.one/media/uploads/images/base/58ffd34a-0b2e-4a71-8a33-47debf151272.jpg"
+    ],
+    "description": "Модель: Air Jordan 13 Retro Black Flint. Артикул: 1560TP. Матеріал: натур. шкіра+текстиль. Сезон: Демісезон. Виробництво: Китай. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "seo": {
+      "title": "Air Jordan 13 Retro Black Flint (арт. 1560TP) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Air Jordan 13 Retro Black Flint (арт. 1560TP) за 3040 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+    },
+    "addedAt": 1798881811
+  },
+  {
     "id": "257281",
     "slug": "ugg-classic-dipper-boot-mid-brown-3092",
     "name": "UGG Classic Dipper Boot Mid Brown",
@@ -2203,7 +2393,6 @@
     "sizes": [
       "37",
       "38",
-      "39",
       "40"
     ],
     "sizeChart": [
@@ -2225,7 +2414,7 @@
       {
         "size": "39",
         "cm": "25.0",
-        "available": true
+        "available": false
       },
       {
         "size": "40",
@@ -5310,98 +5499,6 @@
       "description": "Замовляйте New Balance 9060 Termo Black Grey (арт. 2410) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1798462377
-  },
-  {
-    "id": "256783",
-    "slug": "adidas-terrex-freshiker-gore-tex-3241",
-    "name": "Adidas Terrex Freshiker Gore-Tex",
-    "brand": "Adidas",
-    "brandSlug": "adidas",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "winter",
-    "seasonName": "Зима",
-    "price": 3300,
-    "oldPrice": 6346,
-    "costPrice": 2800,
-    "sku": "3241",
-    "material": "Текстиль",
-    "country": "В'єтнам",
-    "sizes": [
-      "40",
-      "41",
-      "42"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": true
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": false
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/51af39e1-5f5e-45df-ad94-47996b753290.jpg"
-    ],
-    "description": "Модель: Adidas Terrex Freshiker Gore-Tex. Артикул: 3241. Матеріал: Текстиль. Сезон: Зима. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Adidas Terrex Freshiker Gore-Tex (арт. 3241) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Adidas Terrex Freshiker Gore-Tex (арт. 3241) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1798455908
   },
   {
     "id": "247454",
@@ -10389,7 +10486,7 @@
   {
     "id": "265364",
     "slug": "salomon-xt-6-brown-1187",
-    "name": "Salomon alomon XT-6 LAB Coffee French Roast Brown",
+    "name": "Salomon XT-6 LAB Coffee French Roast Brown",
     "brand": "Salomon",
     "brandSlug": "salomon",
     "category": "Взуття",
@@ -10477,10 +10574,10 @@
     "images": [
       "https://easydrop.one/media/uploads/images/base/079d540b-826a-451d-a352-c05830d775f3.jpeg"
     ],
-    "description": "Модель: Salomon alomon XT-6 LAB Coffee French Roast Brown. Артикул: 1187. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
+    "description": "Модель: Salomon XT-6 LAB Coffee French Roast Brown. Артикул: 1187. Матеріал: Текстиль. Сезон: Демісезон. Виробництво: В'єтнам. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
     "seo": {
-      "title": "Salomon alomon XT-6 LAB Coffee French Roast Brown (арт. 1187) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Salomon alomon XT-6 LAB Coffee French Roast Brown (арт. 1187) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
+      "title": "Salomon XT-6 LAB Coffee French Roast Brown (арт. 1187) — купити в інтернет-магазині VEXARO",
+      "description": "Замовляйте Salomon XT-6 LAB Coffee French Roast Brown (арт. 1187) за 3300 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
     },
     "addedAt": 1798127938
   },
@@ -27359,98 +27456,6 @@
     "addedAt": 1797686435
   },
   {
-    "id": "102630",
-    "slug": "nike-sb-dunk-low-freddy-krueger-1429",
-    "name": "Nike SB Dunk Low Freddy Krueger",
-    "brand": "Nike",
-    "brandSlug": "nike",
-    "category": "Взуття",
-    "categorySlug": "shoes",
-    "gender": "men",
-    "genderName": "Чоловічі",
-    "season": "demi",
-    "seasonName": "Демісезон",
-    "price": 2900,
-    "oldPrice": 4265,
-    "costPrice": 2400,
-    "sku": "1429",
-    "material": "Текстиль / комбінований",
-    "country": "-",
-    "sizes": [
-      "40",
-      "41",
-      "43"
-    ],
-    "sizeChart": [
-      {
-        "size": "36",
-        "cm": "22.5",
-        "available": false
-      },
-      {
-        "size": "37",
-        "cm": "23.5",
-        "available": false
-      },
-      {
-        "size": "38",
-        "cm": "24.0",
-        "available": false
-      },
-      {
-        "size": "39",
-        "cm": "25.0",
-        "available": false
-      },
-      {
-        "size": "40",
-        "cm": "25.5",
-        "available": true
-      },
-      {
-        "size": "41",
-        "cm": "26.0",
-        "available": true
-      },
-      {
-        "size": "42",
-        "cm": "26.5",
-        "available": false
-      },
-      {
-        "size": "43",
-        "cm": "27.5",
-        "available": true
-      },
-      {
-        "size": "44",
-        "cm": "28.0",
-        "available": false
-      },
-      {
-        "size": "45",
-        "cm": "29.0",
-        "available": false
-      },
-      {
-        "size": "46",
-        "cm": "29.5",
-        "available": false
-      }
-    ],
-    "inStock": true,
-    "isHit": false,
-    "images": [
-      "https://easydrop.one/media/uploads/images/base/95789631-7420-478c-a055-abd6780a3385.jpg"
-    ],
-    "description": "Модель: Nike SB Dunk Low Freddy Krueger. Артикул: 1429. Матеріал: Текстиль / комбінований. Сезон: Демісезон. Виробництво: -. Доставка Новою Поштою по Україні протягом 1–2 днів. Оплата при отриманні (накладений платіж) після огляду та примірки у відділенні. Гарантія обміну або повернення — 14 днів.",
-    "seo": {
-      "title": "Nike SB Dunk Low Freddy Krueger (арт. 1429) — купити в інтернет-магазині VEXARO",
-      "description": "Замовляйте Nike SB Dunk Low Freddy Krueger (арт. 1429) за 2900 ₴. Доставка Новою Поштою по Україні 1–2 дні, оплата після примірки (накладений платіж)."
-    },
-    "addedAt": 1797686435
-  },
-  {
     "id": "131288",
     "slug": "nike-p-6000-silver-blue-1929",
     "name": "Nike P-6000 Silver Blue",
@@ -29927,7 +29932,8 @@
       "41",
       "42",
       "43",
-      "44"
+      "44",
+      "45"
     ],
     "sizeChart": [
       {
@@ -29978,7 +29984,7 @@
       {
         "size": "45",
         "cm": "29.0",
-        "available": false
+        "available": true
       },
       {
         "size": "46",
@@ -244882,7 +244888,6 @@
     "material": "Текстиль, замша",
     "country": "В'єтнам",
     "sizes": [
-      "40",
       "41",
       "43",
       "44",
@@ -244912,7 +244917,7 @@
       {
         "size": "40",
         "cm": "25.5",
-        "available": true
+        "available": false
       },
       {
         "size": "41",
@@ -286363,7 +286368,6 @@
     "sizes": [
       "40",
       "41",
-      "43",
       "44",
       "45"
     ],
@@ -286406,7 +286410,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": true
+        "available": false
       },
       {
         "size": "44",
@@ -299564,6 +299568,7 @@
     "sizes": [
       "41",
       "42",
+      "43",
       "44",
       "45"
     ],
@@ -299606,7 +299611,7 @@
       {
         "size": "43",
         "cm": "27.5",
-        "available": false
+        "available": true
       },
       {
         "size": "44",
